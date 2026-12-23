@@ -2,8 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 3. Identity build, not started (the build is already byte-identical to the dump and `tests/test_rom.py` tests it: check that it
-  meets the done-when and flip it). Last build: identity build (2026-12-24).
+- **Phase:** 4. Extract, not started. Last build: identity build (2026-12-24), SHA-1 equal to the dump's.
 - **Done:**
   - Phase 0: hooks, guard, dump check, build and check commands, DeSmuME QA fork qa-5, xdelta3, boot route, rulings D1-D9.
   - Phase 1 (2026-12-24): notes in `docs/re/` (index in its README). The `.seq` script format is decoded with a derived table of 331
@@ -15,7 +14,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
     `work/states/`. `view.py` shows any of the 1,676 distinct messages in the game's box. `save.py` edits saves (format in
     `docs/re/files.md`). How it works: `docs/re/flow.md`. All of it: `tools/phase2_check.py`. It skips finished parts, but any edit to `warp.lua` or `view.lua` makes the viewer
     show every message again (about 25 minutes), and two runs at once write over each other: start one, in the background.
-- **Next:** phase 3, then phase 4 (extract).
+  - Phase 3 (2026-12-24): `tests/test_rom.py`: the rebuild is byte-identical, and a grown `event.seq` leaves every other file, the ARM9
+    and the header CRC intact. No text or graphics file is compressed or archived, so there is no compressor to prove.
+- **Next:** phase 4 (extract): set its `check` in `status.json` first.
 - **For later phases:**
   - Phase 5: the stage scripts (`talk_n_*`) use two boxes: the bubble, and the wide story box for the talks that open a stage and for
     bosses. `view.py` shows all of them in the bubble, so work out per message which box it gets before measuring widths.

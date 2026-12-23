@@ -20,3 +20,20 @@ def test_dump():
 def test_container_identity():
     orig = build.ROM.read_bytes()
     assert ndsrom.save(build.load(orig), orig) == orig
+
+
+def test_grown_file():
+    """A script that grows moves the files after it; everything else must survive the rebuild."""
+    orig = build.ROM.read_bytes()
+    rom = build.load(orig)
+    fid = next(i for i in range(len(rom.files)) if (rom.filenames.filenameOf(i) or "").endswith("/event.seq"))
+    want = list(rom.files)
+    want[fid] = rom.files[fid] = rom.files[fid] + b"\x55" * 0x4000
+    out = ndsrom.save(rom, orig)
+    new = build.load(out)
+    assert new.files == want
+    assert (new.arm9, new.arm7, new.arm9OverlayTable) == (rom.arm9, rom.arm7, rom.arm9OverlayTable)
+    assert len(out) == len(orig)
+    used = int.from_bytes(out[0x80:0x84], "little")
+    assert used > int.from_bytes(orig[0x80:0x84], "little") and set(out[used:]) == {0xFF}
+    assert out[0x15E:0x160] == orig[0x15E:0x160]

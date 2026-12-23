@@ -24,7 +24,7 @@
       "phase": 3,
       "name": "Identity build",
       "check": "python -X utf8 -m pytest -q tests/test_rom.py",
-      "passes": false
+      "passes": true
     },
     {
       "phase": 4,
