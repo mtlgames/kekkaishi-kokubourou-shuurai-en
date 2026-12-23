@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 4. Extract, not started. Last build: identity build (2026-12-24), SHA-1 equal to the dump's.
+- **Phase:** 5. Engine spike and marker build, not started. Last build: identity build (2026-12-24), SHA-1 equal to the dump's.
 - **Done:**
   - Phase 0: hooks, guard, dump check, build and check commands, DeSmuME QA fork qa-5, xdelta3, boot route, rulings D1-D9.
   - Phase 1 (2026-12-24): notes in `docs/re/` (index in its README). The `.seq` script format is decoded with a derived table of 331
@@ -16,9 +16,15 @@ Updated at the end of every session. Keep it to what the next session needs; his
     show every message again (about 25 minutes), and two runs at once write over each other: start one, in the background.
   - Phase 3 (2026-12-24): `tests/test_rom.py`: the rebuild is byte-identical, and a grown `event.seq` leaves every other file, the ARM9
     and the header CRC intact. No text or graphics file is compressed or archived, so there is no compressor to prove.
-- **Next:** phase 4 (extract): set its `check` in `status.json` first.
+  - Phase 4 (2026-12-24): `tools/script.py dump` writes `script/*.json`, 1,946 entries with speaker, stages and jp. Roundtrip and coverage
+    in `tests/test_script.py`. Stage lines are deduped by speaker and text; `refs()` gives every place an entry goes back to.
+- **Next:** phase 5 (engine spike, marker build, width gate): set its `check` in `status.json` first. Nothing inserts text yet: walk
+  `script.refs()`, append each string to its `.seq` once and repoint (`docs/re/seq.md`). `[n]` is the line break in `script/`, so set
+  `NEWLINE = "[n]"` when copying `batches.py`.
 - **For later phases:**
-  - Phase 5: the stage scripts (`talk_n_*`) use two boxes: the bubble, and the wide story box for the talks that open a stage and for
+  - Phase 6: put names to the speakers `mino`, `sasori`, `kuro`, `shira`, `hitoka`, `okubi`, `sanan` (`tbl/speakers.json`, faces in
+    `file/ui/face`), then run the dump again. `unused` marks lines only in the leftover talk or in Tokine-alone stages: translate them
+    last. That is a reading of the menus, not proven for `talk_n_1_9`.  - Phase 5: the stage scripts (`talk_n_*`) use two boxes: the bubble, and the wide story box for the talks that open a stage and for
     bosses. `view.py` shows all of them in the bubble, so work out per message which box it gets before measuring widths.
   - Phase 5: the four mini-game rule pages (scenes `minigame1-4`) are full pages of running text in the ARM9.
   - Graphics: `ui21_obj_dn` holds 33 ranking titles, but the game hides 29 of them (`ranking.seq` 0x3FC, proven by flipping the flag:
@@ -29,7 +35,6 @@ Updated at the end of every session. Keep it to what the next session needs; his
     --var STAY=1` or more frames to see the rest.
   - Text insertion: append new strings at the end of the `.seq` file and repoint; never move code. A trial on `event.seq` grew it from
     55,572 to 73,092 bytes and was read in game.
-  - The 26 `talk_n_*` scripts are near copies: dedupe before translating.
   - Settle the 19 graphics readings marked `[?]` against the script text before drawing.
   - The `%` handling of the message formatter is read from code only: test it in the marker build.
 - **Open bugs:** none.

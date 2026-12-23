@@ -1,0 +1,798 @@
+{
+ "entries": [
+  {
+   "id": "talk_n_1_9:1748",
+   "speaker": "Tokine",
+   "in": "1_9",
+   "unused": true,
+   "jp": "あと$d秒ね！",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:1994",
+   "speaker": "Tokine",
+   "in": "1_9",
+   "unused": true,
+   "jp": "　[n]あと$d匹ね！",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:1bbc",
+   "speaker": "Tokine",
+   "in": "1_9",
+   "unused": true,
+   "jp": "　[n]あと$d匹[n]ね！",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:5afc",
+   "speaker": "Tokine",
+   "in": "1_9",
+   "unused": true,
+   "jp": "さっさと片付け[n]なくちゃね。",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:5c2c",
+   "speaker": "Tokine",
+   "in": "1_9",
+   "unused": true,
+   "jp": "何かあるわね。",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:5d5c",
+   "speaker": "Tokine",
+   "in": "1_9",
+   "unused": true,
+   "jp": "ちょっと強い邪[n]気がいるわね。",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:5e8c",
+   "speaker": "Tokine",
+   "in": "1_9",
+   "unused": true,
+   "jp": "強い邪気を感じ[n]る！[n]気をつけないと。",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:5fbc",
+   "speaker": "Tokine",
+   "in": "1_9",
+   "unused": true,
+   "jp": "何かするつもり！[n]？",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:60ec",
+   "speaker": "Tokine",
+   "in": "1_9",
+   "unused": true,
+   "jp": "弱ってきてるわ[n]ね。",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:621c",
+   "speaker": "Tokine",
+   "in": "1_9",
+   "unused": true,
+   "jp": "ちょっと油断し[n]た…。",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:634c",
+   "speaker": "Tokine",
+   "in": "1_9",
+   "unused": true,
+   "jp": "後がない…わね",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:647c",
+   "speaker": "Tokine",
+   "in": "1_9",
+   "unused": true,
+   "jp": "あと～匹ね。",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:65ac",
+   "speaker": "Tokine",
+   "in": "1_9",
+   "unused": true,
+   "jp": "最後の１匹まで[n]気を抜けないわ。",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:66ec",
+   "speaker": "Tokine",
+   "in": "1_9",
+   "unused": true,
+   "jp": "コイツ他の[n]やつらとは、[n]ちがう！",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:67d4",
+   "speaker": "Tokine",
+   "in": "1_9",
+   "unused": true,
+   "jp": "油断禁物ね",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:6904",
+   "speaker": "Tokine",
+   "in": "1_9",
+   "unused": true,
+   "jp": "うわぁ！結界が[n]こわされた！",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:69ec",
+   "speaker": "Tokine",
+   "in": "1_9",
+   "unused": true,
+   "jp": "コイツ、[n]囲めない！",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:6b8c",
+   "speaker": "Tokine",
+   "in": "1_9",
+   "unused": true,
+   "jp": "動きが速い！",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:6c74",
+   "speaker": "Tokine",
+   "in": "1_9",
+   "unused": true,
+   "jp": "囲むのが大変[n]だ！",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:6da4",
+   "speaker": "kuro",
+   "in": "1_9",
+   "unused": true,
+   "jp": "動きを読みな！",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:6e8c",
+   "speaker": "kuro",
+   "in": "1_9",
+   "unused": true,
+   "jp": "慌てるんじゃな[n]いよ！",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:6fbc",
+   "speaker": "kuro",
+   "in": "1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
+   "jp": "もうちょっと[n]じゃないかぁ。",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:70a4",
+   "speaker": "kuro",
+   "in": "1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
+   "jp": "しっかりしな！",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:731c",
+   "speaker": "kuro",
+   "in": "1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
+   "jp": "くさ～い！[n]くさい！",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:7404",
+   "speaker": "Tokine",
+   "in": "1_9",
+   "unused": true,
+   "jp": "おい！[n]大丈夫か！？",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:7524",
+   "speaker": "Tokine",
+   "in": "1_9",
+   "unused": true,
+   "jp": "コイツはでかい[n]くせに動きが[n]速そうだぞ！",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:768c",
+   "speaker": "Tokine",
+   "in": "1_9",
+   "unused": true,
+   "jp": "ちくしょう！[n]片っ端から滅し[n]てやるぜ！[n]力勝負なら負け[n]ねぇぞ！！[n]",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:7774",
+   "speaker": "kuro",
+   "in": "1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
+   "jp": "くさ～い！",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:78dc",
+   "speaker": "Tokine",
+   "in": "1_9",
+   "unused": true,
+   "jp": "なんか弱ってき[n]てるんじゃねぇ[n]か！",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:79c4",
+   "speaker": "kuro",
+   "in": "1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
+   "jp": "早くやっつけて[n]おくれ！[n]くさ～い！",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:7d44",
+   "speaker": "Tokine",
+   "in": "1_9",
+   "unused": true,
+   "jp": "うわぁ[n]高けぇ～！",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:7e2c",
+   "speaker": "kuro",
+   "in": "1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
+   "jp": "落ちないように[n]注意しなよ！[n]ヤツらの体当り[n]にもねぇ。",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:7f94",
+   "speaker": "Tokine",
+   "in": "1_9",
+   "unused": true,
+   "jp": "動きが速くて[n]捕まえ辛いぞ！",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:807c",
+   "speaker": "kuro",
+   "in": "1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
+   "jp": "しっかりおし！[n]飛行パターンを[n]読むんだよ！",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:81e4",
+   "speaker": "Tokine",
+   "in": "1_9",
+   "unused": true,
+   "jp": "何か合体しや[n]がった！？[n]しかも上空へ[n]逃げたか！？",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:82cc",
+   "speaker": "kuro",
+   "in": "1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
+   "jp": "いや、逃げたん[n]じゃない。離れ[n]た位置から攻撃[n]してくるよ！[n]気をつけな！[n]",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:8434",
+   "speaker": "Tokine",
+   "in": "1_9",
+   "unused": true,
+   "jp": "くっそお！[n]きりがないぜ。[n]どうにかしない[n]と、やられちま[n]う！[n]",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:851c",
+   "speaker": "kuro",
+   "in": "1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
+   "jp": "ヤツに近づかな[n]いと、正確に[n]攻撃できない[n]よ！さぁ！上空[n]へ追いかけな！[n]",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:8684",
+   "speaker": "Tokine",
+   "in": "1_9",
+   "unused": true,
+   "jp": "よし！何とか[n]近づけたぜ！",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:876c",
+   "speaker": "kuro",
+   "in": "1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
+   "jp": "いっしゅんの[n]スキをつくんだ[n]よ！",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:8854",
+   "speaker": "Tokine",
+   "in": "1_9",
+   "unused": true,
+   "jp": "でかい結界で[n]一気に追い込ん[n]でやるぜ！",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:8c0c",
+   "speaker": "kuro",
+   "in": "1_9",
+   "unused": true,
+   "jp": "戦い方は覚えて[n]いるかい？右利[n]き設定の場合、[n]十字ボタンの左[n]右で移動だよ。[n]",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:8cf4",
+   "speaker": "kuro",
+   "in": "1_9",
+   "unused": true,
+   "jp": "十字ボタンの上[n]でジャンプでき[n]る。斜め上で斜[n]めジャンプだか[n]らねぇ。[n]",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:8e5c",
+   "speaker": "kuro",
+   "in": "1_9",
+   "unused": true,
+   "jp": "妖を見つけたら[n]タッチペンで[n]結界を張るんだ。[n]落ち着いて[n]やるんだよ。[n]",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:8fc4",
+   "speaker": "kuro",
+   "in": "1_9",
+   "unused": true,
+   "jp": "妖を「結」した[n]ら、下画面の[n]「滅ボタン」を[n]タッチすると、",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:90ac",
+   "speaker": "kuro",
+   "in": "1_9",
+   "unused": true,
+   "jp": "「滅」できる[n]からねぇ。",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:9194",
+   "speaker": "kuro",
+   "in": "1_9",
+   "unused": true,
+   "jp": "あまりゆっくり[n]してると、[n]結界をこわされ[n]ちまうよ！",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:92fc",
+   "speaker": "kuro",
+   "in": "1_9",
+   "unused": true,
+   "jp": "結界の上に乗れ[n]ば、高い場所に[n]行くこともでき[n]るからねぇ。",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:9464",
+   "speaker": "kuro",
+   "in": "1_9",
+   "unused": true,
+   "jp": "結界を張る時に[n]タッチし続けて[n]いると、",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:954c",
+   "speaker": "kuro",
+   "in": "1_9",
+   "unused": true,
+   "jp": "結界を[n]大きくすること[n]ができるから[n]ねぇ。",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:9634",
+   "speaker": "kuro",
+   "in": "1_9",
+   "unused": true,
+   "jp": "妖をまとめて囲[n]むチャンスだよ！",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:979c",
+   "speaker": "kuro",
+   "in": "1_9",
+   "unused": true,
+   "jp": "張った結界を[n]すばやくもう[n]一度「結」する[n]と多重結界にな[n]る。[n]",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:9884",
+   "speaker": "kuro",
+   "in": "1_9",
+   "unused": true,
+   "jp": "いつもよりも大[n]きなダメージを[n]与えられるよ！",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:99ec",
+   "speaker": "kuro",
+   "in": "1_9",
+   "unused": true,
+   "jp": "あぶなくなった[n]らＬボタン[n]（左利き設定[n]ならＲボタン）[n]だな。[n]",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:9ad4",
+   "speaker": "kuro",
+   "in": "1_9",
+   "unused": true,
+   "jp": "俺の絶界ならど[n]んな攻撃も効か[n]ない",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:9bbc",
+   "speaker": "kuro",
+   "in": "1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
+   "jp": "…。",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:9ca4",
+   "speaker": "kuro",
+   "in": "1_9",
+   "unused": true,
+   "jp": "あぁ、分かって[n]るよ。",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:9d8c",
+   "speaker": "kuro",
+   "in": "1_9",
+   "unused": true,
+   "jp": "いつでも使える[n]わけじゃない",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:9e74",
+   "speaker": "kuro",
+   "in": "1_9",
+   "unused": true,
+   "jp": "使いどころには[n]注意しないとな",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:9fdc",
+   "speaker": "Tokine",
+   "in": "1_9",
+   "unused": true,
+   "jp": "こいつは普通に[n]結界を張ってた[n]んじゃ倒せない[n]な。",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:a0c4",
+   "speaker": "kuro",
+   "in": "1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
+   "jp": "……。",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:a1ac",
+   "speaker": "Tokine",
+   "in": "1_9",
+   "unused": true,
+   "jp": "大丈夫、心配な[n]いよ。",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:a294",
+   "speaker": "Tokine",
+   "in": "1_9",
+   "unused": true,
+   "jp": "奴が氷のかたま[n]りを飛ばしてき[n]たら、",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:a37c",
+   "speaker": "Tokine",
+   "in": "1_9",
+   "unused": true,
+   "jp": "自分に結界を張[n]って[n]「防御結界」を[n]作ればいい。",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:a464",
+   "speaker": "Tokine",
+   "in": "1_9",
+   "unused": true,
+   "jp": "上手くやればは[n]ね返して[n]ダメージを与え[n]られるはずさ。",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:a594",
+   "speaker": "Tokine",
+   "in": "1_9",
+   "unused": true,
+   "jp": "すぐ近くにいる[n]わね",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:a6c4",
+   "speaker": "Tokine",
+   "in": "1_9",
+   "unused": true,
+   "jp": "上にいるわね！",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:a7f4",
+   "speaker": "Tokine",
+   "in": "1_9",
+   "unused": true,
+   "jp": "下にいるわね！",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:a924",
+   "speaker": "Tokine",
+   "in": "1_9",
+   "unused": true,
+   "jp": "右にいるわね！",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:aa54",
+   "speaker": "Tokine",
+   "in": "1_9",
+   "unused": true,
+   "jp": "左にいるわね！",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:ab84",
+   "speaker": "Tokine",
+   "in": "1_9",
+   "unused": true,
+   "jp": "右上にいるわね！",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:acb4",
+   "speaker": "Tokine",
+   "in": "1_9",
+   "unused": true,
+   "jp": "左上にいるわね！",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:ade4",
+   "speaker": "Tokine",
+   "in": "1_9",
+   "unused": true,
+   "jp": "右下にいるわね！",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:af14",
+   "speaker": "Tokine",
+   "in": "1_9",
+   "unused": true,
+   "jp": "左下にいるわね！",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:b044",
+   "speaker": "Tokine",
+   "in": "1_9",
+   "unused": true,
+   "jp": "ずっと上の方に[n]いるわね。",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:b174",
+   "speaker": "Tokine",
+   "in": "1_9",
+   "unused": true,
+   "jp": "ずっと下の方に[n]いるわね。",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:b2a4",
+   "speaker": "Tokine",
+   "in": "1_9",
+   "unused": true,
+   "jp": "ずっと右の方に[n]いるわね。",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:b3d4",
+   "speaker": "Tokine",
+   "in": "1_9",
+   "unused": true,
+   "jp": "ずっと左の方に[n]いるわね。",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:b504",
+   "speaker": "Tokine",
+   "in": "1_9",
+   "unused": true,
+   "jp": "ずっと右上の方[n]にいるわね。",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:b634",
+   "speaker": "Tokine",
+   "in": "1_9",
+   "unused": true,
+   "jp": "ずっと左上の方[n]にいるわね。",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:b764",
+   "speaker": "Tokine",
+   "in": "1_9",
+   "unused": true,
+   "jp": "ずっと右下の方[n]にいるわね。",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:b894",
+   "speaker": "Tokine",
+   "in": "1_9",
+   "unused": true,
+   "jp": "ずっと左下の方[n]にいるわね。",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:b9fc",
+   "speaker": "Tokine",
+   "in": "1_9",
+   "unused": true,
+   "jp": "こんな所にコー[n]ヒー牛乳？",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:bbcc",
+   "speaker": "kuro",
+   "in": "1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
+   "jp": "良守がよく飲ん[n]でるって？[n]へぇ。",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:bd34",
+   "speaker": "Tokine",
+   "in": "1_9",
+   "unused": true,
+   "jp": "弁当だ",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:bf04",
+   "speaker": "Tokine",
+   "in": "1_9",
+   "unused": true,
+   "jp": "そうだね、これ[n]食べて体力つけ[n]とくよ。",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:c06c",
+   "speaker": "Tokine",
+   "in": "1_9",
+   "unused": true,
+   "jp": "サンドイッチ、[n]か",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:c23c",
+   "speaker": "Tokine",
+   "in": "1_9",
+   "unused": true,
+   "jp": "あぁ、ずいぶん[n]ボリュームがあ[n]るね。",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:c3a4",
+   "speaker": "Tokine",
+   "in": "1_9",
+   "unused": true,
+   "jp": "イチゴのショー[n]トケーキか。",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:c574",
+   "speaker": "Tokine",
+   "in": "1_9",
+   "unused": true,
+   "jp": "良守は甘いもの[n]に目がなかった[n]なぁ。",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:c6dc",
+   "speaker": "Tokine",
+   "in": "1_9",
+   "unused": true,
+   "jp": "城？…お菓子か、[n]これ",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:c8ac",
+   "speaker": "Tokine",
+   "in": "1_9",
+   "unused": true,
+   "jp": "そうだね、ピン[n]チになったら食[n]べるよ。",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:cac4",
+   "speaker": "Tokine",
+   "in": "1_9",
+   "unused": true,
+   "jp": "結界術の力が[n]あがったみたい。",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:cbf4",
+   "speaker": "Tokine",
+   "in": "1_9",
+   "unused": true,
+   "jp": "クナイね。[n]滅の力が上がっ[n]たみたい。",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:cf3c",
+   "speaker": "Tokine",
+   "in": "1_9",
+   "unused": true,
+   "jp": "少し結界が頑丈[n]になったかしら。",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:d3ec",
+   "speaker": "kuro",
+   "in": "1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
+   "jp": "………。",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:d4d4",
+   "speaker": "Tokine",
+   "in": "1_9",
+   "unused": true,
+   "jp": "ふむ、棒結界の[n]奥義書か。",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:d80c",
+   "speaker": "Tokine",
+   "in": "1_9",
+   "unused": true,
+   "jp": "ふむ、多重結界[n]の奥義書か。",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:d93c",
+   "speaker": "Tokine",
+   "in": "1_9",
+   "unused": true,
+   "jp": "よし。",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:da78",
+   "speaker": "Tokine",
+   "in": "1_9",
+   "unused": true,
+   "jp": "実験時音。",
+   "en": ""
+  },
+  {
+   "id": "talk_n_1_9:dbb4",
+   "speaker": "Tokine",
+   "in": "1_9",
+   "unused": true,
+   "jp": "実験時音２。",
+   "en": ""
+  }
+ ]
+}

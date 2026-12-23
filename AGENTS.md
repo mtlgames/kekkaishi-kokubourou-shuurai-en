@@ -10,6 +10,7 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 - Setup:    `python -X utf8 tools/phase0_check.py` (doctor.py + smoke, no shell substitution)
 - Warp:     `emu.py ROM --out DIR --script tools/debug/warp.lua --var "SCENE='event_s3'" --frames 9000 --shot-every 60 --sheet` (scenes: `tools/debug/scenes.tsv`; all of them, saves and viewer: `tools/phase2_check.py`); never ask the user to play to a scene
 - Strings:  `python -X utf8 tools/debug/view.py ROM --out DIR --ids event:7f4` (any message in the game's box; `--list`). Saves: `tools/debug/save.py`
+- Extract:  `python -X utf8 tools/script.py dump` (safe to re-run: keeps the English)
 - Release:  `python -X utf8 tools/release.py` (not built yet, phase 9); never publish without the user
 
 ## Paths

@@ -22,3 +22,7 @@ One line each: the reference file it belongs in, then the fact.
 - `graphics.md` §Survey: render check before any sheet review: text screens over 64 tiles wide are 32x32 blocks with short edge
   blocks, double-size affine objects are offset by half their size, and contact sheets must split big images, not crop them. List
   the folders swept against the ROM's folders: here a 305-file folder and the room signs were first missed.
+- `pipeline.md` §Extract: walk a string block end to end and compare the strings found with the pointers known. A list made from pointers
+  alone missed the fifth of five equal UTF-16 titles here.
+- `pipeline.md` §Extract: a script VM often sets a face or speaker number before each message; the face table's file names name the
+  speakers, so every entry can carry who says it (`tbl/speakers.json`).

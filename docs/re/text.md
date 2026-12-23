@@ -18,10 +18,10 @@ Furigana are written inline in full-width brackets, often on a line of their own
 |---|---|---|---|
 | Story events | `file/seq/event.seq`, between the code | `5.0 v13, offset` then `c.3 v12 v13` | 222 references |
 | Stage speech bubbles | `file/seq/talk_n_<0-2>_<1-9>.seq` (26 files) | `5.0 v23, offset` then `c.3 v17 v23` | ~17,400 references |
-| both, distinct strings | | | 1,671 strings with the few others, 26,000 characters: key the translation by string |
+| both, distinct strings | | | 1,671 strings with the few others, 26,000 characters; `script/` keys the stage lines by speaker and string |
 | Staff credits | `file/seq/epilogue.seq` | table 0x2BD0-0x3018 of `(x, offset)`, offset 0 = blank line; the x centres each line, so it must be recomputed | 100 lines |
 | Mini-game help | ARM9 `0x20F4114`, `0x20F4234`, `0x20F435C`, `0x20F4488` | one literal each at `0x20378E8`, `0x20378E4`, `0x20378DC`, `0x20378E0` | slots of 288, 296, 300, 300 bytes; buffer 0x1FF |
-| Download Play list (UTF-16LE): 4 titles, 4 descriptions, 1 unused description | ARM9 `0x20C84C8`-`0x20C8693` | registry structures `0x20C32A4`/`A8`, `0x20C32E0`/`E4`, `0x20C3320`, `0x20C3358`/`5C`, `0x20C3394` | slots of 36 bytes (titles) and 62-78 bytes; the SDK takes 47 and 95 characters |
+| Download Play list (UTF-16LE): 5 equal titles, 5 descriptions (the last one is the co-op boss rush) | ARM9 `0x20C84A4`-`0x20C8693` | registry structures `0x20C32A4`/`A8`, `0x20C32E0`/`E4`, `0x20C331C`/`20`, `0x20C3358`/`5C`, `0x20C3394`/`98` | slots of 36 bytes (titles) and 62-78 bytes; the SDK takes 47 and 95 characters |
 | ROM banner title (UTF-16LE, 6 languages, all Japanese) | banner, version 1, 0x240 + 0x100 each | none | 127 characters |
 | Password alphabet | `file/seq/pass.seq` 0x15B0, 58 kana x 4 bytes | `5.c` | compared by code, not drawn as text |
 
@@ -29,6 +29,16 @@ Not text: about 90 debug prints in the ARM9, the inline log strings of the scrip
 label names in `.NCER/.NANR/.h` files. The debug printf `0x206AFB4` still gets called: `tools/lua/trace.lua` logs it.
 
 `epilogue.seq` 0x3480 and 0x3490 are two company names the credits table never points at.
+
+## Extracted text (verified: `tests/test_script.py`)
+
+`tools/script.py dump` writes `script/*.json` (format in its docstring): 1,946 entries, 33,607 characters. `refs()` lists all
+~17,700 pointers with their entry id. Every string roundtrips, and no Japanese in the ARM9 or the 12 overlays is left over
+except debug prints. The Download Play ROMs are not extracted.
+
+Speaker of a message: the last `5.0 v14, n` (`event.seq`) or `5.0 v24, n` (`talk_n_*`) before it, also passed to `c.4 n`.
+`n` is the second word of the face table at ARM9 `0x20C6B68` (28-byte records: side, person, expression, .., face file at +0x14).
+The expression is `c.c n` (`v15` / `v25`). Names: `tbl/speakers.json`; the lower-case ones are only the face file's name.
 
 ## Passwords (verified by decoding, `tests/test_seq.py`)
 

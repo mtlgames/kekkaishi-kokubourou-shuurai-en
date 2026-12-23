@@ -1,0 +1,1570 @@
+{
+ "entries": [
+  {
+   "id": "event:7f4",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "その様子じゃ、[n]まだ妖（あやかし）は[n]見つけてねぇようだな。[n]",
+   "en": ""
+  },
+  {
+   "id": "event:8d8",
+   "speaker": "Tokine",
+   "group": "event",
+   "jp": "もうすぐ見つけてくるわよ。[n]うちの白尾（はくび）が。",
+   "en": ""
+  },
+  {
+   "id": "event:984",
+   "speaker": "Tokine",
+   "group": "event",
+   "jp": "でも…",
+   "en": ""
+  },
+  {
+   "id": "event:a68",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "でも？",
+   "en": ""
+  },
+  {
+   "id": "event:b14",
+   "speaker": "Tokine",
+   "group": "event",
+   "jp": "先に見つけたら、[n]私がまた仕留めちゃうわね。",
+   "en": ""
+  },
+  {
+   "id": "event:bc0",
+   "speaker": "Tokine",
+   "group": "event",
+   "jp": "少しハンデあげましょうか？",
+   "en": ""
+  },
+  {
+   "id": "event:ca4",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "ハンデなんているか！[n]大体、俺はお前と勝負なんて…",
+   "en": ""
+  },
+  {
+   "id": "event:d50",
+   "speaker": "Madarao",
+   "group": "event",
+   "jp": "いたよ良守！",
+   "en": ""
+  },
+  {
+   "id": "event:e34",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "よっしゃ！",
+   "en": ""
+  },
+  {
+   "id": "event:f18",
+   "speaker": "Tokine",
+   "group": "event",
+   "jp": "結！",
+   "en": ""
+  },
+  {
+   "id": "event:ffc",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "何すんだ時音！！",
+   "en": ""
+  },
+  {
+   "id": "event:10a8",
+   "speaker": "Hakubi",
+   "group": "event",
+   "jp": "ちょっと遅かったな、ヨッシー。",
+   "en": ""
+  },
+  {
+   "id": "event:1154",
+   "speaker": "Tokine",
+   "group": "event",
+   "jp": "じゃあね。",
+   "en": ""
+  },
+  {
+   "id": "event:1200",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "くっ！",
+   "en": ""
+  },
+  {
+   "id": "event:12ac",
+   "speaker": "Madarao",
+   "group": "event",
+   "jp": "こんなのすぐ挽回（ばんかい）[n]出来るさ。ついといで！",
+   "en": ""
+  },
+  {
+   "id": "event:1390",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "方向あってんだろうな！",
+   "en": ""
+  },
+  {
+   "id": "event:143c",
+   "speaker": "Madarao",
+   "group": "event",
+   "jp": "あたしの鼻をなめんじゃないよ！",
+   "en": ""
+  },
+  {
+   "id": "event:1520",
+   "speaker": "Madarao",
+   "group": "event",
+   "jp": "！[n]とらえた！",
+   "en": ""
+  },
+  {
+   "id": "event:15cc",
+   "speaker": "Madarao",
+   "group": "event",
+   "jp": "逃がすんじゃないよ！",
+   "en": ""
+  },
+  {
+   "id": "event:1678",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "待てコラー！！",
+   "en": ""
+  },
+  {
+   "id": "event:1a7c",
+   "speaker": "Shigemori",
+   "group": "event",
+   "jp": "良守、[n]烏森では季節はずれの桜が[n]咲く事は知っておろう。[n]",
+   "en": ""
+  },
+  {
+   "id": "event:1b28",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "ああ、[n]寒桜（かんざくら）だろ。[n]学校でも有名になってる。[n]",
+   "en": ""
+  },
+  {
+   "id": "event:1bd4",
+   "speaker": "Shigemori",
+   "group": "event",
+   "jp": "その寒桜に、[n]妖が寄って来るのだ。",
+   "en": ""
+  },
+  {
+   "id": "event:1c80",
+   "speaker": "Shigemori",
+   "group": "event",
+   "jp": "雪村を打ちのめし、[n]妖を退治するのじゃ。[n]よいな？[n]",
+   "en": ""
+  },
+  {
+   "id": "event:1d2c",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "ま、勝ち負けはいいんじゃね？",
+   "en": ""
+  },
+  {
+   "id": "event:1e10",
+   "speaker": "Shigemori",
+   "group": "event",
+   "jp": "な！",
+   "en": ""
+  },
+  {
+   "id": "event:1ebc",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "仕事は、こなしてんだし。",
+   "en": ""
+  },
+  {
+   "id": "event:1fa0",
+   "speaker": "Shigemori",
+   "group": "event",
+   "jp": "ぬわー！！[n]このふぬけが！！！",
+   "en": ""
+  },
+  {
+   "id": "event:204c",
+   "speaker": "Shigemori",
+   "group": "event",
+   "jp": "正統継承者[n]（せいとうけいしょうしゃ）[n]としての自覚が足らんわー！！[n]",
+   "en": ""
+  },
+  {
+   "id": "event:2130",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "うるせー！！[n]継がねーぞこんな家ー！！",
+   "en": ""
+  },
+  {
+   "id": "event:248c",
+   "speaker": "Masamori",
+   "group": "event",
+   "jp": "良守。",
+   "en": ""
+  },
+  {
+   "id": "event:2538",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "なんだよ？",
+   "en": ""
+  },
+  {
+   "id": "event:25e4",
+   "speaker": "Masamori",
+   "group": "event",
+   "jp": "色々聞いたよ。",
+   "en": ""
+  },
+  {
+   "id": "event:2690",
+   "speaker": "Masamori",
+   "group": "event",
+   "jp": "おじいさん、お前の[n]ヤンチャぶりを嘆いていたぞ。",
+   "en": ""
+  },
+  {
+   "id": "event:273c",
+   "speaker": "Masamori",
+   "group": "event",
+   "jp": "お前はもう少し[n]良く考えて行動すべきだよ。",
+   "en": ""
+  },
+  {
+   "id": "event:27e8",
+   "speaker": "Masamori",
+   "group": "event",
+   "jp": "今みたいな術の使い方じゃ[n]時音ちゃんにも勝ててないよ。",
+   "en": ""
+  },
+  {
+   "id": "event:2894",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "俺は別に…",
+   "en": ""
+  },
+  {
+   "id": "event:2940",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "勝ち負けはいいよ。[n]難しい事もわかんねーし…",
+   "en": ""
+  },
+  {
+   "id": "event:29ec",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "ただ…誰かが傷ついたり[n]しなければそれで…",
+   "en": ""
+  },
+  {
+   "id": "event:2a98",
+   "speaker": "Masamori",
+   "group": "event",
+   "jp": "お前は優しいね。",
+   "en": ""
+  },
+  {
+   "id": "event:2b7c",
+   "speaker": "Masamori",
+   "group": "event",
+   "jp": "だが、ぬるいな。",
+   "en": ""
+  },
+  {
+   "id": "event:2c60",
+   "speaker": "Masamori",
+   "group": "event",
+   "jp": "いいかげん自覚持てよ。",
+   "en": ""
+  },
+  {
+   "id": "event:2d0c",
+   "speaker": "Masamori",
+   "group": "event",
+   "jp": "学校の近辺だけじゃない。[n]この町全体、それ以上の…",
+   "en": ""
+  },
+  {
+   "id": "event:2db8",
+   "speaker": "Masamori",
+   "group": "event",
+   "jp": "人間の命を、[n]お前は背負っている。",
+   "en": ""
+  },
+  {
+   "id": "event:2e64",
+   "speaker": "Masamori",
+   "group": "event",
+   "jp": "お前は正統継承者なんだ。",
+   "en": ""
+  },
+  {
+   "id": "event:2f48",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "正統継承者？そんな[n]大義名分（たいぎめいぶん）[n]知るか！[n]",
+   "en": ""
+  },
+  {
+   "id": "event:2ff4",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "俺は時音を二度と[n]傷つけないために戦う。[n]それで十分だ！！[n]",
+   "en": ""
+  },
+  {
+   "id": "event:30a0",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "けど…別にお前に[n]言われたからじゃねーけど、",
+   "en": ""
+  },
+  {
+   "id": "event:314c",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "俺もこのままで[n]いいとは思わないし、",
+   "en": ""
+  },
+  {
+   "id": "event:31f8",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "最悪の事態なんて[n]考えたくもない。[n]だから…[n]",
+   "en": ""
+  },
+  {
+   "id": "event:32a4",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "すべての元凶、[n]この烏森の力。俺が…[n]永遠に封印しようと思う。[n]",
+   "en": ""
+  },
+  {
+   "id": "event:3350",
+   "speaker": "Masamori",
+   "group": "event",
+   "jp": "なんだって？[n]烏森を永遠に封印する…？",
+   "en": ""
+  },
+  {
+   "id": "event:33fc",
+   "speaker": "Masamori",
+   "group": "event",
+   "jp": "お前が？[n]どうやって？",
+   "en": ""
+  },
+  {
+   "id": "event:34e0",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "それは…[n]これから考えんだよ。",
+   "en": ""
+  },
+  {
+   "id": "event:35c4",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "俺がもっともっと強くなって[n]この烏森の力も、",
+   "en": ""
+  },
+  {
+   "id": "event:3670",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "くだらねーしがらみも[n]全部俺がねじふせる…",
+   "en": ""
+  },
+  {
+   "id": "event:3754",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "いつか、必ず。",
+   "en": ""
+  },
+  {
+   "id": "event:3838",
+   "speaker": "Masamori",
+   "group": "event",
+   "jp": "…[n]いいんじゃないか？[n]やってみろよ。[n]",
+   "en": ""
+  },
+  {
+   "id": "event:391c",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "え？",
+   "en": ""
+  },
+  {
+   "id": "event:39c8",
+   "speaker": "Masamori",
+   "group": "event",
+   "jp": "なんだよその顔。[n]俺はそれほど…[n]頭が固い訳じゃないさ。[n]",
+   "en": ""
+  },
+  {
+   "id": "event:3a74",
+   "speaker": "Masamori",
+   "group": "event",
+   "jp": "まあ、おじいさんなら[n]怒るだろうけどな。",
+   "en": ""
+  },
+  {
+   "id": "event:3b58",
+   "speaker": "Masamori",
+   "group": "event",
+   "jp": "だが、烏森の謎に触れる事は、",
+   "en": ""
+  },
+  {
+   "id": "event:3c04",
+   "speaker": "Masamori",
+   "group": "event",
+   "jp": "この400年、禁忌（きんき）[n]とされてきた。",
+   "en": ""
+  },
+  {
+   "id": "event:3cb0",
+   "speaker": "Masamori",
+   "group": "event",
+   "jp": "何が起こるかわからない[n]未知の危険な領域だ。[n]わかっているな？[n]",
+   "en": ""
+  },
+  {
+   "id": "event:3d94",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "ああ。",
+   "en": ""
+  },
+  {
+   "id": "event:3e40",
+   "speaker": "Masamori",
+   "group": "event",
+   "jp": "まあ、頑張れ。[n]じゃあな。",
+   "en": ""
+  },
+  {
+   "id": "event:3f24",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "あ、オイ！",
+   "en": ""
+  },
+  {
+   "id": "event:3fd0",
+   "speaker": "Masamori",
+   "group": "event",
+   "jp": "俺にはまだやる事がある。",
+   "en": ""
+  },
+  {
+   "id": "event:40b4",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "待てよ！[n]…待てよ…",
+   "en": ""
+  },
+  {
+   "id": "event:4160",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "（…いつか）",
+   "en": ""
+  },
+  {
+   "id": "event:420c",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "（いつか絶対、追い抜いて[n]　やるからな…！！）",
+   "en": ""
+  },
+  {
+   "id": "event:4370",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "繁じぃー！！",
+   "en": ""
+  },
+  {
+   "id": "event:441c",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "ちょっと聞きたい事あんだけど。",
+   "en": ""
+  },
+  {
+   "id": "event:44c8",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "…",
+   "en": ""
+  },
+  {
+   "id": "event:4574",
+   "speaker": "Shigemori",
+   "group": "event",
+   "jp": "結界についてじゃと？",
+   "en": ""
+  },
+  {
+   "id": "event:4620",
+   "speaker": "Shigemori",
+   "group": "event",
+   "jp": "間流結界術[n]（はざまりゅうけっかいじゅつ）[n]は、わかりやすく使いやすいよう[n]",
+   "en": ""
+  },
+  {
+   "id": "event:46cc",
+   "speaker": "Shigemori",
+   "group": "event",
+   "jp": "時守様が考案した[n]１つの方式じゃ。",
+   "en": ""
+  },
+  {
+   "id": "event:4778",
+   "speaker": "Shigemori",
+   "group": "event",
+   "jp": "お前が今すべき事は[n]目の前の修行にはげむこと。",
+   "en": ""
+  },
+  {
+   "id": "event:4824",
+   "speaker": "Shigemori",
+   "group": "event",
+   "jp": "力の使い方を覚えろ。",
+   "en": ""
+  },
+  {
+   "id": "event:48d0",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "…",
+   "en": ""
+  },
+  {
+   "id": "event:497c",
+   "speaker": "Shigemori",
+   "group": "event",
+   "jp": "使い方を知らぬ力など…[n]ただの害にしかならんからな。",
+   "en": ""
+  },
+  {
+   "id": "event:4a60",
+   "speaker": "Shigemori",
+   "group": "event",
+   "jp": "それと良守。",
+   "en": ""
+  },
+  {
+   "id": "event:4b44",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "ん？",
+   "en": ""
+  },
+  {
+   "id": "event:4bf0",
+   "speaker": "Shigemori",
+   "group": "event",
+   "jp": "前にも少し言うたが[n]最近烏森はおかしな事に[n]なってきておる…。[n]",
+   "en": ""
+  },
+  {
+   "id": "event:4c9c",
+   "speaker": "Shigemori",
+   "group": "event",
+   "jp": "気をつけろ。",
+   "en": ""
+  },
+  {
+   "id": "event:565c",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "！！",
+   "en": ""
+  },
+  {
+   "id": "event:5708",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "式神が消された！？[n]邪気！！",
+   "en": ""
+  },
+  {
+   "id": "event:57b4",
+   "speaker": "Tokine",
+   "group": "event",
+   "jp": "良守！！今の邪気…",
+   "en": ""
+  },
+  {
+   "id": "event:5898",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "よくわかんねーけど[n]俺の式神がやられた。",
+   "en": ""
+  },
+  {
+   "id": "event:5944",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "人間じゃ…ねえよな。",
+   "en": ""
+  },
+  {
+   "id": "event:5a28",
+   "speaker": "Tokine",
+   "group": "event",
+   "jp": "少なくとも普通の人間じゃ[n]ないわね。",
+   "en": ""
+  },
+  {
+   "id": "event:5ad4",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "邪気あったし…",
+   "en": ""
+  },
+  {
+   "id": "event:5b80",
+   "speaker": "Tokine",
+   "group": "event",
+   "jp": "問題は何が目的なのか。",
+   "en": ""
+  },
+  {
+   "id": "event:5c64",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "（邪気を感じたのは式神が[n]　消えたあと…）",
+   "en": ""
+  },
+  {
+   "id": "event:5d10",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "（わざわざ力を振るい）",
+   "en": ""
+  },
+  {
+   "id": "event:5dbc",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "（あからさまに[n]　痕跡（こんせき）を残した…）",
+   "en": ""
+  },
+  {
+   "id": "event:5e68",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "（これは…挑発だよな？）",
+   "en": ""
+  },
+  {
+   "id": "event:5f4c",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "…上等だ。",
+   "en": ""
+  },
+  {
+   "id": "event:6030",
+   "speaker": "Tokine",
+   "group": "event",
+   "jp": "え？",
+   "en": ""
+  },
+  {
+   "id": "event:60dc",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "時音、あとは頼んだ！",
+   "en": ""
+  },
+  {
+   "id": "event:61c0",
+   "speaker": "Tokine",
+   "group": "event",
+   "jp": "え、ちょっと！？[n]コラ、待ちなさい良守！！",
+   "en": ""
+  },
+  {
+   "id": "event:654c",
+   "speaker": "Shigemori",
+   "group": "event",
+   "jp": "良守。",
+   "en": ""
+  },
+  {
+   "id": "event:65f8",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "ん？",
+   "en": ""
+  },
+  {
+   "id": "event:66a4",
+   "speaker": "Shigemori",
+   "group": "event",
+   "jp": "ちょっと来い。[n]話がある。",
+   "en": ""
+  },
+  {
+   "id": "event:6750",
+   "speaker": "Shigemori",
+   "group": "event",
+   "jp": "正守は裏会の要職（ようしょく）[n]についておるらしい。",
+   "en": ""
+  },
+  {
+   "id": "event:67fc",
+   "speaker": "Shigemori",
+   "group": "event",
+   "jp": "気は進まんが…",
+   "en": ""
+  },
+  {
+   "id": "event:68a8",
+   "speaker": "Shigemori",
+   "group": "event",
+   "jp": "これから先、裏会の手を借りねば[n]ならん事もあるかもしれん。",
+   "en": ""
+  },
+  {
+   "id": "event:6954",
+   "speaker": "Shigemori",
+   "group": "event",
+   "jp": "お前はまだ、集団で動く事に[n]慣れとらんじゃろ。",
+   "en": ""
+  },
+  {
+   "id": "event:6a00",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "…なぁ。",
+   "en": ""
+  },
+  {
+   "id": "event:6aac",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "それ、雪村は？",
+   "en": ""
+  },
+  {
+   "id": "event:6b58",
+   "speaker": "Shigemori",
+   "group": "event",
+   "jp": "雪村？",
+   "en": ""
+  },
+  {
+   "id": "event:6c3c",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "だって目的は同じなんだから、[n]最初に雪村と協力して…",
+   "en": ""
+  },
+  {
+   "id": "event:6ce8",
+   "speaker": "Shigemori",
+   "group": "event",
+   "jp": "雪村の事など気にせんでいい。",
+   "en": ""
+  },
+  {
+   "id": "event:6dcc",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "なんでだよ！[n]裏会より先に雪村だろう！？",
+   "en": ""
+  },
+  {
+   "id": "event:6e78",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "いざって時にもお互いに足を[n]引っぱりあうのかよ！？",
+   "en": ""
+  },
+  {
+   "id": "event:6f24",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "大体、俺にはいがみあう[n]理由がさっぱり…",
+   "en": ""
+  },
+  {
+   "id": "event:7008",
+   "speaker": "Shigemori",
+   "group": "event",
+   "jp": "やかましい！！",
+   "en": ""
+  },
+  {
+   "id": "event:70ec",
+   "speaker": "Shigemori",
+   "group": "event",
+   "jp": "４００年続いとる。[n]溝は…",
+   "en": ""
+  },
+  {
+   "id": "event:7198",
+   "speaker": "Shigemori",
+   "group": "event",
+   "jp": "簡単には埋まらん。",
+   "en": ""
+  },
+  {
+   "id": "event:727c",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "溝か…",
+   "en": ""
+  },
+  {
+   "id": "event:7328",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "墨村と雪村の対立ってつまり…[n]本家争いなんだよな。",
+   "en": ""
+  },
+  {
+   "id": "event:740c",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "そんなの俺にはどっちだって[n]いいような気がするけど…",
+   "en": ""
+  },
+  {
+   "id": "event:789c",
+   "speaker": "Byaku",
+   "group": "event",
+   "jp": "…",
+   "en": ""
+  },
+  {
+   "id": "event:7948",
+   "speaker": "Byaku",
+   "group": "event",
+   "jp": "時間が…ない…",
+   "en": ""
+  },
+  {
+   "id": "event:79f4",
+   "speaker": "Byaku",
+   "group": "event",
+   "jp": "姫は…もう、長くない…",
+   "en": ""
+  },
+  {
+   "id": "event:7aa0",
+   "speaker": "Byaku",
+   "group": "event",
+   "jp": "このままではこの城も[n]保たない…",
+   "en": ""
+  },
+  {
+   "id": "event:7b4c",
+   "speaker": "Byaku",
+   "group": "event",
+   "jp": "土地の力も大分、[n]弱まっている。",
+   "en": ""
+  },
+  {
+   "id": "event:7bf8",
+   "speaker": "Gagin",
+   "group": "event",
+   "jp": "総攻撃をかけよう。",
+   "en": ""
+  },
+  {
+   "id": "event:7ca4",
+   "speaker": "Byaku",
+   "group": "event",
+   "jp": "烏森の力を有効に使う[n]手立（てだて）が[n]見つかってないのにか？[n]",
+   "en": ""
+  },
+  {
+   "id": "event:7d50",
+   "speaker": "Gagin",
+   "group": "event",
+   "jp": "こっちは戦いたくて[n]ウズウズしてんだ！",
+   "en": ""
+  },
+  {
+   "id": "event:7dfc",
+   "speaker": "Gagin",
+   "group": "event",
+   "jp": "そんなもん占拠(せんきょ）[n]してから考えればいいだろうが！",
+   "en": ""
+  },
+  {
+   "id": "event:7ea8",
+   "speaker": "Byaku",
+   "group": "event",
+   "jp": "その方が調べも早く[n]進む気もするがね…",
+   "en": ""
+  },
+  {
+   "id": "event:7f54",
+   "speaker": "Byaku",
+   "group": "event",
+   "jp": "しかし…",
+   "en": ""
+  },
+  {
+   "id": "event:8000",
+   "speaker": "Gagin",
+   "group": "event",
+   "jp": "？",
+   "en": ""
+  },
+  {
+   "id": "event:80ac",
+   "speaker": "Byaku",
+   "group": "event",
+   "jp": "人間側の異能者組織も[n]動き出しているようだ。",
+   "en": ""
+  },
+  {
+   "id": "event:8288",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "ケガは大丈夫か？",
+   "en": ""
+  },
+  {
+   "id": "event:8334",
+   "speaker": "Gen",
+   "group": "event",
+   "jp": "ああ、今は精神統一[n]（せいしんとういつ）をしてた。",
+   "en": ""
+  },
+  {
+   "id": "event:8418",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "精神統一ゥ？[n]（気合を入れなおしてた[n]　って事か？）[n]",
+   "en": ""
+  },
+  {
+   "id": "event:84d0",
+   "speaker": "Atora",
+   "group": "event",
+   "jp": "限～｡[n]いるんでしょう？",
+   "en": ""
+  },
+  {
+   "id": "event:857c",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "（女の声？）",
+   "en": ""
+  },
+  {
+   "id": "event:8660",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "志々尾ー。[n]なんかお客さん…",
+   "en": ""
+  },
+  {
+   "id": "event:877c",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "どうした？[n]平気か？",
+   "en": ""
+  },
+  {
+   "id": "event:8828",
+   "speaker": "Gen",
+   "group": "event",
+   "jp": "なな、なんでもな…",
+   "en": ""
+  },
+  {
+   "id": "event:88e0",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "いや、若干（じゃっかん）[n]挙動不審（きょどうふしん）[n]だし！[n]",
+   "en": ""
+  },
+  {
+   "id": "event:89e4",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "じゃあ、俺が。",
+   "en": ""
+  },
+  {
+   "id": "event:8a90",
+   "speaker": "Gen",
+   "group": "event",
+   "jp": "あ！",
+   "en": ""
+  },
+  {
+   "id": "event:8b3c",
+   "speaker": "Gen",
+   "group": "event",
+   "jp": "ダメだ！[n]そのドアを[n]開ケテハイケナイ！！[n]",
+   "en": ""
+  },
+  {
+   "id": "event:8c20",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "（口調までおかしく…）[n]つーか誰なんだよ？",
+   "en": ""
+  },
+  {
+   "id": "event:8d04",
+   "speaker": "Gen",
+   "group": "event",
+   "jp": "浄水器なら要りません！！",
+   "en": ""
+  },
+  {
+   "id": "event:8db0",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "（それ、力込めて[n]　言うセリフか？）",
+   "en": ""
+  },
+  {
+   "id": "event:8e94",
+   "speaker": "Atora",
+   "group": "event",
+   "jp": "来ちゃった！",
+   "en": ""
+  },
+  {
+   "id": "event:8f78",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "おい、一体誰なんだよ？",
+   "en": ""
+  },
+  {
+   "id": "event:9024",
+   "speaker": "Gen",
+   "group": "event",
+   "jp": "…",
+   "en": ""
+  },
+  {
+   "id": "event:9108",
+   "speaker": "Atora",
+   "group": "event",
+   "jp": "どーもォ、良守君！",
+   "en": ""
+  },
+  {
+   "id": "event:91b4",
+   "speaker": "Atora",
+   "group": "event",
+   "jp": "うちの子が[n]お世話になってまーす！",
+   "en": ""
+  },
+  {
+   "id": "event:9298",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "…母さん？[n]若いな！",
+   "en": ""
+  },
+  {
+   "id": "event:937c",
+   "speaker": "Gen",
+   "group": "event",
+   "jp": "違う！！",
+   "en": ""
+  },
+  {
+   "id": "event:9428",
+   "speaker": "Tokine",
+   "group": "event",
+   "jp": "あのぉ…",
+   "en": ""
+  },
+  {
+   "id": "event:950c",
+   "speaker": "Atora",
+   "group": "event",
+   "jp": "あー時音ちゃん、入って入って。",
+   "en": ""
+  },
+  {
+   "id": "event:95f0",
+   "speaker": "Gen",
+   "group": "event",
+   "jp": "待て！[n]お前が決めんな！！",
+   "en": ""
+  },
+  {
+   "id": "event:96d4",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "時音…！？[n]どうしたんだよ。",
+   "en": ""
+  },
+  {
+   "id": "event:97b8",
+   "speaker": "Tokine",
+   "group": "event",
+   "jp": "よくわかんないけどこの人に[n]連れて来られたの。",
+   "en": ""
+  },
+  {
+   "id": "event:989c",
+   "speaker": "Atora",
+   "group": "event",
+   "jp": "私、花島亜十羅。[n]（はなしまあとら）",
+   "en": ""
+  },
+  {
+   "id": "event:9980",
+   "speaker": "Atora",
+   "group": "event",
+   "jp": "夜行所属の[n]妖獣（ようじゅう）使いで[n]限の指導を担当してまっす。[n]",
+   "en": ""
+  },
+  {
+   "id": "event:9b5c",
+   "speaker": "Atora",
+   "group": "event",
+   "jp": "実は私、ずっと烏森を[n]監視してたの。",
+   "en": ""
+  },
+  {
+   "id": "event:9c08",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "監視！？",
+   "en": ""
+  },
+  {
+   "id": "event:9cb4",
+   "speaker": "Atora",
+   "group": "event",
+   "jp": "直接見てた訳じゃないけどね。",
+   "en": ""
+  },
+  {
+   "id": "event:9d60",
+   "speaker": "Atora",
+   "group": "event",
+   "jp": "やっとお許しが出たから[n]来たんだけど…",
+   "en": ""
+  },
+  {
+   "id": "event:9e44",
+   "speaker": "Atora",
+   "group": "event",
+   "jp": "あなた達の戦いぶり、[n]ハッキリ言ってなってないわ。",
+   "en": ""
+  },
+  {
+   "id": "event:9ef0",
+   "speaker": "Atora",
+   "group": "event",
+   "jp": "このままで勝てると思う？[n]特にあんたよ、限。",
+   "en": ""
+  },
+  {
+   "id": "event:9fd4",
+   "speaker": "Gen",
+   "group": "event",
+   "jp": "！",
+   "en": ""
+  },
+  {
+   "id": "event:a0b8",
+   "speaker": "Gen",
+   "group": "event",
+   "jp": "…",
+   "en": ""
+  },
+  {
+   "id": "event:a164",
+   "speaker": "Atora",
+   "group": "event",
+   "jp": "あんた結界師の補佐って[n]言われたわよね。[n]わかる？補佐。[n]",
+   "en": ""
+  },
+  {
+   "id": "event:a210",
+   "speaker": "Atora",
+   "group": "event",
+   "jp": "１人で突っ込む事は[n]補佐と言わないの。[n]わかるわよね？[n]",
+   "en": ""
+  },
+  {
+   "id": "event:a2f4",
+   "speaker": "Gen",
+   "group": "event",
+   "jp": "………",
+   "en": ""
+  },
+  {
+   "id": "event:a3a0",
+   "speaker": "Tokine",
+   "group": "event",
+   "jp": "（限君が言葉だけで[n]　押されてる…）",
+   "en": ""
+  },
+  {
+   "id": "event:a44c",
+   "speaker": "Atora",
+   "group": "event",
+   "jp": "まあ、個人的な説教は[n]後でたっぷりするとして、",
+   "en": ""
+  },
+  {
+   "id": "event:a530",
+   "speaker": "Atora",
+   "group": "event",
+   "jp": "あなた達の課題はズバリ、[n]コンビネーション。",
+   "en": ""
+  },
+  {
+   "id": "event:a5dc",
+   "speaker": "Atora",
+   "group": "event",
+   "jp": "さすがに二人はある程度[n]連携がとれてるけど、",
+   "en": ""
+  },
+  {
+   "id": "event:a688",
+   "speaker": "Atora",
+   "group": "event",
+   "jp": "問題は、この子を入れて[n]どう動くか…",
+   "en": ""
+  },
+  {
+   "id": "event:a734",
+   "speaker": "Atora",
+   "group": "event",
+   "jp": "限はあなた達とは[n]まるで違う能力者よ。",
+   "en": ""
+  },
+  {
+   "id": "event:a7e0",
+   "speaker": "Atora",
+   "group": "event",
+   "jp": "組み合わせれば、[n]新しい戦い方が[n]出来ると思わない？[n]",
+   "en": ""
+  },
+  {
+   "id": "event:a88c",
+   "speaker": "Atora",
+   "group": "event",
+   "jp": "と、言う訳で[n]今夜特訓しようと思うの。[n]いかがかしら？[n]",
+   "en": ""
+  },
+  {
+   "id": "event:a970",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "いいですよ。[n]俺もそーいうの必要だと[n]思ってましたから。[n]",
+   "en": ""
+  },
+  {
+   "id": "event:b474",
+   "speaker": "Byaku",
+   "group": "event",
+   "jp": "姫。",
+   "en": ""
+  },
+  {
+   "id": "event:b520",
+   "speaker": "Hime",
+   "group": "event",
+   "jp": "白！",
+   "en": ""
+  },
+  {
+   "id": "event:b5cc",
+   "speaker": "Hime",
+   "group": "event",
+   "jp": "本当に、本当に烏森へ行ける[n]のね！？",
+   "en": ""
+  },
+  {
+   "id": "event:b678",
+   "speaker": "Byaku",
+   "group": "event",
+   "jp": "はい。でも、[n]おとなしくして頂かないと[n]困りますよ。[n]",
+   "en": ""
+  },
+  {
+   "id": "event:b724",
+   "speaker": "Hime",
+   "group": "event",
+   "jp": "言われなくたって[n]大して動けないわよ！",
+   "en": ""
+  },
+  {
+   "id": "event:b7d0",
+   "speaker": "Gagin",
+   "group": "event",
+   "jp": "白ー。[n]早く行こーぜ！！",
+   "en": ""
+  },
+  {
+   "id": "event:b87c",
+   "speaker": "Byaku",
+   "group": "event",
+   "jp": "いよいよ出陣か…",
+   "en": ""
+  },
+  {
+   "id": "event:b928",
+   "speaker": "Byaku",
+   "group": "event",
+   "jp": "諸君！今宵こそは[n]姫を烏森にご動座（どうざ）願う[n]絶好の機会！[n]",
+   "en": ""
+  },
+  {
+   "id": "event:b9d4",
+   "speaker": "Byaku",
+   "group": "event",
+   "jp": "この機を逃すな！[n]…では、出陣…！！！",
+   "en": ""
+  },
+  {
+   "id": "event:bae8",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "（これは…一体なんだ！？）",
+   "en": ""
+  },
+  {
+   "id": "event:bb94",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "jp": "おい斑尾、何だあの[n]でかい雨雲みたいなのは？",
+   "en": ""
+  },
+  {
+   "id": "event:bedc",
+   "speaker": "Byaku",
+   "group": "event",
+   "jp": "姫を烏森の主に据えるという案は[n]考え直した方が良さそうだ。",
+   "en": ""
+  },
+  {
+   "id": "event:bf88",
+   "speaker": "Byaku",
+   "group": "event",
+   "jp": "姫の状態が良ければ長期戦も[n]狙えるが…。",
+   "en": ""
+  },
+  {
+   "id": "event:c034",
+   "speaker": "Byaku",
+   "group": "event",
+   "jp": "早急に次の手を考えねばならん。",
+   "en": ""
+  },
+  {
+   "id": "event:c0e0",
+   "speaker": "Gagin",
+   "group": "event",
+   "jp": "なんで退却した？[n]俺はまた烏森へ行くぜ。",
+   "en": ""
+  },
+  {
+   "id": "event:c18c",
+   "speaker": "Byaku",
+   "group": "event",
+   "jp": "そのフラつく体で何をする。[n]まず、傷を治せ。",
+   "en": ""
+  },
+  {
+   "id": "event:c238",
+   "speaker": "Gagin",
+   "group": "event",
+   "jp": "ふん…。[n]こんなの傷のうちに入らねぇ！",
+   "en": ""
+  },
+  {
+   "id": "event:c2e4",
+   "speaker": "Byaku",
+   "group": "event",
+   "jp": "…",
+   "en": ""
+  },
+  {
+   "id": "event:c390",
+   "speaker": "Byaku",
+   "group": "event",
+   "jp": "…分かった。[n]いいだろう。",
+   "en": ""
+  },
+  {
+   "id": "event:c43c",
+   "speaker": "Byaku",
+   "group": "event",
+   "jp": "次こそ必ず奴らと[n]雌雄（しゆう）を決する。",
+   "en": ""
+  },
+  {
+   "id": "event:c4e8",
+   "speaker": "Byaku",
+   "group": "event",
+   "jp": "手抜かりの無いよう[n]準備しておけ。",
+   "en": ""
+  },
+  {
+   "id": "event:c61c",
+   "speaker": "Tokiko",
+   "group": "event",
+   "jp": "ここは黒芒（くろすすき）から[n]距離がある。",
+   "en": ""
+  },
+  {
+   "id": "event:c6c8",
+   "speaker": "Tokiko",
+   "group": "event",
+   "jp": "道をつなげるのに[n]時間を食うかもしれない。",
+   "en": ""
+  },
+  {
+   "id": "event:c774",
+   "speaker": "Tokiko",
+   "group": "event",
+   "jp": "それでもやつらに気づかれず[n]追っ手も気にせず[n]集中するには…。[n]",
+   "en": ""
+  },
+  {
+   "id": "event:c820",
+   "speaker": "Tokiko",
+   "group": "event",
+   "jp": "この場所がベスト！[n]あとは…。",
+   "en": ""
+  },
+  {
+   "id": "event:c8cc",
+   "speaker": "Tokiko",
+   "group": "event",
+   "jp": "私の気力が持つかどうか！",
+   "en": ""
+  },
+  {
+   "id": "event:ccf8",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "unused": true,
+   "jp": "何だこいつ！？",
+   "en": ""
+  },
+  {
+   "id": "event:cda4",
+   "speaker": "Madarao",
+   "group": "event",
+   "unused": true,
+   "jp": "見てわかるだ[n]ろ！異能者だ[n]よ！",
+   "en": ""
+  },
+  {
+   "id": "event:ce50",
+   "speaker": "mino",
+   "group": "event",
+   "unused": true,
+   "jp": "君達は少し違う[n]のかな…あの[n]養分にならない[n]人間達と違って[n]…[n]",
+   "en": ""
+  },
+  {
+   "id": "event:cf34",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "unused": true,
+   "jp": "集団失神事件は[n]お前の仕業か！",
+   "en": ""
+  },
+  {
+   "id": "event:cfe0",
+   "speaker": "mino",
+   "group": "event",
+   "unused": true,
+   "jp": "そうだけど……",
+   "en": ""
+  },
+  {
+   "id": "event:d0c4",
+   "speaker": "Madarao",
+   "group": "event",
+   "unused": true,
+   "jp": "ヒィ…！[n]こいつあたしを[n]狙ってるよ。",
+   "en": ""
+  },
+  {
+   "id": "event:d1a8",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "unused": true,
+   "jp": "え？",
+   "en": ""
+  },
+  {
+   "id": "event:d254",
+   "speaker": "mino",
+   "group": "event",
+   "unused": true,
+   "jp": "いいのがまとめ[n]て来てくれた。",
+   "en": ""
+  },
+  {
+   "id": "event:d338",
+   "speaker": "Madarao",
+   "group": "event",
+   "unused": true,
+   "jp": "さっきも養分が[n]どうとか言って[n]ただろ！[n]あたし達をエサ[n]にする気だよ。[n]",
+   "en": ""
+  },
+  {
+   "id": "event:d3e4",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "unused": true,
+   "jp": "え――！？",
+   "en": ""
+  },
+  {
+   "id": "event:d490",
+   "speaker": "mino",
+   "group": "event",
+   "unused": true,
+   "jp": "さぁ、おとなし[n]く養分になって[n]もらおうか…",
+   "en": ""
+  },
+  {
+   "id": "event:d574",
+   "speaker": "Yoshimori",
+   "group": "event",
+   "unused": true,
+   "jp": "…くっ！",
+   "en": ""
+  }
+ ]
+}
