@@ -145,7 +145,7 @@ L.on_frame(function(n)
     local during = sc.during and sc.during[m]
     if during then during(ran)
     elseif ran == 30 then
-      local a = sc.ans and sc.ans[m] or 0
+      local a = sc.ans and sc.ans[m] or (m == EVENT and 1 or 0)  -- 1 = on to the stage, 0 = the chapter card again
       if type(a) == "function" then a = a() end
       wr(G(0x74), a)
       wr(STATE, 0x80)

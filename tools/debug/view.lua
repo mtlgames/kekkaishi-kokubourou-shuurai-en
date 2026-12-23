@@ -37,15 +37,21 @@ local function put()  -- the next string (or the last one again) into the buffer
   for i = 1, #s do memory.writebyte(base + P.buf + i - 1, s:byte(i)) end
   memory.writebyte(base + P.buf + #s, 0)
 end
--- the message slot the game copied the string into: `$d` is already a number there, `%` already formatted
+-- the typewriter (0x2031F08): +0x2C its copy of the string (`$d` is already a number there, `%` formatted), +0x20 how far it is
 local function copied(s)
-  s = s:match("^[^$%%]*")
-  for slot = 0, 1 do
-    local a, ok = rd(0x21163EC) + slot * 0x224 + 0x12C, true
-    for i = 1, #s do if rb(a + i - 1) ~= s:byte(i) then ok = false; break end end
-    if ok and (#s < #list[at].s or rb(a + #s) == 0) then return true end
-  end
+  local a, head = rd(0x2116A60) + 0x2C, s:match("^[^$%%]*")
+  for i = 1, #head do if rb(a + i - 1) ~= head:byte(i) then return false end end
+  if #head == #s then return rb(a + #s) == 0 end
+  local tail, len = s:gsub("%$d", "%%"):match("[^%%]*$"), 0  -- the part after the last number must end it
+  while rb(a + len) ~= 0 do len = len + 1 end
+  for i = 1, #tail do if rb(a + len - #tail + i - 1) ~= tail:byte(i) then return false end end
+  return true
 end
+local function typed()
+  local t = rd(0x2116A60)
+  return rb(t + 0x2C + rd(t + 0x20)) == 0
+end
+local full  -- the frame the last character came
 L.on_frame(function(n)
   if n < 5 or rd(0x2112600) ~= P.mode or rd(0x2112614) ~= 0x10 then return end
   if not base then
@@ -64,8 +70,10 @@ L.on_frame(function(n)
     return
   end
   if not seen then
-    if copied(list[at].s) then seen = n; nxt = at + 1; put() end
-  elseif n == seen + (TYPE or 2) * #list[at].s + 24 then
+    if copied(list[at].s) then seen, full = n, nil; nxt = at + 1; put() end
+  elseif not full then
+    if typed() then full = n end
+  elseif n == full + 8 then  -- well inside the pause (HOLD)
     L.shot(string.format("s%04d.png", at))
     L.log(string.format("TEXT %s %d", list[at].id, n))
     at, seen = at + 1, nil
