@@ -18,7 +18,7 @@
       "phase": 2,
       "name": "Debug tool",
       "check": "python -X utf8 tools/phase2_check.py",
-      "passes": false
+      "passes": true
     },
     {
       "phase": 3,

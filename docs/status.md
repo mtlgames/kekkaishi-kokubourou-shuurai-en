@@ -2,7 +2,8 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 2. Debug tool, built; `tools/phase2_check.py` has not passed yet. Last build: identity build (2026-12-24).
+- **Phase:** 3. Identity build, not started (the build is already byte-identical to the dump and `tests/test_rom.py` tests it: check that it
+  meets the done-when and flip it). Last build: identity build (2026-12-24).
 - **Done:**
   - Phase 0: hooks, guard, dump check, build and check commands, DeSmuME QA fork qa-5, xdelta3, boot route, rulings D1-D9.
   - Phase 1 (2026-12-24): notes in `docs/re/` (index in its README). The `.seq` script format is decoded with a derived table of 331
