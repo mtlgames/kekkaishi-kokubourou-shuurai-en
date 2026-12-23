@@ -2,23 +2,31 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 2. Debug tool, not started. Last build: identity build, byte-identical to the dump (2026-12-24).
+- **Phase:** 2. Debug tool, built; `tools/phase2_check.py` has not passed yet. Last build: identity build (2026-12-24).
 - **Done:**
   - Phase 0: hooks, guard, dump check, build and check commands, DeSmuME QA fork qa-5, xdelta3, boot route, rulings D1-D9.
   - Phase 1 (2026-12-24): notes in `docs/re/` (index in its README). The `.seq` script format is decoded with a derived table of 331
     commands (`tbl/seq_ops.json`), all 56 non-empty scripts walk without an error and every Japanese string in them is accounted for
     (`tests/test_seq.py`). Text encoding, control codes, fonts, drawing path, pointers and free space are recorded. The survey of text
     drawn as graphics has 531 rows in 106 files (`docs/re/graphics-text.tsv`).
-- **Next:** phase 2, a warp / debug tool in `tools/debug/` that reaches any scene, and savestates for the tour.
-  - Start from `bossmenu.seq`, `stagesel.seq`, `stagesel0.seq`, `cell_test.seq`, `yam_test.seq` and `scene/scene.seq`: probably leftover
-    debug menus (guess, not opened in game). A script loads another with commands `4.7` / `4.16`, so redirecting one load may be enough.
-  - `tools/lua/trace.lua` with `tools/tracelog.py` logs every message drawn and the game's own debug prints. Exec hooks are slow:
-    keep those runs short.
-  - Stage unlocks need the save format (two copies, checksum), only sketched in `docs/re/files.md`.
-  - Set phase 2's `check` in `docs/status.json` to the exact command before starting.
+  - Phase 2 (2026-12-24): `tools/debug/`. `warp.lua` reaches 101 scenes from a cold boot in a few hundred frames (every menu, chapter
+    card, story talk, stage per player, result, retry, mini-game, ranking, error, ending; `scenes.tsv`), states and proof shots in
+    `work/states/`. `view.py` shows any of the 1,676 distinct messages in the game's box. `save.py` edits saves (format in
+    `docs/re/files.md`). How it works: `docs/re/flow.md`. All of it: `tools/phase2_check.py`. It skips finished parts, but any edit to `warp.lua` or `view.lua` makes the viewer
+    show every message again (about 25 minutes), and two runs at once write over each other: start one, in the background.
+- **Next:** phase 3, then phase 4 (extract).
 - **For later phases:**
+  - Phase 5: the stage scripts (`talk_n_*`) use two boxes: the bubble, and the wide story box for the talks that open a stage and for
+    bosses. `view.py` shows all of them in the bubble, so work out per message which box it gets before measuring widths.
+  - Phase 5: the four mini-game rule pages (scenes `minigame1-4`) are full pages of running text in the ARM9.
+  - Graphics: `ui21_obj_dn` holds 33 ranking titles, but the game hides 29 of them (`ranking.seq` 0x3FC, proven by flipping the flag:
+    they then show). Only the four 結界術修行・改 ones (5, 10, 20, 50 questions) are seen: draw those first, the rest is optional.
+  - Phase 6: `event.seq` from 0xCBE0 (11 lines) is a leftover no chapter reaches. The password screen and the sound test exist but
+    the game's flow never opens them. Tokine alone (player 1) is not offered either: the menus have Yoshimori with Tokine, or Masamori.
+  - Phase 8: `open_all` shows the first of seven unlock messages, `epilogue` one page of the credits: run them with `--var TAP=1
+    --var STAY=1` or more frames to see the rest.
   - Text insertion: append new strings at the end of the `.seq` file and repoint; never move code. A trial on `event.seq` grew it from
-    55,572 to 73,092 bytes; not yet run in the emulator.
+    55,572 to 73,092 bytes and was read in game.
   - The 26 `talk_n_*` scripts are near copies: dedupe before translating.
   - Settle the 19 graphics readings marked `[?]` against the script text before drawing.
   - The `%` handling of the message formatter is read from code only: test it in the marker build.

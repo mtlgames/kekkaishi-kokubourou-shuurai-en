@@ -18,7 +18,7 @@ Used by `tools/debug/warp.lua`. Read in the ARM9 code.
 | 2, 0x1F | dead: `0x201EE54` answers "SYS_MODE Error" | 0x11 | `clear` (sound test), never started by the flow |
 | 4 | `logo` | 0x13, 0x14 | `lobby` (wireless), `mgmenu` |
 | 5, 0x1E | `title`, `tmenu` (0 new, 1 continue) | 0x15-0x18 | mini-games 1-4 |
-| 6, 7 | `chrsel`, `datasel` | 0x19 | `ranking` (r0 = title 0-32) |
+| 6, 7 | `chrsel`, `datasel` | 0x19 | `ranking` (r0 = 0-32; only 0 shows its title, see `warp.lua`) |
 | 8 | `stagesel` (score attack) | 0x1A, 0x1B | `bossmenu`, boss rush |
 | 9 | `option` | 0x1C | `open` (what a clear unlocked) |
 | 0xA, 0xB | `prologue`, `epilogue` | 0x1D | `pass`, never started by the flow |
@@ -27,7 +27,9 @@ Used by `tools/debug/warp.lua`. Read in the ARM9 code.
 | 0xE | `event` (story talk) | | |
 
 Story: prologue once (flag 80 clear), then for each chapter: 0x22, 0xE, 1, 0xC on a loss, 0x10; after the last one 0xB and 0x1C.
-Yoshimori and Tokine have chapters 1-9, Masamori 1-8. The nine story talks depend on the chapter only.
+There are eight chapters; story 9 is the end marker (table `0x20C9EDC`). The talks depend on the chapter only. `event.seq` has a
+ninth one (from 0xCBE0, 11 lines broken for a narrower box): a leftover, no chapter reaches it. `talk_n_<0-1>_9` is loaded inside a
+stage when flag 3DF is set; what sets it is not worked out. The game offers two sides: Yoshimori with Tokine (player 0), Masamori (2).
 
 ## Flags (`G+0x94`, one bit each, `0x206C21C` set, `0x206C24C` clear, `0x206C280` test)
 

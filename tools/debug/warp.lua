@@ -93,8 +93,12 @@ via_patch("open_all", OPEN, 0, 0, 0, function() for n = 0x26, 0x2C do flag(n, tr
 via_patch("soundtest", 0x11)
 via_patch("password", 0x1D)
 via_patch("lobby", LOBBY, 0)
-for i = 0, 32 do via_patch("ranking" .. i, RANKING, i) end  -- 33 titles in the script's table (ranking.seq 0x2750)
-via_patch("ranking8_p1", RANKING, 8, 0, 0, function() file(1, 1) end)  -- the only title that depends on the player
+-- 33 rankings, but 0 (= 30-32) is the only one that shows its title, on four pages turned with the right arrow; the script hides the
+-- others' (ranking.seq 0x3FC). 1, 2 (= 3, 5-29) and 4 are the other three looks
+for _, i in ipairs({ 0, 1, 2, 4 }) do via_patch("ranking" .. i, RANKING, i) end
+for p = 2, 4 do
+  via_patch("ranking0_" .. p, RANKING, 0, 0, 0, nil, { done = 500, route = "- 120;" .. ("t243,88 6;- 80;"):rep(p - 1) })
+end
 -- backup and wireless errors: a screen that returns -2 (SYS+0x30) ends the flow and the outer loop shows error.seq; kind 3 is empty
 for _, i in ipairs({ 1, 2, 4, 5 }) do
   menu("error" .. i, 0x20, function() wr(ERR, i); wr(SYS + 0x30, 0xFFFFFFFE); return 0 end)
@@ -103,7 +107,7 @@ end
 for p = 0, 2 do
   -- flag 0x80 clear: the main menu starts a new file with the prologue
   menu("prologue_p" .. p, PROLOGUE, function() wr(G(0x1C), p); wr(G(0x8C), 0); flag(0x80, false); return 0 end)
-  for s = 1, p == 2 and 8 or 9 do
+  for s = 1, 8 do
     local function start() file(p, s); flag(0x80, true); return 0 end
     local id = "_p" .. p .. "_s" .. s
     menu("chapter" .. id, CHAPTER, start, { player = p, story = s })
@@ -131,7 +135,7 @@ L.on_frame(function(n)
   if m ~= prev then L.log(string.format("MODE %x frame %d", m, n)); prev, ran = m, 0 end
   ran = st == 0x10 and ran + 1 or 0
   if GOD and m == STAGE and ran > 0 then gbit(0x2000000, false) end
-  local arrived = false
+  local arrived = not sc and ran > 0  -- no SCENE: scene_states.py --sav-cases plays a route and only wants the proof
   if sc and m == sc.mode then
     if ran > 0 and sc.ready and there == 0 and not sc.ready(ran) then
       -- still on the way inside this mode

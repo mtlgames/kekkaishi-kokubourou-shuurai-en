@@ -15,10 +15,10 @@ CASES = {  # made from an empty save the game wrote
     "chapter1": {"0.story": 1},
     "midgame": {"0.story": 5, "0.player": 1, "0.flag.80": 1},
     "allclear": {"0.story": 9, "0.flag.80": 1, "0.flag.81": 1, "0.flag.82": 1, "unlock": 1},
-    "threeslots": {"0.story": 9, "1.story": 4, "1.player": 1, "2.story": 8, "2.player": 2, "unlock": 1},
+    "threeslots": {"0.story": 8, "1.story": 4, "1.player": 1, "2.story": 8, "2.player": 2, "unlock": 1},
 }
-# title, "continue", first slot, confirm
-ROUTE = "960 -;6 t128,96;240 -;6 t128,96;300 -;6 t128,40;120 -;6 t128,96;400 -"
+# title, "continue", first file: lands on the main menu
+ROUTE = "960 -;6 t128,96;240 -;6 t128,126;300 -;6 t128,30;300 -"
 
 
 def main():
