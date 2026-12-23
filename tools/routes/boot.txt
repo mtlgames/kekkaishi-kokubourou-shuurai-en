@@ -1,4 +1,4 @@
-# Cold boot through the logos to the title, tap to the start menu, tap "New Game", then tap on into the opening.
+# Cold boot through the logos to the title, tap to the start menu, tap "New Game", land on the main menu.
 # Touch coordinates are on the bottom screen.
 960 -
 6 t128,96
