@@ -15,14 +15,14 @@ Used by `tools/debug/warp.lua`. Read in the ARM9 code.
 | Mode | Screen | Mode | Screen |
 |---|---|---|---|
 | 1 | stage (r0 story, r1 event; or level, stage, area) | 0x10 | `result` |
-| 2, 0x1F | screens built in code, never started by the flow | 0x11 | `clear` (sound test), never started by the flow |
+| 2, 0x1F | dead: `0x201EE54` answers "SYS_MODE Error" | 0x11 | `clear` (sound test), never started by the flow |
 | 4 | `logo` | 0x13, 0x14 | `lobby` (wireless), `mgmenu` |
 | 5, 0x1E | `title`, `tmenu` (0 new, 1 continue) | 0x15-0x18 | mini-games 1-4 |
 | 6, 7 | `chrsel`, `datasel` | 0x19 | `ranking` (r0 = title 0-32) |
 | 8 | `stagesel` (score attack) | 0x1A, 0x1B | `bossmenu`, boss rush |
 | 9 | `option` | 0x1C | `open` (what a clear unlocked) |
 | 0xA, 0xB | `prologue`, `epilogue` | 0x1D | `pass`, never started by the flow |
-| 0xC | `retry` (game over) | 0x20 | `error` (`SYS+0x34` = 1-5) |
+| 0xC | `retry` (game over) | 0x20 | `error` (`SYS+0x34` = 1, 2, 4, 5), after a screen returned -2 in `SYS+0x30` |
 | 0xD | `mainmenu` (0 story, 1 mini-games, 2 boss rush, 3 score attack, 4 options) | 0x22 | `chapter` card |
 | 0xE | `event` (story talk) | | |
 

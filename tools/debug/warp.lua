@@ -47,11 +47,12 @@ local MGMENU, LOBBY, RANKING, BOSSMENU, BOSSRUSH, STAGESEL = 0x14, 0x13, 0x19, 0
 
 -- A scene: mode = where to stop, then
 --   ans[mode] = answer for a screen on the way (default 0) or a function returning it, called just before the screen ends
---   at(n) = called every frame n once there; done = frames to stay there before the proof shot (default 150)
+--   during[mode](n) = called every frame n of a screen on the way instead of ending it
+--   ready(n) = true once the scene inside the target mode is up; done = frames to stay before the proof shot (default 150)
 --   route = input played on arrival
 local S = {
-  logo = { mode = LOGO, done = 60 },
-  title = { mode = TITLE },
+  logo = { mode = LOGO, done = 430 },  -- the second logo page: it has the Japanese copyright line
+  title = { mode = TITLE, done = 500 },  -- after the logo animation
   tmenu = { mode = TMENU },
   tmenu_all = { mode = TMENU, ans = { [TITLE] = function()
     -- 0x2025830 shows "continue" when a slot is in use
@@ -92,11 +93,12 @@ via_patch("open_all", OPEN, 0, 0, 0, function() for n = 0x26, 0x2C do flag(n, tr
 via_patch("soundtest", 0x11)
 via_patch("password", 0x1D)
 via_patch("lobby", LOBBY, 0)
-via_patch("mode2", 2)      -- native screens no script starts
-via_patch("mode1f", 0x1F)
 for i = 0, 32 do via_patch("ranking" .. i, RANKING, i) end  -- 33 titles in the script's table (ranking.seq 0x2750)
 via_patch("ranking8_p1", RANKING, 8, 0, 0, function() file(1, 1) end)  -- the only title that depends on the player
-for i = 1, 5 do via_patch("error" .. i, 0x20, 0, 0, 0, function() wr(ERR, i) end) end
+-- backup and wireless errors: a screen that returns -2 (SYS+0x30) ends the flow and the outer loop shows error.seq; kind 3 is empty
+for _, i in ipairs({ 1, 2, 4, 5 }) do
+  menu("error" .. i, 0x20, function() wr(ERR, i); wr(SYS + 0x30, 0xFFFFFFFE); return 0 end)
+end
 
 for p = 0, 2 do
   -- flag 0x80 clear: the main menu starts a new file with the prologue
@@ -112,6 +114,11 @@ for p = 0, 2 do
   -- the stage's own win and lose bits (0x20225A0 tests them), so the game plays its end sequence and results
   local function finish(bit) return function(n) if n == 300 then gbit(bit, true); wr(G(0x1FC), 0x1E) end end end
   menu("result_p" .. p, RESULT, start, { player = p, story = 1, during = { [STAGE] = finish(0x1000000) }, done = 400 })
+  -- START in a stage opens item.seq (0x2020754); G+8 = 2 and its handle at 0x2116230 is set while it runs
+  menu("item_p" .. p, STAGE, start, { player = p, story = 1, ready = function(n)
+    if n > 300 and n % 60 == 0 then L.press("start", 6) end
+    return n > 300 and rd(G(0xC)) ~= 2 and rd(G(8)) == 2 and rd(0x2116230) ~= 0
+  end })
   menu("retry_p" .. p, RETRY, start, { player = p, story = 1, during = { [STAGE] = finish(0x2000000) } })
 end
 
@@ -126,7 +133,9 @@ L.on_frame(function(n)
   if GOD and m == STAGE and ran > 0 then gbit(0x2000000, false) end
   local arrived = false
   if sc and m == sc.mode then
-    if ran > 0 then
+    if ran > 0 and sc.ready and there == 0 and not sc.ready(ran) then
+      -- still on the way inside this mode
+    elseif ran > 0 then
       arrived = true
       there = there + 1
       if there == 1 then

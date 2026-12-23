@@ -33,4 +33,5 @@ EEPROM, two equal copies of 0x900 bytes, at 0 and 0x900 (verified on a save the 
 
 Settings block: 0x20 shared flags 40-7F (8 bytes); 0x118 + slot * 0x134, three slots: used, player, ?, story (+0xC), event (+0x10), ?,
 seven numbers (+0x18-0x30, new game 50, 500, 100, 300, 204 or 409, 0, 0), flags (+0x34, 0x100 bytes, flow.md); 0x4B4 on: ranking
-tables, five entries each. What the seven numbers mean is not worked out (level, health and money are guesses).
+tables, five entries each. The first number is life (50 on the status
+screen of a new game, scene `item_p0`); the other six are not worked out.

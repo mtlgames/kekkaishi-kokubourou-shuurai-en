@@ -38,8 +38,9 @@ local function put()  -- the next string (or the last one again) into the buffer
   memory.writebyte(base + P.buf + #s, 0)
 end
 -- the typewriter (0x2031F08): +0x2C its copy of the string (`$d` is already a number there, `%` formatted), +0x20 how far it is
-local function copied(s)
-  local a, head = rd(0x2116A60) + 0x2C, s:match("^[^$%%]*")
+local slot  -- of the two typewriters, the one that holds the current string
+local function holds(t, s)
+  local a, head = t + 0x2C, s:match("^[^$%%]*")
   for i = 1, #head do if rb(a + i - 1) ~= head:byte(i) then return false end end
   if #head == #s then return rb(a + #s) == 0 end
   local tail, len = s:gsub("%$d", "%%"):match("[^%%]*$"), 0  -- the part after the last number must end it
@@ -47,10 +48,11 @@ local function copied(s)
   for i = 1, #tail do if rb(a + len - #tail + i - 1) ~= tail:byte(i) then return false end end
   return true
 end
-local function typed()
-  local t = rd(0x2116A60)
-  return rb(t + 0x2C + rd(t + 0x20)) == 0
+local function copied(s)
+  slot = holds(0x2116B98, s) and 0x2116B98 or holds(0x2116DC4, s) and 0x2116DC4
+  return slot
 end
+local function typed() return rb(slot + 0x2C + rd(slot + 0x20)) == 0 end
 local full  -- the frame the last character came
 L.on_frame(function(n)
   if n < 5 or rd(0x2112600) ~= P.mode or rd(0x2112614) ~= 0x10 then return end
