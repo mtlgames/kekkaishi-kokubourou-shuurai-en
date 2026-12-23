@@ -1,0 +1,532 @@
+file	kind	japanese	english	style	notes
+bg/map_n01a/map_n01a11.NSCR	sign-in-background	(illegible)	-	grey papers on a green notice board; dark wooden sign under the cherry tree	no readable glyphs, nothing to redraw
+bg/map_n02a/02.NSCR	sign-in-background	屋上	Roof	grey-white serif lettering on the wall above the door, 1 colour	floor 4, 1 place, about 28x14 px
+bg/map_n02a/02.NSCR	sign-in-background	職員室	Staff Room	grey-white serif lettering on the wall above the door, 1 colour	floor 1, 2 places, about 42x14 px
+bg/map_n02a/02.NSCR	sign-in-background	夢	Dream	brush calligraphy on white paper, 16x16 px	floor 4 wall, 8 sheets
+bg/map_n02a/02.NSCR	sign-in-background	忍[?]	Endure [?]	brush calligraphy on white paper, 16x16 px	floor 4 wall, 8 sheets; could also be 志 or 意
+bg/map_n02a/02.NSCR	sign-in-background	龍[?]	Dragon [?]	brush calligraphy on white paper, 16x16 px	floor 4 wall, 8 sheets
+bg/map_n02a/02.NSCR	sign-in-background	努[?]	Effort [?]	brush calligraphy on white paper, 16x16 px	floor 4 wall, 8 sheets
+bg/map_n02a/02.NSCR	sign-in-background	みかん[?]	Oranges [?]	dark brush on a grey label, cardboard box	floor 1, 1 place; blurred, the same box is clear in map_n03a/02
+bg/map_n02a/02.NSCR	sign-in-background	(illegible)	-	posters, notices, red fire plate and hose box, class plates "2-4"	texture only, no readable glyphs, nothing to redraw
+bg/map_n02a/03.NSCR	sign-in-background	せいし[?]	(unclear) [?]	black vertical brush on a grey label, end of the shoe lockers, about 12x20 px	3 lockers; 3 kana, reading uncertain
+bg/map_n03a/02.NSCR	sign-in-background	屋上	Roof	grey-white serif lettering on brown boards, 1 colour	floor 4, 1 place; map_n03c/02 is the same file content
+bg/map_n03a/02.NSCR	sign-in-background	職員室	Staff Room	grey-white serif lettering on brown boards, 1 colour	floor 1, 2 places; map_n03c/02 is the same file content
+bg/map_n03a/02.NSCR	sign-in-background	みかん	Oranges	thick black brush on an orange cardboard box	floor 1, 1 place; map_n03c/02 is the same file content
+bg/map_n03c/02.NSCR	sign-in-background	屋上 / 職員室 / みかん	Roof / Staff Room / Oranges	as map_n03a/02	same picture as map_n03a/02: copy the redrawn files
+bg/map_n05a/map_n05a_kousya1.NSCR	sign-in-background	テニス部　来たれ!!	Join the Tennis Club!!	green letters on 16x16 px pale square plates, one glyph a plate, court fence	8 plates in two groups of 4
+bg/map_n05a/map_n05a_kousya2.NSCR	sign-in-background	テニス部　来たれ!!	Join the Tennis Club!!	as map_n05a_kousya1	8 plates in two groups of 4
+bg/map_n05a/map_n05a_kousya3.NSCR	sign-in-background	テニス部　来たれ!!	Join the Tennis Club!!	as map_n05a_kousya1	8 plates in two groups of 4
+bg/map_n05a/map_n05a_kousya4.NSCR	sign-in-background	テニス部　来たれ!!	Join the Tennis Club!!	as map_n05a_kousya1	8 plates in two groups of 4
+bg/map_n05b/map_n05b_kousya.NSCR	sign-in-background	テニス部　テニス部	Tennis Club / Tennis Club	green letters on 16x16 px pale square plates, one glyph a plate, court fence	8 plates in two groups of 4
+bg/map_n08a/03.NSCR	sign-in-background	壱	1 (floor 1)	yellow-orange kanji on dark red diamond plaque, 1 colour	floor plaque, 1 place; sheet037 scrambled (32x32 blocks), read from a work/survey_scenes_wide.py render
+bg/map_n08a/03.NSCR	sign-in-background	弐	2 (floor 2)	yellow-orange kanji on dark red diamond plaque, 1 colour	floor plaque, 2 places; read from a re-render
+bg/map_n08a/03.NSCR	sign-in-background	参	3 (floor 3)	yellow-orange kanji on dark red diamond plaque, 1 colour	floor plaque, 2 places; read from a re-render
+bg/map_n08a/03.NSCR	sign-in-background	肆	4 (floor 4)	yellow-orange kanji on dark red diamond plaque, 1 colour	floor plaque, 2 places; read from a re-render
+bg/map_n08a/03.NSCR	sign-in-background	伍	5 (floor 5)	yellow-orange kanji on dark red diamond plaque, 1 colour	floor plaque, 1 place; read from a re-render
+bg/map_n10a/03.NSCR	sign-in-background	壱	1 (floor 1)	pale blue kanji on dark blue diamond plaque	floor plaque, 1 place
+bg/map_n10a/03.NSCR	sign-in-background	弐	2 (floor 2)	pale blue kanji on dark blue diamond plaque	floor plaque, 2 places
+bg/map_n10a/03.NSCR	sign-in-background	参	3 (floor 3)	pale blue kanji on dark blue diamond plaque	floor plaque, 2 places
+bg/map_n10a/03.NSCR	sign-in-background	肆	4 (floor 4)	pale blue kanji on dark blue diamond plaque	floor plaque, 1 place
+bossdemo/obj_name.NCER	title	土蝦蟇	Tsuchigama (Earth Toad)	vertical white brush, black outline; built up one kanji at a time	boss name; animation cells reuse the same glyph tiles; sheet002 cuts this file off, read from a full render
+bossdemo/obj_name.NCER	title	雷蔵	Raizo	vertical white brush, black outline; shake and ghost copies, 2 greys	boss name; animated
+bossdemo/obj_name.NCER	title	牙銀	Gagin	vertical white brush, black outline; about 5 fade greys	boss name; the two kanji slide apart
+bossdemo/obj_name.NCER	title	四人衆	The Four (group of four)	vertical white brush, black outline; about 6 fade greys	boss name; fades in one kanji at a time
+bossdemo/obj_name.NCER	title	大首車	Okubiguruma (Giant Head Wheel)	vertical white brush, black outline; 2 greys	boss name; appears one kanji at a time
+bossdemo/obj_name.NCER	title	蠍鎌	Sasorigama (Scorpion Sickle)	vertical white brush, black outline; about 4 fade greys	boss name; reading not shown in the art
+bossdemo/obj_name.NCER	title	白羽児	Shirahago [?]	vertical white brush, black outline; about 7 fade greys	boss name; reading not shown in the art, check the script; most cells of any name
+bossdemo/obj_name.NCER	title	火黒	Kaguro	vertical white brush, black outline; about 4 greys, with split offset copies	boss name; past the cut-off of sheet002
+bossdemo/obj_name.NCER	label	タッチ！	Touch!	tiny red pixel in a white speech bubble under a pointing hand, 2 cells	past the cut-off of sheet002
+efect_etc/efc_etc01/efc_etc01.NCER	label	タッチ！	Touch!	tiny red pixel in a white speech bubble under a pointing hand, 2 cells	same tiles in efc_etc01.NCBR
+efect_etc/efc_etc02/efc_etc02.NCER	label	タッチ！	Touch!	tiny red pixel in a white speech bubble under a pointing hand, 2 cells	same tiles in efc_etc02.NCBR
+efect_etc/efc_etc03/efc_etc03.NCER	label	タッチ！	Touch!	tiny red pixel in a white speech bubble under a pointing hand, 2 cells	same tiles in efc_etc03.NCBR
+mini_game/mini_g_1/mini_g_dn_0.NCER	button	完	Done	single kanji on diamond badge, 3 states (blue, light blue with yellow, grey)	sheet scrambled (linear bitmap), read from a work/survey_scenes_linear.py render
+mini_game/mini_g_1/mini_g_dn_0.NCER	banner	完成	Complete	large brush, orange-yellow gradient, dark and white outline, 1 colour	sheet scrambled, read from a re-render
+mini_game/mini_g_1/mini_g_dn_0.NCER	label	5 問	5 questions	white rounded, black outline, 1 colour	sheet scrambled, read from a re-render
+mini_game/mini_g_1/mini_g_dn_0.NCER	label	10 問	10 questions	white rounded, black outline, 1 colour	sheet scrambled, read from a re-render
+mini_game/mini_g_1/mini_g_dn_0.NCER	label	20 問	20 questions	white rounded, black outline, 1 colour	sheet scrambled, read from a re-render
+mini_game/mini_g_1/mini_g_dn_0.NCER	label	30 問	30 questions	white rounded, black outline, 1 colour	sheet scrambled, read from a re-render
+mini_game/mini_g_1/mini_g_dn_0.NCER	label	40 問	40 questions	white rounded, black outline, 1 colour	sheet scrambled, read from a re-render
+mini_game/mini_g_1/mini_g_dn_0.NCER	label	50 問	50 questions	white rounded, black outline, 1 colour	sheet scrambled, read from a re-render
+mini_game/mini_g_1/mini_g_up_0.NCER	label	問題数 5 問	Questions: 5	black brush-style, white outline, 1 colour	-
+mini_game/mini_g_1/mini_g_up_0.NCER	label	問題数10問	Questions: 10	black brush-style, white outline, 1 colour	-
+mini_game/mini_g_1/mini_g_up_0.NCER	label	問題数20問	Questions: 20	black brush-style, white outline, 1 colour	-
+mini_game/mini_g_1/mini_g_up_0.NCER	label	問題数30問	Questions: 30	black brush-style, white outline, 1 colour	-
+mini_game/mini_g_1/mini_g_up_0.NCER	label	問題数40問	Questions: 40	black brush-style, white outline, 1 colour	-
+mini_game/mini_g_1/mini_g_up_0.NCER	label	問題数50問	Questions: 50	black brush-style, white outline, 1 colour	-
+mini_game/mini_g_1/mini_g_up_0.NCER	number-suffix	分　　秒	min. / sec.	white brush on black brush stroke, 1 colour	timer bar; digits are drawn before each unit
+mini_game/mini_g_1/mini_g_up_0.NCER	title	修行の成果	Training Results	black brush, white outline, square ornaments at both ends, 1 colour	-
+mini_game/mini_g_1/mini_g_up_0.NCER	other	×不用	X, not needed	tiny plain pixel, dark grey	developer mark on an unused cell; probably never shown
+mini_game/mini_g_1/mini_g_up_0.NCER	number-suffix	位　　分　　秒	place / min. / sec.	white brush on black brush stroke, 1 colour	ranking bar; digits are drawn before each unit
+mini_game/mini_g_1/mini_g_up_0.NCER	title	結果表示	Results	black brush, white outline, square ornaments at both ends, 1 colour	-
+mini_game/mini_g_1/mini_g_up_0.NCER	banner	開始	Start	large brush, orange-yellow gradient, dark and white outline, 1 colour	-
+mini_game/mini_g_1/mini_g_up_0.NCER	banner	終了	Finish	large brush, orange-yellow gradient, dark and white outline, 1 colour	-
+mini_game/mini_g_1/mini_g_up_0.NCER	number-suffix	問目	Question no.	dark red small brush on a red brush ring, 1 colour	digit goes inside the ring
+mini_game/mini_g_1/mini_g_up_0.NCER	sentence	問題数をえらぼう！	Choose the number of questions!	black brush, white outline, 1 colour	-
+mini_game/mini_g_1/mini_g_up_1.NCER	label	問題数　　問	Questions: __	black brush-style (問 larger), white outline, 1 colour	gap for digits
+mini_game/mini_g_1/mini_g_up_1.NCER	number-suffix	分　　秒	min. / sec.	white brush on black brush stroke, 1 colour	timer bar
+mini_game/mini_g_1/mini_g_up_1.NCER	number-suffix	位　　分　　秒	place / min. / sec.	white brush on black brush stroke, 1 colour	ranking bar
+mini_game/mini_g_1/mini_g_up_1.NCER	title	修行の成果	Training Results	black brush, white outline, square ornaments at both ends, 1 colour	-
+mini_game/mini_g_2/mini_g2_dwn_2.NCER	banner	終了	Finish	large brush, orange-yellow gradient, dark and white outline, 1 colour	-
+mini_game/mini_g_2/mini_g2_dwn_2.NCER	banner	開始	Start	large brush, orange-yellow gradient, dark and white outline, 1 colour	-
+mini_game/mini_g_2/mini_g2_up_1.NCER	number-suffix	分　　秒	min. / sec.	white brush on black brush stroke, 1 colour	timer bar
+mini_game/mini_g_2/mini_g2_up_1.NCER	title	結果表示	Results	black brush, white outline, square ornaments at both ends, 1 colour	-
+mini_game/mini_g_2/mini_g2_up_1.NCER	number-suffix	位	place	small white brush, dark outline, on player panel; 2 sizes x 4 colours (red, green, blue, yellow)	part of the panel art
+mini_game/mini_g_2/mini_g2_up_1.NCER	number-suffix	匹	(counter for small animals)	small white brush on black brush stroke, on player panel; 2 sizes x 4 colours (red, green, blue, yellow)	counts cockroaches; part of the panel art
+mini_game/mini_g_3/mini_g3_dw_cha1.NCER	banner	終了	Finish	large brush, dark and white outline, 1 colour	palette wrong on the sheet; probably the usual orange-yellow gradient
+mini_game/mini_g_3/mini_g3_up_cha1.NCER	number-suffix	点	points	small white brush on black brush stroke, 1 colour	score bar
+mini_game/mini_g_3/mini_g3_up_cha1.NCER	title	結果表示	Results	black brush, white outline, square ornaments at both ends, 1 colour	separate title cell
+mini_game/mini_g_3/mini_g3_up_cha1.NCER	number-suffix	位　　点	place / points	white brush on black brush stroke, 1 colour	ranking bar
+mini_game/mini_g_3/mini_g3_up_cha1.NCER	banner	開始	Start	large brush, orange-yellow gradient, dark and white outline, 1 colour	-
+mini_game/mini_g_3/mini_g3_up_cha1.NCER	title	結果表示	Results	black brush, square ornaments at both ends, 1 colour	drawn into the results panel cell
+mini_game/mini_g_3/mini_g3_up_cha1.NCER	sign-in-background	合[?]格[?]	Pass (exam) [?]	faint grey pencil on the daruma doll, 1 colour	watermark behind the results panel; almost invisible
+mini_game/mini_g_4/mini_g4_dw_cha1.NCER	banner	終了	Finish	large brush, orange-yellow gradient, dark and white outline, 1 colour	sheet scrambled (linear bitmap), read from a work/survey_scenes_linear.py render
+mini_game/mini_g_4/mini_g4_dw_cha1.NCER	banner	開始	Start	large brush, orange-yellow gradient, dark and white outline, 1 colour	sheet scrambled, read from a re-render
+mini_game/mini_g_4/mini_g4_dw_cha1.NCER	banner	時間切れ	Time Up	large brush, orange-yellow gradient, dark and white outline, 1 colour	sheet scrambled, read from a re-render
+mini_game/mini_g_4/mini_g4_dw_cha1.NCER	banner	失敗	Failed	large brush, orange-yellow gradient, dark and pale outline, 1 colour	sheet scrambled, read from a re-render
+mini_game/mini_g_4/mini_g4_up_cha1.NCER	number-suffix	点	points	small white brush on black brush stroke, 1 colour	score bar; same cell as 秒
+mini_game/mini_g_4/mini_g4_up_cha1.NCER	number-suffix	秒	sec.	small white brush on black brush stroke, 1 colour	timer bar; same cell as 点
+mini_game/mini_g_4/mini_g4_up_cha1.NCER	title	結果表示	Results	black brush, white outline, square ornaments at both ends, 1 colour	separate title cell
+mini_game/mini_g_4/mini_g4_up_cha1.NCER	number-suffix	位　　点	place / points	white brush on black brush stroke, 1 colour	ranking bar
+mini_game/mini_g_4/mini_g4_up_cha1.NCER	title	結果表示	Results	black brush, square ornaments at both ends, 1 colour	drawn into the results panel cell
+mini_game/mini_g_4/mini_g4_up_cha1.NCER	sign-in-background	合[?]格[?]	Pass (exam) [?]	faint grey pencil on the daruma doll, 1 colour	watermark behind the results panel; almost invisible
+obj/main_menu/m_menu_l.NCER	button	シナリオモード	Scenario Mode	navy bold rounded with shadow, 2 states (grey-blue, yellow)	leftover from an Eyeshield 21 game; probably never shown
+obj/main_menu/m_menu_l.NCER	button	試合モード	Match Mode	navy bold rounded with shadow, 2 states (grey-blue, yellow)	Eyeshield 21 leftover; probably never shown
+obj/main_menu/m_menu_l.NCER	button	オマケモード	Extras Mode	navy bold rounded with shadow, 3 states (grey-blue, yellow, disabled grey)	Eyeshield 21 leftover; probably never shown
+obj/main_menu/m_menu_l.NCER	title	モードセレクト	Mode Select	orange bold, navy outline, 1 colour	Eyeshield 21 leftover; probably never shown
+obj/sousa/sousa.NCER	title	操作説明	Controls	orange bold on navy bar, 1 colour	Eyeshield 21 leftover; probably never shown
+obj/title/sita_obj.NCER	logo	アイシールド21	Eyeshield 21	slanted logo, red-yellow gradient, green field pattern in 21, 1 colour	Eyeshield 21 leftover; sheet scrambled (linear bitmap), read from a re-render
+obj/title/sita_obj.NCER	logo	マックスデビルパワー！	Max Devil Power!	small slanted ruby over the English logo MAX DEVILPOWER!, 1 colour	Eyeshield 21 leftover; read from a re-render
+obj/title/sita_obj.NCER	other	©米スタジオ・ビレッジスタジオ/集英社・テレビ東京・NAS	(c) Yone Studio, Village Studio / Shueisha, TV Tokyo, NAS	white bold, black outline, 1 colour, plus broken orange copies	Eyeshield 21 leftover copyright line; followed by (c) 2006 Nintendo in English
+obj/title/sita_obj.NCER	label	タッチでスタート	Touch to Start	white bold, black outline (3 cells), and brown thin pixel on cream (1 cell)	Eyeshield 21 leftover; read from a re-render
+obj/tsusin/font.NCER	other	ぁ-ん ァ-ヶ、。「」 etc.	(full kana and symbol font)	thin white pixel font, 1 colour	font sheet, not a label; Eyeshield 21 communication screen leftover
+obj/tsusin/tsusin.NCER	button	親機	Host	navy bold with shadow, 2 states (yellow, grey-blue)	Eyeshield 21 leftover; probably never shown
+obj/tsusin/tsusin.NCER	button	子機	Client (guest)	navy bold with shadow, 2 states (grey-blue, yellow)	Eyeshield 21 leftover; probably never shown
+obj/tsusin/tsusin.NCER	button	モドル	Back	white bold, navy outline, with arrow, 2 states (dark, light blue)	Eyeshield 21 leftover; probably never shown
+obj/tsusin/tsusin.NCER	title	ともだちとたいせん	Play Against a Friend	orange bold, navy outline, 1 colour	Eyeshield 21 leftover; probably never shown
+obj/tsusin/tsusin.NCER	button	はい	Yes	navy bold with shadow, 2 states (grey-blue, yellow)	Eyeshield 21 leftover; probably never shown
+obj/tsusin/tsusin.NCER	button	いいえ	No	navy bold with shadow, 2 states (grey-blue, yellow)	Eyeshield 21 leftover; probably never shown
+obj/tsusin/tsusin_h.NCER	label	たいせんあいて	Opponent	navy bold on white plate, 1 colour	Eyeshield 21 leftover; probably never shown
+obj/vs/vs_03.NCER	label	泥門デビルバッツ	Deimon Devil Bats	white slanted bold, black outline, 1 colour	Eyeshield 21 leftover team name; English dot-matrix copy beside it
+obj/vs/vs_03.NCER	label	恋ヶ浜キューピッド	Koigahama Cupid	white slanted bold, black outline, 1 colour	Eyeshield 21 leftover team name
+obj/vs/vs_03.NCER	label	王城ホワイトナイツ	Ojo White Knights	white slanted bold, black outline, 1 colour	Eyeshield 21 leftover team name
+obj/vs/vs_03.NCER	label	賊学カメレオンズ	Zokugaku Chameleons	white slanted bold, black outline, 1 colour	Eyeshield 21 leftover team name
+obj/vs/vs_03.NCER	label	西部ワイルドガンマンズ	Seibu Wild Gunmans	white slanted bold, black outline, 1 colour	Eyeshield 21 leftover team name
+obj/vs/vs_03.NCER	label	太陽スフィンクス	Taiyo Sphinx	white slanted bold, black outline, 1 colour	Eyeshield 21 leftover team name
+obj/vs/vs_03.NCER	label	ＮＡＳＡエイリアンズ	NASA Aliens	white slanted bold, black outline, 1 colour	Eyeshield 21 leftover team name
+obj/vs/vs_03.NCER	label	エディットチーム	Edit Team	white slanted bold, black outline, 1 colour	Eyeshield 21 leftover team name
+obj/vs/vs_03.NCER	label	巨深ポセイドン	Kyoshin Poseidon	white slanted bold, black outline, 1 colour	Eyeshield 21 leftover team name
+obj/vs/vs_03.NCER	label	エディット	Edit	small white bold, black outline, over a large A (red), B (blue) or C (green)	Eyeshield 21 leftover; 3 cells
+opening_ending/end_credit/end01_ss01.NSCR	sign-in-background	替	Swap (switch character)	white kanji on diamond HUD badge, sepia, 1 state	tiny HUD icon inside a game screenshot; same glyph as ui/ui_night/ui01_obj_dn
+opening_ending/end_credit/end01_ss01.NSCR	sign-in-background	滅	Metsu (Destroy)	white kanji on diamond HUD badge, sepia, 1 state	tiny HUD icon inside a game screenshot; same glyph as ui/ui_night/ui01_obj_dn
+opening_ending/end_credit/end01_ss02.NSCR	sign-in-background	テニス	Tennis	3 pale square plates on the court fence, sepia, 1 state	inside a game screenshot; テ partly hidden by the enemy; the stage map probably holds the same sign (not checked)
+opening_ending/end_credit/end01_ss03.NSCR	sign-in-background	替	Swap (switch character)	white kanji on diamond HUD badge, sepia, 1 state	tiny HUD icon inside a game screenshot
+opening_ending/end_credit/end01_ss03.NSCR	sign-in-background	滅[?]	Metsu (Destroy)	pale kanji on diamond HUD badge, sepia, disabled state	too faint to read alone; identified by position from end01_ss01
+opening_ending/end_credit/end01_ss04.NSCR	sign-in-background	替	Swap (switch character)	white kanji on diamond HUD badge, sepia, 1 state	tiny HUD icon inside a game screenshot
+opening_ending/end_credit/end01_ss04.NSCR	sign-in-background	滅[?]	Metsu (Destroy)	pale kanji on diamond HUD badge, sepia, disabled state	too faint to read alone; identified by position from end01_ss01
+opening_ending/end_credit/end02_chr01.NSCR	sign-in-background	替	Swap (switch character)	kanji on diamond HUD badge, 1 state	tiny HUD icon inside a game screenshot; palette wrong on the sheet
+opening_ending/end_credit/end02_chr01.NSCR	sign-in-background	滅[?]	Metsu (Destroy)	pale kanji on diamond HUD badge, disabled state	too faint to read alone; identified by position from end01_ss01
+opening_ending/end_credit/end02_chr08.NSCR	logo	結界師	Kekkaishi	large brush logo, gradient fill, black and white outline, 1 colour	main title line of the game logo
+opening_ending/end_credit/end02_chr08.NSCR	logo	黒芒楼襲来(こくぼうろうしゅうらい)	Kokubourou Shuurai (The Kokubourou Attack)	small brush subtitle on a cloud plate, gradient, 1 colour	furigana is one line under the kanji, almost unreadable at this size
+opening_ending/epilogue/epi_obj.NCER	sentence	冬も近いというのに	Though winter is near,	white brush, black outline, 1 colour	epilogue line 1; every epilogue row is its own cell
+opening_ending/epilogue/epi_obj.NCER	sentence	満開の花を咲かせている桜…	the cherry tree stands in full bloom...	white brush, black outline, 1 colour	epilogue line 2
+opening_ending/epilogue/epi_obj.NCER	sentence	それを眺め、開祖・間時守は	Gazing at it, the founder, Hazama Tokimori,	white brush, black outline, 1 colour	epilogue line 3
+opening_ending/epilogue/epi_obj.NCER	sentence	「見る者を浮かれさせ、	"It makes all who see it giddy,	white brush, black outline, 1 colour	epilogue line 4; opens the quotation
+opening_ending/epilogue/epi_obj.NCER	sentence	平常心じゃいられなくする桜	a cherry tree that robs them of their calm.	white brush, black outline, 1 colour	epilogue line 5
+opening_ending/epilogue/epi_obj.NCER	sentence	それこそが烏森のツボ」	That is the very essence of Karasumori,"	white brush, black outline, 1 colour	epilogue line 6; closes the quotation
+opening_ending/epilogue/epi_obj.NCER	sentence	と言った…	he said...	white brush, black outline, 1 colour	epilogue line 7
+opening_ending/epilogue/epi_obj.NCER	sentence	季節はずれの桜が咲く不思議な土地、	A mysterious land where cherries bloom out of season,	white brush, black outline, 1 colour	epilogue line 8
+opening_ending/epilogue/epi_obj.NCER	sentence	烏森	Karasumori	white brush, black outline, 1 colour	epilogue line 9; separate cell
+opening_ending/epilogue/epi_obj.NCER	sentence	大切な誰かを守る為に戦う者	Those who fight to protect someone dear	white brush, black outline, 1 colour	epilogue line 10
+opening_ending/epilogue/epi_obj.NCER	sentence	己の使命に誇(ほこ)りを持ち戦う者	Those who fight with pride in their mission	white brush, black outline, 1 colour	epilogue line 11
+opening_ending/epilogue/epi_obj.NCER	sentence	力を求める様々な妖	The many ayakashi who seek power	white brush, black outline, 1 colour	epilogue line 12
+opening_ending/epilogue/epi_obj.NCER	sentence	烏森は訪れるすべての者の望みに手を貸す	Karasumori lends a hand to the wishes of all who come	white brush, black outline, 1 colour	epilogue line 13
+opening_ending/epilogue/epi_obj.NCER	sentence	平穏(へいおん)が訪れるその日まで	Until the day peace comes	white brush, black outline, 1 colour	epilogue line 14
+opening_ending/epilogue/epi_obj.NCER	sentence	結界師の戦いは終わらない	the kekkaishi's battle will not end	white brush, black outline, 1 colour	epilogue line 15
+opening_ending/epilogue/epi_obj.NCER	sentence	結界師、墨村良守と雪村時音は	The kekkaishi Sumimura Yoshimori and Yukimura Tokine	white brush, black outline, 1 colour	epilogue line 16
+opening_ending/epilogue/epi_obj.NCER	sentence	烏森の地を妖から守る為、	to protect the land of Karasumori from ayakashi,	white brush, black outline, 1 colour	epilogue line 17
+opening_ending/epilogue/epi_obj.NCER	sentence	これからも戦い続ける…	will go on fighting...	white brush, black outline, 1 colour	epilogue line 18
+opening_ending/prologue/pro_up_obj.NCER	sentence	その昔、 / 烏森(からすもり)は異常なほど霊的エネルギーの高い / 烏森家(からすもりけ)という一族が治めていた。	Long ago, Karasumori, a place of abnormally high spiritual energy, was ruled by a clan called the Karasumori.	white brush, black outline, thin pixel furigana, 1 colour	prologue block 1; one cell, 3 lines (/ = line break)
+opening_ending/prologue/pro_up_obj.NCER	sentence	そこへ、 / 妖退治(あやかしたいじ)の専門家として呼ばれたのが / 「結界師(けっかいし)」の開祖(かいそ)・間時守(はざまときもり)である。	The expert called there to exterminate ayakashi was Hazama Tokimori, founder of the "kekkaishi".	white brush, black outline, thin pixel furigana, 1 colour	prologue block 2; one cell, 3 lines
+opening_ending/prologue/pro_up_obj.NCER	sentence	その後烏森家は滅びたが、 / 不思議な力は今なおこの地に残り、 / 妖(あやかし)を呼び寄せ続けていた。	The Karasumori clan later died out, but the mysterious power remains in this land and kept drawing ayakashi.	white brush, black outline, thin pixel furigana, 1 colour	prologue block 3; one cell, 3 lines
+opening_ending/prologue/pro_up_obj.NCER	sentence	結界師は家業(かぎょう)として代々伝わり、 / 現在は二人の結界師、 / 墨村良守(すみむらよしもり)と雪村時音(ゆきむらときね)がこの地を守っている。	The kekkaishi trade was handed down as a family business; today two kekkaishi, Sumimura Yoshimori and Yukimura Tokine, protect this land.	white brush, black outline, thin pixel furigana, 1 colour	prologue block 4; one cell, 3 lines
+opening_ending/prologue/pro_up_obj.NCER	sentence	二人は共に間流(はざまりゅう)２２代目の当主候補(とうしゅこうほ)であり、 / 墨村家(すみむらけ)と雪村家(ゆきむらけ)は / どちらが正統な継承者(けいしょうしゃ)であるかを / ４００年以上も争ってきた間柄である。	Both are candidates for 22nd head of the Hazama school, and the Sumimura and Yukimura families have disputed for over 400 years which is the rightful successor.	white brush, black outline, thin pixel furigana, 1 colour	prologue block 5; one cell, 4 lines
+opening_ending/prologue/pro_up_obj.NCER	sentence	過去に自分の失態(しったい)によって / 時音に大怪我(おおけが)を負わせてしまった良守は、	Yoshimori, whose blunder in the past left Tokine badly injured,	white brush, black outline, thin pixel furigana, 1 colour	prologue block 6; one cell, 2 lines; continues in block 7
+opening_ending/prologue/pro_up_obj.NCER	sentence	二度と時音を傷つけないために、 / 強くなることを固く誓ったのだった。	firmly vowed to grow strong so that Tokine would never be hurt again.	white brush, black outline, 1 colour	prologue block 7; one cell, 2 lines
+opening_ending/prologue/pro_up_obj.NCER	sentence	そして今。 / 二人は結界師として / 今日も妖のはびこる地、 / 烏森を守る為に戦っている。	And now. As kekkaishi, the two fight again today to protect Karasumori, a land overrun by ayakashi.	white brush, black outline, 1 colour	prologue block 8; one cell, 4 lines
+ui/ui_bs01/ui22_obj_dn.NCER	button	もどる	Back	black brush on white wood-arrow plate, 2 states	-
+ui/ui_bs01/ui22_obj_dn.NCER	sentence	参加プレイヤーを待っています・・・	Waiting for players to join...	black brush, white outline, 4 frames (0-3 dots)	2 lines
+ui/ui_bs01/ui22_obj_dn.NCER	sentence	データを送っています・・・	Sending data...	black brush, white outline, 4 frames (0-3 dots)	1 line
+ui/ui_bs01/ui22_obj_dn.NCER	sentence	完了しました。	Completed.	black brush, white outline, 1 colour	-
+ui/ui_bs01/ui22_obj_dn.NCER	title	スコアアタック	Score Attack	beige brush, dark outline, 1 colour	-
+ui/ui_bs01/ui22_obj_dn.NCER	title	チャレンジモード	Challenge Mode	beige brush, dark outline, 1 colour	-
+ui/ui_bs01/ui22_obj_dn.NCER	button	ダウンロード開始！	Start Download!	brush on blue button, 3 states (normal, pressed, grey)	-
+ui/ui_bs01/ui22_obj_dn.NCER	button	ゲームスタート！	Game Start!	brush on red button, 6 states (4 red pulse shades, pressed, grey)	-
+ui/ui_bs01/ui22_obj_up.NCER	title	参加プレイヤー	Participating Players	black brush, white outline, 1 colour	wisp icon each side
+ui/ui_bs01/ui22_obj_up.NCER	title	ルール	Rules	red brush, white outline, 1 colour	-
+ui/ui_bs02/ui23_obj_dn.NCER	button	ひとりで戦う！	Fight Alone!	red-yellow gradient brush on black banner, 2 states	-
+ui/ui_bs02/ui23_obj_dn.NCER	button	ふたりで戦う！	Fight Together!	green-yellow gradient brush on black banner, 2 states	wireless icon at left
+ui/ui_bs02/ui23_obj_dn.NCER	button	親機になる！	Be the Host!	red-yellow gradient brush on black banner, 2 states	-
+ui/ui_bs02/ui23_obj_dn.NCER	button	子機になる！	Join as Guest!	green-yellow gradient brush on black banner, 2 states	-
+ui/ui_bs02/ui23_obj_dn.NCER	button	もどる	Back	black brush on white wood-arrow plate, 2 states	-
+ui/ui_bs02/ui23_obj_dn.NCER	button	ランキング	Ranking	brush on purple button, 2 states	-
+ui/ui_bs02/ui23_obj_dn02.NCER	label	親機	Host	red-yellow gradient brush, black outline, 2 states	top of the Yoshimori card
+ui/ui_bs02/ui23_obj_dn02.NCER	label	子機	Guest	green-yellow gradient brush, black outline, 2 states	top of the Tokine card
+ui/ui_bs02/ui23_obj_dn02.NCER	button	良守でいく！	Go with Yoshimori!	outlined gradient brush (name red-yellow, rest yellow), 2 states	2 lines over character art
+ui/ui_bs02/ui23_obj_dn02.NCER	button	時音でいく！	Go with Tokine!	outlined gradient brush (name green-yellow, rest yellow), 2 states	2 lines over character art
+ui/ui_bs02/ui23_obj_dn02.NCER	button	もどる	Back	black brush on white wood-arrow plate, 2 states	-
+ui/ui_bs05/ui27_bg_up02.NSCR	number-suffix	分	minutes	black brush, white outline, on black stroke, 1 colour	game draws digits before it
+ui/ui_bs05/ui27_bg_up02.NSCR	number-suffix	秒	seconds	black brush, white outline, on black stroke, 1 colour	game draws digits before it
+ui/ui_bs05/ui27_obj_up.NCER	label	天[?]	Ten (short for Tenketsu)	brush with trailing stroke, 1 colour	solid magenta silhouette; read from the same shape in ui_night/ui01_obj_up.NCER
+ui/ui_bs05/ui27_obj_up.NCER	label	良守	Yoshimori	gradient brush, white outline, 1 colour	wisp icon each side
+ui/ui_bs05/ui27_obj_up.NCER	label	時音	Tokine	gradient brush, white outline, 1 colour	wisp icon each side
+ui/ui_bs06/ui30_bg_up02.NSCR	number-suffix	分	minutes	black brush, white outline, on black stroke, 1 colour	game draws digits before it
+ui/ui_bs06/ui30_bg_up02.NSCR	number-suffix	秒	seconds	black brush, white outline, on black stroke, 1 colour	game draws digits before it
+ui/ui_bs06/ui30_obj_up.NCER	label	天[?]	Ten (short for Tenketsu)	brush with trailing stroke, 1 colour	solid magenta silhouette; read from the same shape in ui_night/ui01_obj_up.NCER
+ui/ui_bs06/ui30_obj_up.NCER	label	良守	Yoshimori	gradient brush, white outline, 1 colour	wisp icon each side
+ui/ui_bs06/ui30_obj_up.NCER	label	時音	Tokine	gradient brush, white outline, 1 colour	wisp icon each side
+ui/ui_c/ui15_bg_dn.NSCR	other	©田辺イエロウ／小学館・読売テレビ・サンライズ 2006	(C) Yellow Tanabe / Shogakukan, Yomiuri TV, Sunrise 2006	small type, 1 colour	copyright line; the (C)2008 NBGI line below is English
+ui/ui_cha/ui09_obj_dn.NCER	button	良守でいく！	Go with Yoshimori!	outlined gradient brush (name red-yellow, rest yellow), 2 states	2 lines over character art
+ui/ui_cha/ui09_obj_dn.NCER	button	時音でいく！	Go with Tokine!	outlined gradient brush (name green-yellow, rest yellow), 2 states	2 lines over character art
+ui/ui_cha/ui09_obj_dn.NCER	button	もどる	Back	black brush on white wood-arrow plate, 2 states	-
+ui/ui_cha/ui09_obj_dn_new.NCER	button	良守[?] 時音[?] でいく！	Go with Yoshimori & Tokine!	outlined brush, 2 states	solid magenta silhouette; names inferred from the characters pictured and the shapes
+ui/ui_cha/ui09_obj_dn_new.NCER	button	正守[?] でいく！	Go with Masamori!	outlined brush, 2 states	solid magenta silhouette; name inferred from the character pictured and the shape
+ui/ui_cha/ui09_obj_dn_new.NCER	button	もどる	Back	black brush on white wood-arrow plate, 2 states	-
+ui/ui_cha/ui09_obj_up.NCER	banner	どっちであそぶ？	Which one will you play as?	black brush on red scroll, 1 colour	-
+ui/ui_cl01/ui03_bg_dn02.NSCR	other	合格[?]	Pass (exam success)	faint grey brush on a daruma doll, 1 colour	background decoration, barely visible
+ui/ui_cl01/ui03_obj_dn.NCER	title	ステージリザルト	Stage Results	beige brush, dark outline, 1 colour	in 2 layout cells
+ui/ui_cl01/ui03_obj_dn.NCER	label	たおした妖ポイント	Defeated Ayakashi Points	black brush, white outline, 1 colour	in 2 layout cells
+ui/ui_cl01/ui03_obj_dn.NCER	label	クリアボーナスポイント	Clear Bonus Points	black brush, white outline, 1 colour	in 2 layout cells
+ui/ui_cl01/ui03_obj_dn.NCER	label	取得合計	Total Earned	black brush, white outline, 1 colour	in 2 layout cells
+ui/ui_cl01/ui03_obj_dn.NCER	label	トータル天穴ポイント	Total Tenketsu Points	red brush, white outline, 1 colour	in the first layout cell only
+ui/ui_cl01/ui03_obj_dn.NCER	sentence	結界攻撃力 が あがった！	Kekkai Attack went up!	brush, white outline; keyword red, rest black	-
+ui/ui_cl01/ui03_obj_dn.NCER	sentence	結界耐久力 が あがった！	Kekkai Durability went up!	brush, white outline; keyword red, rest black	-
+ui/ui_cl01/ui03_obj_dn.NCER	sentence	結界個数 が ふえた！	Number of Kekkai increased!	brush, white outline; keyword red, rest black	-
+ui/ui_cl01/ui03_obj_dn.NCER	sentence	体力 が ふえた！	Health increased!	brush, white outline; keyword red, rest black	-
+ui/ui_cl01/ui03_obj_dn.NCER	sentence	棒結界 が 使えるようになった！	You can now use Pole Kekkai!	brush, white outline; keyword red, rest black	-
+ui/ui_cl01/ui03_obj_dn.NCER	sentence	結界はね返し が 使えるようになった！	You can now use Kekkai Rebound!	brush, white outline; keyword red, rest black	2 lines
+ui/ui_cl01/ui03_obj_dn.NCER	sentence	多重結界 が 使えるようになった！	You can now use Multi-layer Kekkai!	brush, white outline; keyword red, rest black	-
+ui/ui_cl01/ui03_obj_dn.NCER	sentence	ミニゲーム 結界術修行 が あそべるようになった！	Minigame "Kekkai Training" is now playable!	brush, white outline; keyword red, rest black	2 lines
+ui/ui_cl01/ui03_obj_dn.NCER	sentence	ミニゲーム 情熱のトルネード が あそべるようになった！	Minigame "Tornado of Passion" is now playable!	brush, white outline; keyword red, rest black	2 lines
+ui/ui_cl01/ui03_obj_dn.NCER	sentence	ミニゲーム 結界リフティング が あそべるようになった！	Minigame "Kekkai Lifting" is now playable!	brush, white outline; keyword red, rest black	2 lines
+ui/ui_cl01/ui03_obj_dn.NCER	sentence	時音モード が あそべるようになった！	Tokine Mode is now playable!	brush, white outline; keyword red, rest black	2 lines
+ui/ui_cl01/ui03_obj_dn.NCER	sentence	ボスモード が あそべるようになった！	Boss Mode is now playable!	brush, white outline; keyword red, rest black	2 lines
+ui/ui_cl01/ui03_obj_dn.NCER	label	タッチ！[?]	Touch!	tiny pixel text in speech bubble, 2 frames	solid magenta silhouette; text inferred from the same bubble in ui_load/ui07_obj_dn.NCER
+ui/ui_cl01/ui03_obj_up.NCER	banner	ステージクリア！	Stage Clear!	large red-yellow gradient brush, black outline, 1 colour	one cell per character (8) plus pieces of the assembled line
+ui/ui_cl02/ui04_obj_up.NCER	banner	滅	Metsu (Destroy)	large brush, 2 cells	palette set at run time; one cell has the last stroke split off
+ui/ui_item/ui12_obj_dn01.NCER	title	ステータス	Status	outlined slanted brush, 1 colour	palette set at run time
+ui/ui_item/ui12_obj_dn01.NCER	label	良守	Yoshimori	outlined brush, 1 colour	palette set at run time
+ui/ui_item/ui12_obj_dn01.NCER	label	時音	Tokine	outlined brush, 1 colour	palette set at run time
+ui/ui_item/ui12_obj_dn01.NCER	label	正守	Masamori	red-yellow gradient brush, black outline, 1 colour	-
+ui/ui_item/ui12_obj_dn01.NCER	label	レベル	Level	outlined brush, 1 colour	normal layout only
+ui/ui_item/ui12_obj_dn01.NCER	label	ライフ	Life	outlined brush, 1 colour	in 2 layout cells (normal, Masamori)
+ui/ui_item/ui12_obj_dn01.NCER	label	結界攻撃力	Kekkai Attack	outlined brush, 1 colour	in 2 layout cells (normal, Masamori)
+ui/ui_item/ui12_obj_dn01.NCER	label	結界耐久力	Kekkai Durability	outlined brush, 1 colour	in 2 layout cells (normal, Masamori)
+ui/ui_item/ui12_obj_dn01.NCER	label	累計天穴ポイント	Cumulative Tenketsu Points	outlined brush, 1 colour	normal layout only
+ui/ui_item/ui12_obj_dn01.NCER	label	天穴ポイント	Tenketsu Points	outlined brush, 1 colour	Masamori layout only
+ui/ui_item/ui12_obj_dn01.NCER	label	結界数	Number of Kekkai	outlined brush, 1 colour	in 2 layout cells (normal, Masamori)
+ui/ui_item/ui12_obj_dn01.NCER	button	アイテム	Items	brush on octagonal button, 2 states	palette set at run time
+ui/ui_item/ui12_obj_dn02.NCER	button	戻	Back (short for 戻る)	single kanji on diamond badge, 2 states	palette set at run time
+ui/ui_item/ui12_obj_dn02.NCER	button	ステータス	Status	brush on octagonal button, 2 states	also inside a layout cell
+ui/ui_item/ui12_obj_dn02.NCER	button	つかう	Use	brush on octagonal button, 2 states	also inside a layout cell
+ui/ui_item/ui12_obj_dn02.NCER	button	やめる	Cancel	brush on octagonal button, 2 states	also inside a layout cell
+ui/ui_item/ui12_obj_dn02.NCER	title	アイテム	Items	outlined slanted brush, 1 colour	in 2 layout cells
+ui/ui_load/ui07_obj_dn.NCER	button	もどる	Back	black brush on white wood-arrow plate, 2 states	-
+ui/ui_load/ui07_obj_dn.NCER	label	データがありません	No data	white brush on grey banner, 1 state	empty save slot
+ui/ui_load/ui07_obj_dn.NCER	chapter-card	第1章	Chapter 1	white brush, black outline, 1 colour	save-slot label
+ui/ui_load/ui07_obj_dn.NCER	chapter-card	第2章	Chapter 2	white brush, black outline, 1 colour	save-slot label
+ui/ui_load/ui07_obj_dn.NCER	chapter-card	第3章	Chapter 3	white brush, black outline, 1 colour	save-slot label
+ui/ui_load/ui07_obj_dn.NCER	chapter-card	第4章	Chapter 4	white brush, black outline, 1 colour	save-slot label
+ui/ui_load/ui07_obj_dn.NCER	chapter-card	第5章	Chapter 5	white brush, black outline, 1 colour	save-slot label
+ui/ui_load/ui07_obj_dn.NCER	chapter-card	第6章	Chapter 6	white brush, black outline, 1 colour	save-slot label
+ui/ui_load/ui07_obj_dn.NCER	chapter-card	第7章	Chapter 7	white brush, black outline, 1 colour	save-slot label
+ui/ui_load/ui07_obj_dn.NCER	chapter-card	第8章	Chapter 8	white brush, black outline, 1 colour	save-slot label
+ui/ui_load/ui07_obj_dn.NCER	label	良守・時音	Yoshimori & Tokine	red-yellow gradient brush, black outline, 1 colour	one more cell shows a slice across this and the next label
+ui/ui_load/ui07_obj_dn.NCER	label	正守	Masamori	red-yellow gradient brush, black outline, 1 colour	-
+ui/ui_load/ui07_obj_dn.NCER	sentence	場所がいっぱいです。消すデータをえらんでください。	No space left. Choose the data to erase.	black brush on red scroll, 1 colour	3 lines
+ui/ui_load/ui07_obj_dn.NCER	sentence	このデータを消して、ゲームを始めます。よろしいですか？	This data will be erased and the game will start. Is that OK?	black brush on red scroll, 1 colour	3 lines
+ui/ui_load/ui07_obj_dn.NCER	button	やめる	Cancel	brush on red button, 2 states	-
+ui/ui_load/ui07_obj_dn.NCER	button	はい	Yes	brush on green button, 2 states	-
+ui/ui_load/ui07_obj_dn.NCER	label	タッチ！	Touch!	tiny red pixel text in speech bubble, 2 frames	pointing hand above
+ui/ui_load/ui07_obj_up.NCER	banner	データをえらぼう！	Choose your data!	black brush on red scroll, 1 colour	-
+ui/ui_map_name/map_name.NCER	label	烏森学園校舎前	Karasumori Academy, Front of School	white serif, dark outline and tan shadow, 1 colour	area name
+ui/ui_map_name/map_name.NCER	label	通用門付近	Near the Side Gate	white serif, dark outline and tan shadow, 1 colour	area name
+ui/ui_map_name/map_name.NCER	label	中等部	Middle School Division	white serif, dark outline and tan shadow, 1 colour	area name
+ui/ui_map_name/map_name.NCER	label	高等部	High School Division	white serif, dark outline and tan shadow, 1 colour	area name
+ui/ui_map_name/map_name.NCER	label	プール付近	Near the Pool	white serif, dark outline and tan shadow, 1 colour	area name
+ui/ui_map_name/map_name.NCER	label	グラウンド	Sports Ground	white serif, dark outline and tan shadow, 1 colour	area name
+ui/ui_map_name/map_name.NCER	label	校舎裏	Behind the School	white serif, dark outline and tan shadow, 1 colour	area name
+ui/ui_map_name/map_name.NCER	label	校舎屋上	School Rooftop	white serif, dark outline and tan shadow, 1 colour	area name
+ui/ui_map_name/map_name.NCER	label	黒芒楼	Kokubourou	white serif, dark outline and tan shadow, 1 colour	area name
+ui/ui_map_name/map_name.NCER	banner	戦闘開始	Battle Start	huge orange-red gradient brush, white outline, 1 colour + white flash silhouette	4 single-character cells plus the assembled line; tiles in map_name.NCBR
+ui/ui_map_name/map_name2.NCER	banner	戦闘終了	Battle Over	huge green-yellow gradient brush, white outline, 1 colour + white flash silhouette	4 single-character cells plus the assembled line; tiles in map_name2.NCBR
+ui/ui_map_name/map_name3.NCER	label	烏森学園校舎前	Karasumori Academy, Front of School	white serif, dark outline and tan shadow, 1 colour	area name
+ui/ui_map_name/map_name3.NCER	label	通用門付近	Near the Side Gate	white serif, dark outline and tan shadow, 1 colour	area name
+ui/ui_map_name/map_name3.NCER	label	中等部	Middle School Division	white serif, dark outline and tan shadow, 1 colour	area name
+ui/ui_map_name/map_name3.NCER	label	高等部	High School Division	white serif, dark outline and tan shadow, 1 colour	area name
+ui/ui_map_name/map_name3.NCER	label	プール付近	Near the Pool	white serif, dark outline and tan shadow, 1 colour	area name
+ui/ui_map_name/map_name3.NCER	label	グラウンド	Sports Ground	white serif, dark outline and tan shadow, 1 colour	area name
+ui/ui_map_name/map_name3.NCER	label	校舎裏	Behind the School	white serif, dark outline and tan shadow, 1 colour	area name
+ui/ui_map_name/map_name3.NCER	label	校舎屋上	School Rooftop	white serif, dark outline and tan shadow, 1 colour	area name
+ui/ui_map_name/map_name3.NCER	banner	ボスを探せ！	Find the Boss!	huge orange-red gradient brush, white outline, 1 colour + white flash silhouette	6 single-character cells plus the assembled line; tiles in map_name3.NCBR
+ui/ui_mess/ui29_obj_dn.NCER	sentence	ミニゲーム 結界術修行 が あそべるようになった！	Minigame "Kekkai Training" is now playable!	brush, white outline; keyword red, rest black	2 lines
+ui/ui_mess/ui29_obj_dn.NCER	sentence	ミニゲーム 情熱のトルネード が あそべるようになった！	Minigame "Tornado of Passion" is now playable!	brush, white outline; keyword red, rest black	2 lines
+ui/ui_mess/ui29_obj_dn.NCER	sentence	ミニゲーム 結界リフティング が あそべるようになった！	Minigame "Kekkai Lifting" is now playable!	brush, white outline; keyword red, rest black	2 lines
+ui/ui_mess/ui29_obj_dn.NCER	sentence	ミニゲーム 結界コンビネーション が あそべるようになった！	Minigame "Kekkai Combination" is now playable!	brush, white outline; keyword red, rest black	2 lines
+ui/ui_mess/ui29_obj_dn.NCER	sentence	「はじめから」で 正守 が 使えるようになった！	You can now use Masamori from "New Game"!	brush, white outline; keyword red, rest black	2 lines; quotes the ui08 menu button
+ui/ui_mess/ui29_obj_dn.NCER	sentence	チャレンジモード が あそべるようになった！	Challenge Mode is now playable!	brush, white outline; keyword red, rest black	2 lines
+ui/ui_mess/ui29_obj_dn.NCER	sentence	スコアアタック が あそべるようになった！	Score Attack is now playable!	brush, white outline; keyword red, rest black	2 lines
+ui/ui_mess/ui29_obj_dn.NCER	label	タッチ！[?]	Touch!	tiny pixel text in speech bubble, 2 frames	solid magenta silhouette; text inferred from the same bubble in ui_load/ui07_obj_dn.NCER
+ui/ui_mi01/ui13_obj_dn.NCER	button	結界術修行・改	Kekkai Training: Revised	red-yellow gradient brush on black banner, 3 states (normal, pressed, grey)	-
+ui/ui_mi01/ui13_obj_dn.NCER	button	情熱のトルネード	Tornado of Passion	green-yellow gradient brush on black banner, 3 states (normal, pressed, grey)	-
+ui/ui_mi01/ui13_obj_dn.NCER	button	結界リフティング	Kekkai Lifting	red-yellow gradient brush on black banner, 3 states (normal, pressed, grey)	-
+ui/ui_mi01/ui13_obj_dn.NCER	button	結界コンビネーション	Kekkai Combination	green-yellow gradient brush on black banner, 3 states (normal, pressed, grey)	katakana condensed
+ui/ui_mi01/ui13_obj_dn.NCER	button	ひとりであそぶ	Play Alone	red-yellow gradient brush on black banner, 2 states	-
+ui/ui_mi01/ui13_obj_dn.NCER	button	みんなとあそぶ	Play with Everyone	green-yellow gradient brush on black banner, 2 states	wireless icon at left
+ui/ui_mi01/ui13_obj_dn.NCER	button	もどる	Back	black brush on white wood-arrow plate, 2 states	-
+ui/ui_mi01/ui13_obj_dn.NCER	button	ランキング	Ranking	brush on purple button, 2 states	-
+ui/ui_mi01/ui13_obj_up.NCER	banner	ゲームをえらぼう！	Choose a game!	black brush on red scroll, 1 colour	-
+ui/ui_mi02/ui20_obj_dn.NCER	button	もどる	Back	black brush on white wood-arrow plate, 2 states	-
+ui/ui_mi02/ui20_obj_dn.NCER	sentence	参加プレイヤーを待っています・・・	Waiting for players to join...	black brush, white outline, 4 frames (0-3 dots)	2 lines
+ui/ui_mi02/ui20_obj_dn.NCER	sentence	データを転送しています・・・	Transferring data...	black brush, white outline, 4 frames (0-3 dots)	1 line
+ui/ui_mi02/ui20_obj_dn.NCER	sentence	完了しました。	Completed.	black brush, white outline, 1 colour	-
+ui/ui_mi02/ui20_obj_dn.NCER	sentence	バックアップエラー	Backup error	black brush, white outline, 1 colour	-
+ui/ui_mi02/ui20_obj_dn.NCER	button	ゲームを配る！	Distribute the Game!	brush on blue button, 3 states (normal, pressed, grey)	-
+ui/ui_mi02/ui20_obj_dn.NCER	title	結界術修行・改	Kekkai Training: Revised	beige brush, dark outline, 1 colour	-
+ui/ui_mi02/ui20_obj_dn.NCER	title	情熱のトルネード	Tornado of Passion	beige brush, dark outline, 1 colour	-
+ui/ui_mi02/ui20_obj_dn.NCER	title	結界リフティング	Kekkai Lifting	beige brush, dark outline, 1 colour	-
+ui/ui_mi02/ui20_obj_dn.NCER	title	結界コンビネーション	Kekkai Combination	beige brush, dark outline, 1 colour	katakana condensed
+ui/ui_mi02/ui20_obj_dn.NCER	button	ゲームスタート！	Game Start!	brush on red button, 6 states (4 red pulse shades, pressed, grey)	-
+ui/ui_mi02/ui20_obj_dn01.NCER	button	もどる	Back	black brush on white wood-arrow plate, 2 states	sheet scrambled (linear bitmap), read from a work/survey_ui_linear.py render
+ui/ui_mi02/ui20_obj_dn01.NCER	sentence	参加プレイヤーを待っています・・・	Waiting for players to join...	black brush, white outline, 4 frames (0-3 dots)	2 lines; sheet scrambled (linear bitmap), read from a work/survey_ui_linear.py render
+ui/ui_mi02/ui20_obj_dn01.NCER	sentence	データを転送しています・・・	Transferring data...	black brush, white outline, 4 frames (0-3 dots)	1 line; sheet scrambled (linear bitmap), read from a work/survey_ui_linear.py render
+ui/ui_mi02/ui20_obj_dn01.NCER	sentence	完了しました。	Completed.	black brush, white outline, 1 colour	sheet scrambled (linear bitmap), read from a work/survey_ui_linear.py render
+ui/ui_mi02/ui20_obj_dn01.NCER	sentence	バックアップエラー	Backup error	black brush, white outline, 1 colour	sheet scrambled (linear bitmap), read from a work/survey_ui_linear.py render
+ui/ui_mi02/ui20_obj_dn01.NCER	button	ゲームを配る！	Distribute the Game!	brush on blue button, 3 states (normal, pressed, grey)	sheet scrambled (linear bitmap), read from a work/survey_ui_linear.py render
+ui/ui_mi02/ui20_obj_dn02.NCER	title	結界術修行・改	Kekkai Training: Revised	beige brush, dark outline, 1 colour	sheet scrambled (linear bitmap), read from a work/survey_ui_linear.py render
+ui/ui_mi02/ui20_obj_dn02.NCER	title	情熱のトルネード	Tornado of Passion	beige brush, dark outline, 1 colour	sheet scrambled (linear bitmap), read from a work/survey_ui_linear.py render
+ui/ui_mi02/ui20_obj_dn02.NCER	title	結界リフティング	Kekkai Lifting	beige brush, dark outline, 1 colour	sheet scrambled (linear bitmap), read from a work/survey_ui_linear.py render
+ui/ui_mi02/ui20_obj_dn02.NCER	title	結界コンビネーション	Kekkai Combination	beige brush, dark outline, 1 colour	katakana condensed; sheet scrambled (linear bitmap), read from a work/survey_ui_linear.py render
+ui/ui_mi02/ui20_obj_dn02.NCER	button	ゲームスタート！	Game Start!	brush on red button, 6 states (4 red pulse shades, pressed, grey)	sheet scrambled (linear bitmap), read from a work/survey_ui_linear.py render
+ui/ui_mi02/ui20_obj_dn02.NCER	banner	キャラクタを選択してね	Select a character	black brush on red scroll, 1 colour	seen in no other UI file; sheet scrambled (linear bitmap), read from a work/survey_ui_linear.py render
+ui/ui_mi02/ui20_obj_dn03.NCER	title	結界術修行	Kekkai Training	beige brush, dark outline, 1 colour	without ・改
+ui/ui_mi02/ui20_obj_dn03.NCER	title	情熱のトルネード	Tornado of Passion	beige brush, dark outline, 1 colour	-
+ui/ui_mi02/ui20_obj_dn03.NCER	title	結界リフティング	Kekkai Lifting	beige brush, dark outline, 1 colour	-
+ui/ui_mi02/ui20_obj_dn03.NCER	button	ゲームスタート！	Game Start!	brush on red button, 6 states (4 red pulse shades, pressed, grey)	-
+ui/ui_mi02/ui20_obj_up.NCER	title	参加プレイヤー	Participating Players	black brush, white outline, 1 colour	wisp icon each side
+ui/ui_mi02/ui20_obj_up.NCER	title	ルール	Rules	red brush, white outline, 1 colour	-
+ui/ui_mi03/ui21_obj_dn.NCER	button	もどる	Back	black brush on white wood-arrow plate, 2 states	-
+ui/ui_mi03/ui21_obj_dn.NCER	number-suffix	位	-th place (rank)	black brush, white outline, 1 colour	5 rows in each of 3 layout cells; digits 1-5 are separate cells
+ui/ui_mi03/ui21_obj_dn.NCER	number-suffix	分	minutes	black brush, white outline, on black stroke, 1 colour	time ranking layout, 5 rows
+ui/ui_mi03/ui21_obj_dn.NCER	number-suffix	秒	seconds	black brush, white outline, on black stroke, 1 colour	time ranking layout, 5 rows
+ui/ui_mi03/ui21_obj_dn.NCER	number-suffix	匹	(counter for creatures)	black brush, white outline, on black stroke, 1 colour	creature-count ranking layout, 5 rows
+ui/ui_mi03/ui21_obj_dn.NCER	number-suffix	点	points	black brush, white outline, on black stroke, 1 colour	score ranking layout, 5 rows
+ui/ui_mi03/ui21_obj_dn.NCER	title	結界術修行・改 5問	Kekkai Training: Revised, 5 Questions	beige brush, dark outline, 1 colour	-
+ui/ui_mi03/ui21_obj_dn.NCER	title	結界術修行・改 10問	Kekkai Training: Revised, 10 Questions	beige brush, dark outline, 1 colour	-
+ui/ui_mi03/ui21_obj_dn.NCER	title	結界術修行・改 20問	Kekkai Training: Revised, 20 Questions	beige brush, dark outline, 1 colour	-
+ui/ui_mi03/ui21_obj_dn.NCER	title	結界術修行・改 50問	Kekkai Training: Revised, 50 Questions	beige brush, dark outline, 1 colour	-
+ui/ui_mi03/ui21_obj_dn.NCER	title	情熱のトルネード	Tornado of Passion	beige brush, dark outline, 1 colour	-
+ui/ui_mi03/ui21_obj_dn.NCER	title	結界リフティング	Kekkai Lifting	beige brush, dark outline, 1 colour	-
+ui/ui_mi03/ui21_obj_dn.NCER	title	結界コンビネーション	Kekkai Combination	beige brush, dark outline, 1 colour	katakana condensed
+ui/ui_mi03/ui21_obj_dn.NCER	title	チャレンジモード	Challenge Mode	beige brush, dark outline, 1 colour	-
+ui/ui_mi03/ui21_obj_dn.NCER	title	スコアアタック	Score Attack	beige brush, dark outline, 1 colour	-
+ui/ui_mi03/ui21_obj_dn.NCER	title	すべての妖を滅せよ 1	Destroy All Ayakashi 1	beige brush, dark outline, 1 colour	-
+ui/ui_mi03/ui21_obj_dn.NCER	title	すべての妖を滅せよ 2	Destroy All Ayakashi 2	beige brush, dark outline, 1 colour	-
+ui/ui_mi03/ui21_obj_dn.NCER	title	すべての妖を滅せよ 3	Destroy All Ayakashi 3	beige brush, dark outline, 1 colour	-
+ui/ui_mi03/ui21_obj_dn.NCER	title	すべての妖を滅せよ 4	Destroy All Ayakashi 4	beige brush, dark outline, 1 colour	-
+ui/ui_mi03/ui21_obj_dn.NCER	title	桜の木を守れ 1	Protect the Cherry Tree 1	beige brush, dark outline, 1 colour	-
+ui/ui_mi03/ui21_obj_dn.NCER	title	桜の木を守れ 2	Protect the Cherry Tree 2	beige brush, dark outline, 1 colour	-
+ui/ui_mi03/ui21_obj_dn.NCER	title	桜の木を守れ 3	Protect the Cherry Tree 3	beige brush, dark outline, 1 colour	-
+ui/ui_mi03/ui21_obj_dn.NCER	title	繁守のアルバムを探せ！	Find Shigemori's Album!	beige brush, dark outline, 1 colour	-
+ui/ui_mi03/ui21_obj_dn.NCER	title	時子のアルバムを探せ！	Find Tokiko's Album!	beige brush, dark outline, 1 colour	-
+ui/ui_mi03/ui21_obj_dn.NCER	title	黒須先生の秘密を探れ！	Uncover Mr. Kurosu's Secret!	beige brush, dark outline, 1 colour	-
+ui/ui_mi03/ui21_obj_dn.NCER	title	プールを調べろ！	Investigate the Pool!	beige brush, dark outline, 1 colour	-
+ui/ui_mi03/ui21_obj_dn.NCER	title	キジのような鳥を探せ！	Find the Pheasant-like Bird!	beige brush, dark outline, 1 colour	-
+ui/ui_mi03/ui21_obj_dn.NCER	title	猿のような人影を探せ！	Find the Monkey-like Figure!	beige brush, dark outline, 1 colour	-
+ui/ui_mi03/ui21_obj_dn.NCER	title	魔界のプリンスを探せ！	Find the Prince of the Demon World!	beige brush, dark outline, 1 colour	-
+ui/ui_mi03/ui21_obj_dn.NCER	title	新任教師を調べろ！	Investigate the New Teacher!	beige brush, dark outline, 1 colour	-
+ui/ui_mi03/ui21_obj_dn.NCER	title	集団失神事件の謎を追え！	Pursue the Mystery of the Mass Fainting Incident!	beige brush, dark outline, 1 colour	-
+ui/ui_mi03/ui21_obj_dn.NCER	title	ペンを見つけ出せ！	Find the Pen!	beige brush, dark outline, 1 colour	-
+ui/ui_mi03/ui21_obj_dn.NCER	title	不審者を見つけろ！	Find the Suspicious Person!	beige brush, dark outline, 1 colour	-
+ui/ui_mi03/ui21_obj_dn.NCER	title	和服の女を追え！	Chase the Woman in Kimono!	beige brush, dark outline, 1 colour	-
+ui/ui_mi03/ui21_obj_dn.NCER	title	忘れ物を取りに行け！	Go Get the Forgotten Item!	beige brush, dark outline, 1 colour	-
+ui/ui_mi03/ui21_obj_dn.NCER	title	おかしな匂いの元を探れ！	Trace the Source of the Strange Smell!	beige brush, dark outline, 1 colour	-
+ui/ui_mi03/ui21_obj_dn.NCER	title	壊れたフェンスを調べろ！	Investigate the Broken Fence!	beige brush, dark outline, 1 colour	-
+ui/ui_mi03/ui21_obj_dn.NCER	title	カラスを調べろ！	Investigate the Crows!	beige brush, dark outline, 1 colour	-
+ui/ui_mi03/ui21_obj_dn.NCER	title	怪しい霧を調べろ！	Investigate the Suspicious Fog!	beige brush, dark outline, 1 colour	-
+ui/ui_mi03/ui21_obj_dn.NCER	title	妖の気配の出所を探れ！	Trace the Source of the Ayakashi Presence!	beige brush, dark outline, 1 colour	-
+ui/ui_mi03/ui21_obj_dn.NCER	title	謎の雲を調べろ！	Investigate the Mysterious Cloud!	beige brush, dark outline, 1 colour	-
+ui/ui_mi03/ui21_obj_dn.NCER	title	結界コンビネーション を探せ！	(Find) Kekkai Combination!	beige brush, dark outline, 1 colour	odd mix; maybe an old mission cell whose tiles were reused (ui05 has オジサンの人間霊を探せ！)
+ui/ui_mi03/ui21_obj_dn.NCER	button	左	Left	single kanji on red half-octagon arrow, 3 states (normal, pressed, grey)	page turn; same kanji may stand for the L button
+ui/ui_mi03/ui21_obj_dn.NCER	button	右	Right	single kanji on red half-octagon arrow, 3 states (normal, pressed, grey)	page turn; same kanji may stand for the R button
+ui/ui_mi03/ui21_obj_up.NCER	banner	ランキングだよ！	Here are the rankings!	black brush, white outline, 1 colour	separate cell, presumably laid over the grey scroll
+ui/ui_mmenu/ui10_obj_dn.NCER	button	ストーリー	Story	red-yellow gradient brush on black banner, 3 states (normal, pressed, grey)	-
+ui/ui_mmenu/ui10_obj_dn.NCER	button	ミニゲーム	Minigames	green-yellow gradient brush on black banner, 3 states (normal, pressed, grey)	-
+ui/ui_mmenu/ui10_obj_dn.NCER	button	チャレンジモード	Challenge Mode	red-yellow gradient brush on black banner, 3 states (normal, pressed, grey)	-
+ui/ui_mmenu/ui10_obj_dn.NCER	button	スコアアタック	Score Attack	green-yellow gradient brush on black banner, 3 states (normal, pressed, grey)	-
+ui/ui_mmenu/ui10_obj_dn.NCER	button	もどる	Back	brush on wood-arrow plate, 2 states	palette set at run time
+ui/ui_mmenu/ui10_obj_dn.NCER	button	オプション	Options	brush on blue octagonal button, 2 states	second state is a solid magenta silhouette, its text is inferred
+ui/ui_mmenu/ui10_obj_up.NCER	banner	なにをしようか？	What shall we do?	black brush on red scroll, 1 colour	-
+ui/ui_night/ui01_obj_dn.NCER	button	替	Swap (switch character)	single kanji on purple diamond badge, 3 states (normal, pressed, grey)	sheet scrambled (linear bitmap), read from a work/survey_ui_linear.py render
+ui/ui_night/ui01_obj_dn.NCER	button	滅	Metsu (Destroy)	single kanji on red diamond badge, 3 states (normal, pressed, grey)	sheet scrambled (linear bitmap), read from a work/survey_ui_linear.py render
+ui/ui_night/ui01_obj_up.NCER	label	天	Ten (short for Tenketsu)	yellow brush with trailing stroke, black outline, 1 colour	digits are separate cells
+ui/ui_night/ui01_obj_up.NCER	other	あああああああ	(placeholder text)	plain pixel, 1 colour	dummy text, palette missing; maybe never shown
+ui/ui_night/ui01_obj_up02.NCER	label	天	Ten (short for Tenketsu)	yellow brush with trailing stroke, black outline, 1 colour	digits are separate cells
+ui/ui_noon/ui02_obj_dn.NCER	button	持	Belongings (short for 持ち物)	single kanji on purple diamond badge, 3 states (normal, pressed, grey)	-
+ui/ui_noon/ui02_obj_dn.NCER	button	家	Home	single kanji on green diamond badge, 2 states	-
+ui/ui_noon/ui02_obj_dn.NCER	label	烏森学園	Karasumori Academy	white serif, dark shadow, 1 colour	place name
+ui/ui_noon/ui02_obj_dn.NCER	label	墨村家	Sumimura House	white serif, dark shadow, 1 colour	place name
+ui/ui_noon/ui02_obj_dn.NCER	label	雪村家	Yukimura House	white serif, dark shadow, 1 colour	place name
+ui/ui_noon/ui02_obj_dn.NCER	button	もどる	Back	black brush on white wood-arrow plate, 2 states	-
+ui/ui_noon/ui02_obj_dn.NCER	label	タッチ！	Touch!	tiny red pixel text in speech bubble, 2 frames	pointing hand above
+ui/ui_noon/ui02_obj_dn02.NCER	sentence	コーヒー牛乳 をもらった！	Got Coffee Milk!	brush, white outline; keyword red, rest black	-
+ui/ui_noon/ui02_obj_dn02.NCER	sentence	サンドイッチ をもらった！	Got a Sandwich!	brush, white outline; keyword red, rest black	-
+ui/ui_noon/ui02_obj_dn02.NCER	sentence	お弁当 をもらった！	Got a Boxed Lunch!	brush, white outline; keyword red, rest black	-
+ui/ui_noon/ui02_obj_dn02.NCER	sentence	イチゴのショートケーキ をもらった！	Got a Strawberry Shortcake!	brush, white outline; keyword red, rest black	2 lines
+ui/ui_noon/ui02_obj_dn02.NCER	sentence	お菓子の城 をもらった！	Got a Candy Castle!	brush, white outline; keyword red, rest black	-
+ui/ui_noon/ui02_obj_dn02.NCER	sentence	エネルギンG をもらった！ 結界耐久力 があがった！	Got Energin G! Kekkai Durability went up!	brush, white outline; keyword red, rest black	2 lines
+ui/ui_noon/ui02_obj_dn02.NCER	sentence	ダンベル をもらった！ 結界耐久力 があがった！	Got a Dumbbell! Kekkai Durability went up!	brush, white outline; keyword red, rest black	2 lines
+ui/ui_noon/ui02_obj_dn02.NCER	sentence	メニューにもどりますか？	Return to the menu?	black brush, white outline, 1 colour	2 lines
+ui/ui_noon/ui02_obj_dn02.NCER	button	はい	Yes	brush on green button, 2 states	-
+ui/ui_noon/ui02_obj_dn02.NCER	button	いいえ	No	brush on red button, 2 states	-
+ui/ui_noon/ui02_obj_dn02.NCER	label	タッチ！	Touch!	tiny red pixel text in speech bubble, 2 frames	pointing hand above
+ui/ui_option/ui16_bg_dn.NSCR	label	利き手選択	Dominant Hand	plain black brush, 1 colour	wisp icon each side
+ui/ui_option/ui16_bg_dn.NSCR	label	左手	Left Hand	plain black brush in grey box, 1 colour	-
+ui/ui_option/ui16_bg_dn.NSCR	label	右手	Right Hand	plain black brush in grey box, 1 colour	-
+ui/ui_option/ui16_bg_dn.NSCR	label	マイク	Microphone	plain black brush, 1 colour	ON / OFF boxes beside it are English
+ui/ui_option/ui16_bg_dn.NSCR	label	マイク感度	Mic Sensitivity	plain black brush, 1 colour	boxes 1-5 beside it
+ui/ui_option/ui16_obj_dn.NCER	button	もどる	Back	brush on wood-arrow plate, 2 states	palette set at run time
+ui/ui_option/ui16_obj_dn.NCER	title	オプション	Options	beige slanted brush, dark outline, 1 colour	-
+ui/ui_option/ui16_obj_up.NCER	banner	調整してね！	Adjust the settings!	black brush on red scroll, 1 colour	-
+ui/ui_pass/ui14_obj_dn.NCER	button	1文字消す	Delete 1 Character	brush on red button, 2 states	-
+ui/ui_pass/ui14_obj_dn.NCER	button	次へ	Next	brush on blue button, 2 states	-
+ui/ui_pass/ui14_obj_dn.NCER	button	完了	Done	brush on blue button, 2 states	-
+ui/ui_pass/ui14_obj_dn.NCER	button	やめる	Cancel	black brush on white wood-arrow plate, 2 states	-
+ui/ui_pass/ui14_obj_dn.NCER	label	START+SELECT/入力をやめる	START+SELECT: Stop Entering	small white pixel text, black outline, 1 colour	-
+ui/ui_pass/ui14_obj_dn.NCER	keyboard	あいうえおかきくけこさしすせそたちつてとなにぬねのはひふへほまみむめもやゆよらりるれろわをん゛゜ぁぃぅぇぉゃゅょっー	(kana keyboard)	small brush, white outline, 2 colours (black, red)	one cell per key; empty key grid is ui14_bg_dn01.NSCR; order of the two voicing marks not certain
+ui/ui_pass/ui14_obj_up.NCER	banner	1つめのパスワードを入れてね！	Enter the 1st password!	black brush on red scroll, 1 colour	-
+ui/ui_pass/ui14_obj_up.NCER	banner	2つめのパスワードを入れてね！	Enter the 2nd password!	black brush on red scroll, 1 colour	-
+ui/ui_pass/ui14_obj_up.NCER	banner	3つめのパスワードを入れてね！	Enter the 3rd password!	black brush on red scroll, 1 colour	-
+ui/ui_pass/ui14_obj_up.NCER	banner	学園になぞの影が出現した！	A mysterious shadow has appeared at the academy!	black brush on red scroll, 1 colour	-
+ui/ui_pass/ui14_obj_up.NCER	banner	パスワードがちがうよ！	That password is wrong!	black brush on red scroll, 1 colour	-
+ui/ui_pass/ui14_obj_up.NCER	label	壱	1 (formal numeral)	white kanji on purple diamond, 1 state	password row marker; in 3 layout cells
+ui/ui_pass/ui14_obj_up.NCER	label	弐	2 (formal numeral)	white kanji on diamond, 2 states (purple, grey)	password row marker
+ui/ui_pass/ui14_obj_up.NCER	label	参	3 (formal numeral)	white kanji on diamond, 2 states (purple, grey)	password row marker
+ui/ui_pass/ui14_obj_up.NCER	keyboard	あいうえおかきくけこさしすせそたちつてとなにぬねのはひふへほまみむめもやゆよらりるれろわをん゛゜ぁぃぅぇぉゃゅょっー	(entered kana)	small brush, white outline, 1 colour	one cell per character; the file also has large red O and X marks
+ui/ui_re/ui06_obj_dn.NCER	button	がんばる！	Keep Trying!	green-yellow gradient brush on black banner, 2 states	-
+ui/ui_re/ui06_obj_dn.NCER	button	あきらめる	Give Up	brush on black banner, 2 states	magenta silhouette, still readable
+ui/ui_re/ui06_obj_up.NCER	banner	もういちど やる？	Try again?	black brush on red scroll, 1 colour	-
+ui/ui_st01/ui05_obj_dn01.NCER	title	今夜のミッション	Tonight's Mission	black brush, white outline, 1 colour	wisp icon each side
+ui/ui_st01/ui05_obj_dn01.NCER	sentence	すべての妖を滅せよ！	Destroy All Ayakashi!	red-yellow gradient brush, black and white outline, 1 colour	-
+ui/ui_st01/ui05_obj_dn01.NCER	sentence	繁守のアルバムを探せ！	Find Shigemori's Album!	red-yellow gradient brush, black and white outline, 1 colour	2 lines
+ui/ui_st01/ui05_obj_dn01.NCER	sentence	時子のアルバムを探せ！	Find Tokiko's Album!	red-yellow gradient brush, black and white outline, 1 colour	2 lines
+ui/ui_st01/ui05_obj_dn01.NCER	sentence	黒須先生の秘密を探れ！	Uncover Mr. Kurosu's Secret!	red-yellow gradient brush, black and white outline, 1 colour	2 lines
+ui/ui_st01/ui05_obj_dn01.NCER	sentence	プールを調べろ！	Investigate the Pool!	red-yellow gradient brush, black and white outline, 1 colour	-
+ui/ui_st01/ui05_obj_dn01.NCER	sentence	キジのような鳥を探せ！	Find the Pheasant-like Bird!	red-yellow gradient brush, black and white outline, 1 colour	2 lines
+ui/ui_st01/ui05_obj_dn01.NCER	sentence	猿のような人影を探せ！	Find the Monkey-like Figure!	red-yellow gradient brush, black and white outline, 1 colour	2 lines
+ui/ui_st01/ui05_obj_dn01.NCER	sentence	魔界のプリンスを探せ！	Find the Prince of the Demon World!	red-yellow gradient brush, black and white outline, 1 colour	2 lines
+ui/ui_st01/ui05_obj_dn01.NCER	sentence	新任教師を調べろ！	Investigate the New Teacher!	red-yellow gradient brush, black and white outline, 1 colour	-
+ui/ui_st01/ui05_obj_dn01.NCER	sentence	集団失神事件の謎を追え！	Pursue the Mystery of the Mass Fainting Incident!	red-yellow gradient brush, black and white outline, 1 colour	2 lines
+ui/ui_st01/ui05_obj_dn01.NCER	sentence	オジサンの人間霊を探せ！	Find the Old Man's Human Ghost!	red-yellow gradient brush, black and white outline, 1 colour	2 lines; not among the ui21 ranking titles, maybe unused
+ui/ui_st01/ui05_obj_dn01.NCER	sentence	妖を 10体 滅せよ！	Destroy 10 Ayakashi!	red-yellow gradient brush, black and white outline, 1 colour	-
+ui/ui_st01/ui05_obj_dn01.NCER	sentence	妖を 25体 滅せよ！	Destroy 25 Ayakashi!	red-yellow gradient brush, black and white outline, 1 colour	-
+ui/ui_st01/ui05_obj_dn01.NCER	sentence	妖を 40体 滅せよ！	Destroy 40 Ayakashi!	red-yellow gradient brush, black and white outline, 1 colour	-
+ui/ui_st01/ui05_obj_dn01.NCER	sentence	妖を 55体 滅せよ！	Destroy 55 Ayakashi!	red-yellow gradient brush, black and white outline, 1 colour	-
+ui/ui_st01/ui05_obj_dn01.NCER	sentence	妖を 70体 滅せよ！	Destroy 70 Ayakashi!	red-yellow gradient brush, black and white outline, 1 colour	-
+ui/ui_st01/ui05_obj_dn01.NCER	sentence	妖を 85体 滅せよ！	Destroy 85 Ayakashi!	red-yellow gradient brush, black and white outline, 1 colour	-
+ui/ui_st01/ui05_obj_dn01.NCER	sentence	妖を 99体 滅せよ！	Destroy 99 Ayakashi!	red-yellow gradient brush, black and white outline, 1 colour	-
+ui/ui_st01/ui05_obj_dn01.NCER	sentence	謎の敵を倒せ！	Defeat the Mysterious Enemy!	red-yellow gradient brush, black and white outline, 1 colour	-
+ui/ui_st01/ui05_obj_dn01.NCER	sentence	すべての妖を滅せよ 1	Destroy All Ayakashi 1	red-yellow gradient brush, black and white outline, 1 colour	-
+ui/ui_st01/ui05_obj_dn01.NCER	sentence	すべての妖を滅せよ 2	Destroy All Ayakashi 2	red-yellow gradient brush, black and white outline, 1 colour	-
+ui/ui_st01/ui05_obj_dn01.NCER	sentence	すべての妖を滅せよ 3	Destroy All Ayakashi 3	red-yellow gradient brush, black and white outline, 1 colour	-
+ui/ui_st01/ui05_obj_dn01.NCER	sentence	すべての妖を滅せよ 4	Destroy All Ayakashi 4	red-yellow gradient brush, black and white outline, 1 colour	-
+ui/ui_st01/ui05_obj_dn01.NCER	sentence	桜の木を守れ 1	Protect the Cherry Tree 1	red-yellow gradient brush, black and white outline, 1 colour	-
+ui/ui_st01/ui05_obj_dn01.NCER	sentence	桜の木を守れ 2	Protect the Cherry Tree 2	red-yellow gradient brush, black and white outline, 1 colour	-
+ui/ui_st01/ui05_obj_dn01.NCER	sentence	桜の木を守れ 3	Protect the Cherry Tree 3	red-yellow gradient brush, black and white outline, 1 colour	-
+ui/ui_st01/ui05_obj_dn01.NCER	label	タッチ！	Touch!	tiny red pixel text in speech bubble, 2 frames	pointing hand above
+ui/ui_st01/ui05_obj_dn02.NCER	title	今夜のミッション	Tonight's Mission	black brush, white outline, 1 colour	wisp icon each side
+ui/ui_st01/ui05_obj_dn02.NCER	sentence	ペンを見つけ出せ！	Find the Pen!	red-yellow gradient brush, black and white outline, 1 colour	-
+ui/ui_st01/ui05_obj_dn02.NCER	sentence	不審者を見つけろ！	Find the Suspicious Person!	red-yellow gradient brush, black and white outline, 1 colour	-
+ui/ui_st01/ui05_obj_dn02.NCER	sentence	和服の女を追え！	Chase the Woman in Kimono!	red-yellow gradient brush, black and white outline, 1 colour	-
+ui/ui_st01/ui05_obj_dn02.NCER	sentence	忘れ物を取りに行け！	Go Get the Forgotten Item!	red-yellow gradient brush, black and white outline, 1 colour	-
+ui/ui_st01/ui05_obj_dn02.NCER	sentence	おかしな匂いの元を探れ！	Trace the Source of the Strange Smell!	red-yellow gradient brush, black and white outline, 1 colour	2 lines
+ui/ui_st01/ui05_obj_dn02.NCER	sentence	壊れたフェンスを調べろ！	Investigate the Broken Fence!	red-yellow gradient brush, black and white outline, 1 colour	2 lines
+ui/ui_st01/ui05_obj_dn02.NCER	sentence	カラスを調べろ！	Investigate the Crows!	red-yellow gradient brush, black and white outline, 1 colour	-
+ui/ui_st01/ui05_obj_dn02.NCER	sentence	怪しい霧を調べろ！	Investigate the Suspicious Fog!	red-yellow gradient brush, black and white outline, 1 colour	-
+ui/ui_st01/ui05_obj_dn02.NCER	sentence	妖の気配の出所を探れ！	Trace the Source of the Ayakashi Presence!	red-yellow gradient brush, black and white outline, 1 colour	2 lines
+ui/ui_st01/ui05_obj_dn02.NCER	sentence	謎の雲を調べろ！	Investigate the Mysterious Cloud!	red-yellow gradient brush, black and white outline, 1 colour	-
+ui/ui_st01/ui05_obj_dn02.NCER	label	タッチ！	Touch!	tiny red pixel text in speech bubble, 2 frames	pointing hand above
+ui/ui_stage01/ui18_obj_dn.NCER	button	スタート！	Start!	brush on red octagonal button, 2 states	-
+ui/ui_stage01/ui18_obj_dn.NCER	button	左	Left	single kanji on red half-octagon arrow, 3 states (normal, pressed, grey)	page turn; same kanji may stand for the L button
+ui/ui_stage01/ui18_obj_dn.NCER	button	右	Right	single kanji on red half-octagon arrow, 3 states (normal, pressed, grey)	page turn; same kanji may stand for the R button
+ui/ui_stage01/ui18_obj_dn.NCER	button	もどる	Back	black brush on white wood-arrow plate, 2 states	-
+ui/ui_stage01/ui18_obj_dn.NCER	button	ランキング	Ranking	brush on purple button, 3 states (normal, pressed, grey)	-
+ui/ui_stage01/ui18_obj_dn.NCER	chapter-card	第　章	Chapter _	black brush, white outline, 1 colour	digits 1-8 are separate cells for the gap; the title sits inside 『 』 brackets
+ui/ui_stage01/ui18_obj_dn.NCER	chapter-card	烏森の日々	Days at Karasumori	black brush, white outline, 1 colour	chapter title, no. 1 in cell order
+ui/ui_stage01/ui18_obj_dn.NCER	chapter-card	墨村正守	Masamori Sumimura	black brush, white outline, 1 colour	chapter title, no. 2 in cell order
+ui/ui_stage01/ui18_obj_dn.NCER	chapter-card	不穏な影	Ominous Shadows	black brush, white outline, 1 colour	chapter title, no. 3 in cell order
+ui/ui_stage01/ui18_obj_dn.NCER	chapter-card	妖混じり志々尾限	Gen Shishio, Part Ayakashi	black brush, white outline, 1 colour	chapter title, no. 4 in cell order
+ui/ui_stage01/ui18_obj_dn.NCER	chapter-card	黒芒楼の刺客	Assassins of Kokubourou	black brush, white outline, 1 colour	chapter title, no. 5 in cell order
+ui/ui_stage01/ui18_obj_dn.NCER	chapter-card	特訓	Special Training	black brush, white outline, 1 colour	chapter title, no. 6 in cell order
+ui/ui_stage01/ui18_obj_dn.NCER	chapter-card	永遠に…	Forever...	black brush, white outline, 1 colour	chapter title, no. 7 in cell order
+ui/ui_stage01/ui18_obj_dn.NCER	chapter-card	決戦！黒芒楼	Decisive Battle! Kokubourou	black brush, white outline, 1 colour	chapter title, no. 8 in cell order
+ui/ui_stage01/ui18_obj_dn.NCER	label	タッチ！[?]	Touch!	tiny pixel text in speech bubble, 2 frames	solid magenta silhouette; text inferred from the same bubble in ui_load/ui07_obj_dn.NCER
+ui/ui_sub/ui26_obj_dn.NCER	sentence	このゲームをつづけますか？	Continue this game?	black brush, white outline, 1 colour	2 lines
+ui/ui_sub/ui26_obj_dn.NCER	sentence	通信エラーです！メニューにもどります。	Communication error! Returning to the menu.	black brush, white outline, 1 colour	2 lines, ! icon above
+ui/ui_sub/ui26_obj_dn.NCER	sentence	通信エラーです！電源を切ってください。	Communication error! Please turn off the power.	black brush, white outline, 1 colour	2 lines, ! icon above
+ui/ui_sub/ui26_obj_dn.NCER	sentence	通信エラーです！タイトルにもどります。	Communication error! Returning to the title screen.	black brush, white outline, 1 colour	2 lines, ! icon above
+ui/ui_sub/ui26_obj_dn.NCER	sentence	バックアップデータがこわれています。データを初期化します。	The backup data is corrupted. The data will be initialized.	black brush, white outline, 1 colour	3 lines, ! icon above
+ui/ui_sub/ui26_obj_dn.NCER	sentence	データを読めませんでした。電源を切って、カードを差し込み直してください。	Could not read the data. Turn off the power and reinsert the card.	black brush, white outline, 1 colour	4 lines, ! icon above
+ui/ui_sub/ui26_obj_dn.NCER	sentence	データを書けませんでした。電源を切って、カードを差し込み直してください。	Could not write the data. Turn off the power and reinsert the card.	black brush, white outline, 1 colour	4 lines, ! icon above
+ui/ui_sub/ui26_obj_dn.NCER	sentence	電源を切ってください。	Please turn off the power.	black brush, white outline, 1 colour	1 line
+ui/ui_sub/ui26_obj_dn.NCER	button	はい	Yes	brush on green button, 2 states	-
+ui/ui_sub/ui26_obj_dn.NCER	button	いいえ	No	brush on red button, 2 states	-
+ui/ui_sub/ui26_obj_dn02.NCER	sentence	このゲームをつづけますか？	Continue this game?	black brush, white outline, 1 colour	2 lines; same picture as ui26_obj_dn.NCER
+ui/ui_sub/ui26_obj_dn02.NCER	sentence	通信エラーです！メニューにもどります。	Communication error! Returning to the menu.	black brush, white outline, 1 colour	2 lines, ! icon above; same picture as ui26_obj_dn.NCER
+ui/ui_sub/ui26_obj_dn02.NCER	sentence	通信エラーです！電源を切ってください。	Communication error! Please turn off the power.	black brush, white outline, 1 colour	2 lines, ! icon above; same picture as ui26_obj_dn.NCER
+ui/ui_sub/ui26_obj_dn02.NCER	sentence	通信エラーです！タイトルにもどります。	Communication error! Returning to the title screen.	black brush, white outline, 1 colour	2 lines, ! icon above; same picture as ui26_obj_dn.NCER
+ui/ui_sub/ui26_obj_dn02.NCER	sentence	バックアップデータがこわれています。データを初期化します。	The backup data is corrupted. The data will be initialized.	black brush, white outline, 1 colour	3 lines, ! icon above; same picture as ui26_obj_dn.NCER
+ui/ui_sub/ui26_obj_dn02.NCER	sentence	データを読めませんでした。電源を切って、カードを差し込み直してください。	Could not read the data. Turn off the power and reinsert the card.	black brush, white outline, 1 colour	4 lines, ! icon above; same picture as ui26_obj_dn.NCER
+ui/ui_sub/ui26_obj_dn02.NCER	sentence	データを書けませんでした。電源を切って、カードを差し込み直してください。	Could not write the data. Turn off the power and reinsert the card.	black brush, white outline, 1 colour	4 lines, ! icon above; same picture as ui26_obj_dn.NCER
+ui/ui_sub/ui26_obj_dn02.NCER	sentence	電源を切ってください。	Please turn off the power.	black brush, white outline, 1 colour	1 line; same picture as ui26_obj_dn.NCER
+ui/ui_sub/ui26_obj_dn02.NCER	button	はい	Yes	brush on green button, 2 states	same picture as ui26_obj_dn.NCER
+ui/ui_sub/ui26_obj_dn02.NCER	button	いいえ	No	brush on red button, 2 states	same picture as ui26_obj_dn.NCER
+ui/ui_title/ui17_bg_up02.NSCR	logo	結界師	Kekkaishi	large red-yellow gradient brush with red cloud ornaments, 1 colour	no outline
+ui/ui_title/ui17_bg_up02_new.NSCR	logo	結界師	Kekkaishi	large red-yellow gradient brush with red cloud ornaments, 1 colour	no outline, larger than in ui17_bg_up02
+ui/ui_title/ui17_bg_up03.NSCR	logo	結界師	Kekkaishi	large red-yellow gradient brush, black and pale outline, 1 colour	over a beige cloud
+ui/ui_title/ui17_bg_up03_new.NSCR	logo	結界師	Kekkaishi	large red-yellow gradient brush, black and white outline, 1 colour	-
+ui/ui_title/ui17_bg_up03_new.NSCR	logo	黒芒楼襲来(こくぼうろうしゅうらい)	The Kokubourou Invasion	gold-brown gradient serif brush, dark outline, on orange cloud, 1 colour	subtitle; furigana on a ruled line below
+ui/ui_title/ui17_obj_dn.NCER	sentence	画面をタッチしてね！	Touch the screen!	red-yellow gradient brush, black outline, 1 colour	-
+ui/ui_title/ui17_obj_up.NCER	other	©田辺イエロウ／小学館・読売テレビ・サンライズ 2006	(C) Yellow Tanabe / Shogakukan, Yomiuri TV, Sunrise 2006	small type, 1 colour	copyright line; the (C)2008 NBGI line below is English
+ui/ui_title/ui17_obj_up.NCER	label	体験版	Trial Version	brown brush, white and yellow outline, 1 colour	demo only
+ui/ui_title/ui17_obj_up.NCER	logo	黒芒楼襲来	The Kokubourou Invasion	gold-brown gradient serif brush, outlined, 1 colour	5 single-character cells
+ui/ui_title/ui17_obj_up.NCER	logo	(こくぼうろうしゅうらい)	(reading of the subtitle)	tiny pale kana between two ruled lines, 1 colour	furigana strip in its own cell
+ui/ui_tmenu/ui08_obj_dn.NCER	button	はじめから	New Game	red-yellow gradient brush on black banner, 3 states (normal, pressed, grey)	grey state is a magenta silhouette, still readable
+ui/ui_tmenu/ui08_obj_dn.NCER	button	つづきから	Continue	green-yellow gradient brush on black banner, 3 states (normal, pressed, grey)	grey state is a magenta silhouette, still readable
+ui/ui_tmenu/ui08_obj_up.NCER	banner	さあ はじめよう！	Now, let's begin!	black brush on red scroll, 1 colour	-
+ui/ui_whf01/ui90_bg_dn.NSCR	sentence	プレイしてくれてありがとう！	Thank you for playing!	bold red gothic, white and black outline, 1 colour	over character art
+ui/ui_whf01/ui90_bg_up.NSCR	logo	結界師	Kekkaishi	large red-yellow gradient brush, black and white outline, 1 colour	-
+ui/ui_whf01/ui90_bg_up.NSCR	logo	黒芒楼襲来(こくぼうろうしゅうらい)	The Kokubourou Invasion	gold-brown gradient serif brush, dark outline, on orange cloud, 1 colour	subtitle; furigana on a ruled line below
+ui/ui_whf01/ui90_bg_up.NSCR	label	体験版	Trial Version	brown brush, white and yellow outline, 1 colour	demo only
+ui/ui_whf01/ui90_bg_up.NSCR	other	©田辺イエロウ／小学館・読売テレビ・サンライズ 2006	(C) Yellow Tanabe / Shogakukan, Yomiuri TV, Sunrise 2006	small type, 1 colour	copyright line; the (C)2008 NBGI line below is English
+ui/ui_whf02/uiwhf02_bg_dn.NSCR	button	替	Swap (switch character)	white kanji on purple diamond badge, 1 state	part of a mock game screen
+ui/ui_whf02/uiwhf02_bg_dn.NSCR	button	滅	Metsu (Destroy)	white kanji on red diamond badge, 1 state	part of a mock game screen
+ui/ui_whf02/uiwhf02_bg_dn.NSCR	label	体力バー	Health Bar	brush in speech bubble; 体力 blue, rest black	-
+ui/ui_whf02/uiwhf02_bg_dn.NSCR	label	替ボタン	Swap Button	brush in speech bubble; 替 red, rest black	-
+ui/ui_whf02/uiwhf02_bg_dn.NSCR	label	滅ボタン	Metsu Button	brush in speech bubble; 滅 red, rest black	-
+ui/ui_whf02/uiwhf02_bg_up.NSCR	title	操作説明	Controls	beige brush, pale outline, 1 colour	-
+ui/ui_whf02/uiwhf02_bg_up.NSCR	sentence	←　→ … 移動	Left / Right ... Move	brush on grey scroll; action red, rest black	-
+ui/ui_whf02/uiwhf02_bg_up.NSCR	sentence	↑ … ジャンプ	Up ... Jump	brush on grey scroll; action red, rest black	-
+ui/ui_whf02/uiwhf02_bg_up.NSCR	sentence	画面をタッチする … 定礎～結	Touch the screen ... Jouso to Ketsu	brush on grey scroll; action red, rest black	barrier casting calls
+ui/ui_whf02/uiwhf02_bg_up.NSCR	sentence	滅ボタンをタッチする … 滅	Touch the Metsu button ... Metsu	brush on grey scroll; action red, rest black	-
+ui/ui_whf02/uiwhf02_bg_up.NSCR	sentence	画面をタッチしつづける … 結界が大きくなる	Keep touching the screen ... The kekkai grows	brush on grey scroll; action red, rest black	2 lines
+ui/ui_whf02/uiwhf02_bg_up.NSCR	sentence	替ボタンをタッチする … 良守と時音が入れ替わる	Touch the Swap button ... Yoshimori and Tokine switch	brush on grey scroll; action red, rest black	2 lines
+ui/ui_whf02/uiwhf02_bg_up.NSCR	sentence	作った結界は足場にもなるよ！	The kekkai you make can also be footholds!	brush on grey scroll; 足場 purple, rest black	-
+ui/ui_whf02/uiwhf02_obj_dn.NCER	sentence	画面にタッチでゲームスタート！	Touch the screen to start the game!	yellow-green brush, black outline, 1 colour	-
+ui/ui_whf02/uiwhf02_obj_up.NCER	title	操作説明	Controls	beige brush, pale outline, 1 colour	-
+ui/ui_whf02/uiwhf02_obj_up.NCER	sentence	←　→ … 移動	Left / Right ... Move	brush on grey scroll; action red, rest black	-
+ui/ui_whf02/uiwhf02_obj_up.NCER	sentence	↑ … ジャンプ	Up ... Jump	brush on grey scroll; action red, rest black	-
+ui/ui_whf02/uiwhf02_obj_up.NCER	sentence	画面をタッチする … 定礎～結	Touch the screen ... Jouso to Ketsu	brush on grey scroll; action red, rest black	barrier casting calls
+ui/ui_whf02/uiwhf02_obj_up.NCER	sentence	滅ボタンをタッチする … 滅	Touch the Metsu button ... Metsu	brush on grey scroll; action red, rest black	-
+ui/ui_whf02/uiwhf02_obj_up.NCER	sentence	画面をタッチしつづける … 結界が大きくなる	Keep touching the screen ... The kekkai grows	brush on grey scroll; action red, rest black	2 lines
+ui/ui_whf02/uiwhf02_obj_up.NCER	sentence	替ボタンをタッチする … 良守と時音が入れ替わる	Touch the Swap button ... Yoshimori and Tokine switch	brush on grey scroll; action red, rest black	2 lines
+ui/ui_whf02/uiwhf02_obj_up.NCER	sentence	作った結界は足場にもなるよ！	The kekkai you make can also be footholds!	brush on grey scroll; 足場 purple, rest black	-
