@@ -12,8 +12,9 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
 | File | Covers | State |
 |---|---|---|
-| [files.md](files.md) | ROM layout, free space, compression, Download Play ROMs, save | verified, save partly guessed |
+| [files.md](files.md) | ROM layout, free space, compression, Download Play ROMs, save | verified, meaning of seven save numbers open |
 | [seq.md](seq.md) | the `.seq` script format, its command table, how to insert text | verified |
+| [flow.md](flow.md) | screens (modes), story flags, how the debug warp works | verified by the warps |
 | [text.md](text.md) | encoding, control codes, every place text lives, pointers, drawing path, fonts | verified, two marked guesses |
 | [graphics.md](graphics.md), [graphics-text.tsv](graphics-text.tsv) | image formats and every Japanese label drawn as graphics | formats verified; static survey complete, 19 unsure readings marked `[?]` |
 
