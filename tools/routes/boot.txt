@@ -1,0 +1,13 @@
+# Cold boot through the logos to the title, tap to the start menu, tap "New Game", then tap on into the opening.
+# Touch coordinates are on the bottom screen.
+960 -
+6 t128,96
+240 -
+6 t128,52
+240 -
+6 t128,96
+200 -
+6 t128,96
+200 -
+6 t128,96
+200 -
