@@ -190,7 +190,7 @@
    "in": "0_9",
    "box": "bubble",
    "jp": "大丈夫、心配な[n]いよ。",
-   "en": "It's okay,[n]don't worry."
+   "en": "It's fine. Nothing[n]to worry about."
   },
   {
    "id": "talk_n_0_9:80e4",
@@ -206,7 +206,7 @@
    "in": "0_9",
    "box": "bubble",
    "jp": "自分に結界を張[n]って[n]「防御結界」を[n]作ればいい。",
-   "en": "I just put a[n]kekkai on myself[n]and make a[n]\"Defense Kekkai\"."
+   "en": "I just put a[n]kekkai on myself[n]and make a[n]Defense Kekkai."
   },
   {
    "id": "talk_n_0_9:82b4",
@@ -742,7 +742,7 @@
    "in": "0_9 1_9 2_8",
    "box": "story",
    "jp": "その為に作ったものですから、[n]使っていただくのは構いません。",
-   "en": "It was made for that very purpose,[n]so I do not mind you using it."
+   "en": "It was made for that very purpose, so[n]I have no objection to your using it."
   },
   {
    "id": "talk_n_0_9:252e0",
@@ -790,7 +790,7 @@
    "in": "0_9 1_9 2_8",
    "box": "story",
    "jp": "当然、中にいるものも同じ影響を[n]受ける…。時間がないな。",
-   "en": "And naturally, anyone inside will suffer[n]the same fate... We have no time to lose."
+   "en": "And anyone inside is bound to[n]suffer the same fate, naturally...[n]Hmph. There's no time to lose."
   },
   {
    "id": "talk_n_0_9:25790",

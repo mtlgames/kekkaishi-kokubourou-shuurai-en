@@ -763,7 +763,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "弱点だから…[n]早く動かす…[n]足を狙え…。",
-   "en": "They're its weak[n]spot... so it moves[n]'em fast... Go[n]for the legs..."
+   "en": "Go for the legs...[n]They're its[n]weak spot... so it[n]moves 'em fast..."
   },
   {
    "id": "talk_n_1_1:9cd8",
@@ -1222,7 +1222,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "いや、逃げたん[n]じゃない。離れ[n]た位置から攻撃[n]してくるぞ！[n]気をつけろ！[n]",
-   "en": "Nah, it didn't flee.[n]It's gonna attack[n]from a distance![n]Watch out!"
+   "en": "Nah, it ain't[n]runnin'. It's[n]gonna attack[n]from a distance![n]Watch out!"
   },
   {
    "id": "talk_n_1_1:e294",

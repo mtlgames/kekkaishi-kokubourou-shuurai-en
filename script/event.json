@@ -38,7 +38,7 @@
    "group": "event",
    "box": "story",
    "jp": "先に見つけたら、[n]私がまた仕留めちゃうわね。",
-   "en": "If we find it first, I'll just[n]end up getting the kill again."
+   "en": "If we find it first, I'll be the one[n]taking it down again, you know."
   },
   {
    "id": "event:bc0",
@@ -310,7 +310,7 @@
    "group": "event",
    "box": "story",
    "jp": "ただ…誰かが傷ついたり[n]しなければそれで…",
-   "en": "Just... as long as nobody[n]gets hurt, then I'm..."
+   "en": "Just... as long as nobody[n]gets hurt, that's all I..."
   },
   {
    "id": "event:2a98",
@@ -526,7 +526,7 @@
    "group": "event",
    "box": "story",
    "jp": "まあ、頑張れ。[n]じゃあな。",
-   "en": "Well, good luck with it. See you."
+   "en": "Well, do your best. I'll be going, then."
   },
   {
    "id": "event:3f24",
@@ -1174,7 +1174,7 @@
    "group": "event",
    "box": "story",
    "jp": "ダメだ！[n]そのドアを[n]開ケテハイケナイ！！[n]",
-   "en": "Don't! That door... MUST NOT BE O-PENED!!"
+   "en": "Don't! That door... MUST. NOT. BE. OPENED!!"
   },
   {
    "id": "event:8c20",
@@ -1622,7 +1622,7 @@
    "group": "event",
    "box": "story",
    "jp": "…分かった。[n]いいだろう。",
-   "en": "...I see. Very well."
+   "en": "...Very well. Have it your way."
   },
   {
    "id": "event:c43c",
@@ -1723,7 +1723,7 @@
    "unused": true,
    "box": "story",
    "jp": "そうだけど……",
-   "en": "I am, but..."
+   "en": "That was me, yes..."
   },
   {
    "id": "event:d0c4",

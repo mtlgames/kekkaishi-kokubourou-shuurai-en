@@ -1926,7 +1926,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "お前なんかがあ[n]いつのこと[n]分かったような[n]口を[n]聞くんじゃねぇー[n]",
-   "en": "Don't you dare[n]talk like a guy[n]like you could[n]ever get him!"
+   "en": "What the hell[n]would you know!?[n]Don't talk like you[n]ever got him!"
   },
   {
    "id": "talk_n_0_1:14d54",
@@ -2726,7 +2726,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "ただ、気になるのは[n]このやり方だ。",
-   "en": "What bugs me, though, is how they did it."
+   "en": "What bugs me, though, is the[n]way they pulled off this disguise."
   },
   {
    "id": "talk_n_0_1:1ca38",
@@ -3990,7 +3990,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "じゃあな。[n]君には…少し期待している。",
-   "en": "See ya. As for you... I've got[n]some hopes for you, y'know."
+   "en": "See ya. You, though... I'm expecting[n]a little something from you."
   },
   {
    "id": "talk_n_0_1:264b4",
@@ -4206,7 +4206,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "何故だ？[n]何故俺が、[n]こんな不自由な奴らに負ける？[n]",
-   "en": "Why? Why would I lose[n]to people this tied down?"
+   "en": "Why? Why am I losing to[n]people this tied down?"
   },
   {
    "id": "talk_n_0_1:27fec",
@@ -5038,7 +5038,7 @@
    "in": "0_1 1_1 2_1",
    "box": "story",
    "jp": "今から来るやつらを[n]うまくやっつけな。",
-   "en": "There's a bunch coming. Give[n]them a proper beating, will you?"
+   "en": "There's a bunch coming. Be clever about[n]how you take them down, will you?"
   },
   {
    "id": "talk_n_0_1:2e9ac",
@@ -5094,7 +5094,7 @@
    "in": "0_1 1_1 2_1",
    "box": "story",
    "jp": "できるんじゃない？[n]自分にタッチするだけだから。",
-   "en": "I should think so. All he has to[n]do is tap his own character."
+   "en": "I should think so. All he[n]has to do is tap himself."
   },
   {
    "id": "talk_n_0_1:2f210",
@@ -5102,7 +5102,7 @@
    "in": "0_1 1_1 2_1",
    "box": "story",
    "jp": "ずいぶんうるさいねぇ。[n]向こうのアイテムは取れるかい？",
-   "en": "My, what a racket. Can you[n]get to that item over there?"
+   "en": "My, what a nuisance those are. Can[n]you get to that item over there?"
   },
   {
    "id": "talk_n_0_1:2f2bc",

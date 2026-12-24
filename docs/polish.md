@@ -91,3 +91,88 @@
 - [x] `talk_n_1_9:9fdc` - こいつは…倒せないな - "this one", then "he/him" for the same enemy at a294 and a464 - `Just putting up kekkai the normal way won't beat this guy.`
 - [x] `talk_n_1_9:9ad4, 9ca4, 9d8c, 9e74` - 俺の絶界なら… etc. - labelled Kurohime, but by content they are Masamori's lines (his Zekkai, answering her silent "…"). The mislabel comes from the Japanese data, and the English already reads as Masamori. No text change.
 - [x] `talk_n_1_9:7404-8854` (Tokine label) - おい！/ ちくしょう！/ ～ぜ - rough male speech, apparently copied from Yoshimori's lines. The English follows the Japanese and stays coherent. No text change.
+- [x] `event:b14` - 私がまた仕留めちゃうわね - "I'll just end up getting the kill again" sounds apologetic; it's a taunt that sets up the handicap line. Suggest: `If we find it first, I'll be the one taking it down again, you know.`
+- [x] `event:29ec` - 誰かが傷ついたりしなければそれで… - "then I'm..." trails off unclearly; the implied ending is "that's enough". Suggest: `Just... as long as nobody gets hurt, that's all I...`
+- [x] `event:3e40` - まあ、頑張れ。じゃあな。 - "See you" repeats Tokine's breezy exit (`event:1154`); Masamori's should be cooler and condescending. Suggest: `Well, do your best. I'll be going, then.`
+- [x] `event:8b3c` - 開ケテハイケナイ - robot voice works, but "O-PENED" reads like a typo. Suggest: `Don't! That door... MUST. NOT. BE. OPENED!!`
+- [x] `event:c390` - …分かった。いいだろう。 - "I see" loses Byaku giving in to Gagin's stubbornness. Suggest: `...Very well. Have it your way.`
+- [x] `talk_n_0_1:14ba0` - "someone like you, don't talk as if you understood him" - "talk like a guy like you could" is hard to parse aloud, at the peak of Yoshimori's anger. - "What the hell would you know!? Don't talk like you ever got him!" (still sets up Kaguro's "Oh, I get him.")
+- [x] `talk_n_0_1:1748` - "$d seconds left!" - "Seconds left: $d!" reads like a HUD label, not Madarao. Yoshimori's version (`talk_n_0_9:1748`) is spoken. - "Only $d seconds left!" (skip if the wording was chosen to avoid "1 seconds") - waived: the wording avoids "1 seconds"
+- [x] `talk_n_0_9:7ffc` - "it's fine, no need to worry" - "don't worry" addresses someone, but these barks read as Yoshimori talking to himself. - "It's fine. Nothing to worry about."
+- [x] `talk_n_0_9:81cc` - "make a Defense Kekkai" - the term is in quotes here, but not in Madarao's matching tip (`talk_n_0_1:10500`). - "I just put a kekkai on myself and make a Defense Kekkai."
+- [x] `talk_n_0_1:263d0` - 君には…少し期待している - "As for you... I've got some hopes for you" repeats "for you", and this is Kaguro's third "y'know" in a short stretch (after 257cc and 261cc), so the tic starts to show - `See ya. You, though... I'm expecting a little something from you.`
+- [x] `talk_n_0_1:27f40` - 何故俺が、こんな不自由な奴らに負ける？ - "Why would I lose" reads as if he doubts it will happen, but he has just said he will lose - `Why? Why am I losing to people this tied down?`
+- [x] `talk_n_0_1:1c98c` - 気になるのはこのやり方だ - "how they did it" has no clear referent until three lines later; it means the disguise - `What bugs me, though, is the way they pulled off this disguise.`
+- [x] `talk_n_0_1:2f210` - ずいぶんうるさいねぇ, about the things in the way of the item - "what a racket" reads as noise. Tokine's あれぐらいは "stop something like that" then has nothing to point back to. - suggested: `My, what a nuisance those are. Can you get to that item over there?`
+- [x] `talk_n_0_1:2e900` - うまくやっつけな - "a proper beating" drops うまく (do it cleverly), which sets up Hakubi's hold tip and Tokine's "Timing is what matters." - suggested: `There's a bunch coming. Be clever about how you take them down, will you?`
+- [x] `talk_n_0_1:2ef94` - 自分にタッチするだけ - "his own character" takes Tokine out of the scene, while the Japanese just says "himself". - suggested: `I should think so. All he has to do is tap himself.`
+- [x] `talk_n_0_5:2dff4` - 茶南、説明よろしく - "would you?" is a bit polite for lazy, sing-song Kaguro, and it blurs the contrast with stiff Sanan right after. Suggested: `Sanan, you do the explaining, 'kay?`
+- [x] `talk_n_0_9:251fc` - 使っていただくのは構いません - "I do not mind you using it" is loose grammar for precise, cold Tokiko. Suggested: `It was made for that very purpose, so I have no objection to your using it.`
+- [x] `talk_n_0_9:256ac` - 当然、中にいるものも同じ影響を受ける…時間がないな - this is neutral and could be Tokiko continuing; Shigemori's old-man voice only starts on the next line. Suggested: `And anyone inside is bound to suffer the same fate, naturally... Hmph. There's no time to lose.`
+- [x] `talk_n_2_1:ef68` - こいつは普通に…倒せないな - The ice boss is "this one" here, then "he/him" in `f220` and `f3f0`. The same line in `talk_n_1_9:9fdc` was already changed for this reason. - `Just putting up kekkai the normal way won't beat him.`
+- [x] `talk_n_2_1:9fac` - この二体はどちらも攻撃後のスキがねらい目だな - "Both of these two" is ungrammatical and trips the reader in a quick bubble. - `These two both leave an opening after they attack. That's the time to strike.`
+- [x] **Continuity:** every boss tip runs in order.
+- [x] Sasorigama: the sickles, then the legs, then "The sickle's off!".
+- [x] Flying siblings: flight pattern, then the merge, then a bigger kekkai.
+- [x] Wheel boss: can't attack while moving, so bait it, then it comes down, then trap just the face.
+- [x] **Kurohime's silent side:** Masamori's replies ("Yes, I know.", "You're right...", "...Ah, that's right.") read as answers to her. `ed18` and `ee00` work as him repeating her warning.
+- [x] **Gen's scene (`ad34`-`b314`):** the apology, "something I have to protect, no matter what" and Masamori's order all keep their weight. Nothing hints at Gen's death.
+- [x] **Reveals:** the Kaguro lines (`bf38`, `c058`) don't give away that he was once human.
+- [x] **Rough lines (`c2a8`-`d6f8`):** the Japanese is Yoshimori's wording under Masamori's label. The calmer English suits Masamori, as `docs/polish.md` already ruled.
+- [x] **Labels:** `90c4` (tagged Yoshimori) and `69dc`/`6ac4` (Kurohime speaking) come from the Japanese data. The English works as it stands.
+- [x] `talk_n_1_9:768c` - ちくしょう！片っ端から滅してやるぜ！ - "Damn it!" is Yoshimori's voice, not Tokine's. The JP is rough too and looks like a copy of his line. - "Ngh! I'll wipe out every last one! I won't lose a contest of strength!!"
+- [x] `talk_n_1_9:8434` - くっそお！きりがないぜ。 - same drift; her twin line `talk_n_1_1:e294` has "Ngh!" - "Ngh! There's no end to this. If I don't do something, I'm finished!"
+- [x] `talk_n_1_9:1748` - あと$d秒ね！ - "Seconds left: $d!" reads like a HUD label, not speech; Hakubi's twin line is natural. - "Just $d seconds left!"
+- [x] `talk_n_1_1:e12c` - いや、逃げたんじゃない - "it didn't flee" is stiff for Hakubi. - "Nah, it ain't runnin'. It's gonna attack from a distance! Watch out!"
+- [x] `talk_n_1_1:9b70` - 弱点だから…早く動かす…足を狙え… - "They're" and "'em" come before "the legs", so the hint is hard to follow. - "Go for the legs... They're its weak spot... so it moves 'em fast..."
+- [x] `event:cfe0` - そうだけど…… - "I am, but..." sounds like an unfinished excuse; Mino is blankly admitting it. - "That was me, yes..."
+- [x] Source oddities, no change needed:
+- [x] `talk_n_1_9:9ad4` to `9e74`: Kurohime's label sits on what read as Masamori's lines (俺の絶界). The English follows the JP.
+- [x] `talk_n_1_9:bbcc`: same case; it reads as Masamori answering Kurohime.
+- [x] `Mino` (speaker, `event:ce50` to `d490`) has no glossary row.
+- [x] What holds up:
+- [x] **Mino scene:** the nourishment thread runs cleanly from `ce50` to `d490`.
+- [x] **Boss tips:** the pincers, legs, merging and ice-chunk tips keep their setup and answer.
+- [x] **Stink gag:** it keeps its punchline (`talk_n_1_1:9750`, `talk_n_1_9:731c` to `79c4`).
+- [x] **Voices:** Hakubi, Gen and Yoshimori stay in voice, apart from the `e12c` nit.
+- [x] **Reveals:** none given away early.
+- [x] `event:5e68` - これは…挑発だよな？ - 挑発 is a deliberate provocation. "Challenge" loses the baiting that the two thoughts before it build up to. - `(It's... trying to provoke me, isn't it?)` - waived: round 4, taste; the rounds began to contradict each other
+- [x] `event:937c` - 違う！！ - "She is not!!" is a little full and formal for clipped Gen, and it blurs the contrast with his deliberately stiff "We do not need a water purifier!!" - `No way!!` - waived: round 4, taste; the rounds began to contradict each other
+- [x] `event:97b8` - この人に連れて来られたの - "this woman" sounds hostile with Atora standing there. Tokine is puzzled but polite. - `I don't really know, but this lady brought me here.` - waived: round 4, taste; the rounds began to contradict each other
+- [x] `talk_n_0_1:1748` - あと$d秒だよ！ - Reads like a HUD label, not Madarao, and doesn't match Yoshimori's "$d seconds left, huh!" (`talk_n_0_9:1748`) - "$d seconds left, you hear!" - waived: round 4, taste; the rounds began to contradict each other
+- [x] `talk_n_0_1:213c` - くっそ― - The space in "Damn iiit!" breaks the shout, and elsewhere he says "Dammit!" - "Dammiiit!" - waived: round 4, taste; the rounds began to contradict each other
+- [x] `talk_n_0_1:99c4` - くっそー。あの鎌がやっかいだ… - Same split - "Dammiiit. That sickle's a real pain..." - waived: round 4, taste; the rounds began to contradict each other
+- [x] `talk_n_0_1:14100` - よっしゃあ！落ちてきた！ - He reacts to the boss falling; the EN reports what Gen did, which slows the cue before Madarao's "Now!" - "All riiight! It's coming down!" - waived: round 4, taste; the rounds began to contradict each other
+- [x] `talk_n_0_1:1435c` - つもりになってるだけで - "knew him, y'know?" clashes, and "y'know" comes back at `14d54` and `14ff0` - "I mean, c'mon, you only thought you knew him, that's all." - waived: round 4, taste; the rounds began to contradict each other
+- [x] `talk_n_0_1:15478` - 不自由さは感じてるんだろ？ - "How unfree you are?" is stiff for lazy, sing-song Kaguro - "How about it? You feel it too, don't you? That you're not free?" - waived: round 4, taste; the rounds began to contradict each other
+- [x] `talk_n_0_9:601c` - 来るか！？ - "Is it coming!?" is flat for a boss wind-up - "Here it comes, huh!?" - waived: round 4, taste; the rounds began to contradict each other
+- [x] `talk_n_0_1:1b7b8` - あれだけパワーアップしたあいつらを、あっさり倒しやがった - "those two" isn't in the Japanese. Only Tokine and Hakubi speak in this fight, so it can jar or be misread as two of the triplets. - `They'd powered up that much, and they still got beaten like it was nothing.` - waived: round 4, taste; the rounds began to contradict each other
+- [x] `talk_n_0_1:1e2f0` - ここで、傷つかなくてすむから… - This finishes the sentence begun in `1e244` ("then nobody..."). Repeating "Nobody" restarts it and weakens the confession. - `...has to get hurt here anymore...` - waived: round 4, taste; the rounds began to contradict each other
+- [x] `talk_n_0_2:2f9a8` - そうね。覚えておいて損はないわ。 - Hakubi has just suggested "Give it a try yourself, Yosshi", so "That's right" doesn't quite answer it. - "He's right. It wouldn't hurt to learn this one." - waived: round 4, taste; the rounds began to contradict each other
+- [x] `talk_n_0_3:2e730` - おい、まだか！まだなのか！？ - "is it time yet!? Still no!?" sounds like a whiny child. Shirahago should be cold and hissing, and the repeated まだ is lost. - "Hey, not yet!? Still not yet!? We've waited long enough!!" - waived: round 4, taste; the rounds began to contradict each other
+- [x] `talk_n_0_4:2ed14` - うーん。…やっつけに行ったみたいだねぇ。 - "Hmm. Well now," stacks two fillers, and "Well now" is already Madarao's opener in `2cf5c`, `2d740` and `313d0`. - "Hmm. Looks like he's gone off to take down even stronger prey." - waived: round 4, taste; the rounds began to contradict each other
+- [x] `talk_n_0_4:302dc` - あるいは、力を恐れて… - The sentence runs over three boxes ("Most of 'em, see, / either get swallowed up... / or they're so scared"), and the either/or loses its parallel. - "or get so scared of it, they spend their whole lives tryin' not to use it." - waived: round 4, taste; the rounds began to contradict each other
+- [x] `talk_n_0_4:31e24` - お前らの技術じゃやつの動き、止められないだろう。 - "you can't stop it moving" is stiff for Gen, who is usually clipped. - "Not with your skills. You'll never pin it down." - waived: round 4, taste; the rounds began to contradict each other
+- [x] `talk_n_0_5:2e5fc` - "does this land bring you humans anything?" - "I wonder?" is Masamori's tag and makes Kaguro sound neutral between two lazy lines. Suggested: `Does this land even do anything for you humans, hmm?` - waived: round 4, taste; the rounds began to contradict each other
+- [x] `talk_n_0_8:2d15c` - so well prepared last time, but now their moves show 焦り (they're rattled) - "in haste" is stiff and loses the sense that Kokuboro is under pressure. Suggested: `They had every step prepared last time. This time, their moves look rushed.` - waived: round 4, taste; the rounds began to contradict each other
+- [x] `talk_n_0_8:2d40c` - "don't think about needless things" - clunky, and it weakens the lead-in to "Fight like you're ready to die". Suggested: `Yoshimori, clear your head of everything else.` - waived: round 4, taste; the rounds began to contradict each other
+- [x] `talk_n_0_8:2ef4c` - "gotta save that idiot somehow" - opening on "Somehow," sounds translated, and the exasperated worry is flat. Suggested: `I've got to save that idiot somehow.` - waived: round 4, taste; the rounds began to contradict each other
+- [x] `talk_n_2_1:528c` - 来るか！？ - "hm" with "!?" reads oddly: a musing tag on an alarmed shout. - `Here it comes!` - waived: round 4, taste; the rounds began to contradict each other
+- [x] `talk_n_2_1:5bcc` - あと～匹…か。 - "A few left... hm?" stumbles; the pause splits the tag from its sentence. - `Only a few left, hm...` - waived: round 4, taste; the rounds began to contradict each other
+- [x] `talk_n_2_1:dfb8` - 妖を見つけたら…結界を張ろう - "we" here, but the rest of the tutorial speaks to "you" (e120, e208, e5c0). - `When you find an ayakashi, put up a kekkai with the stylus. Quickly and precisely.` - waived: round 4, taste; the rounds began to contradict each other
+- [x] `talk_n_2_1:d2d8` - くっそお！…やられちまう！ - "I'm finished!" sounds panicked for Masamori. The Japanese is rough too, but the neighbouring lines (c530, cbe8, d088) were already calmed. - `Tch! There's no end to this. If I don't do something, it'll get the better of me!` - waived: round 4, taste; the rounds began to contradict each other
+- [x] `talk_n_2_1:12318`, `12650`, `12cc0`, `12ff8`, `13330` - サンドイッチ、か etc. - "hm?" closes about 23 lines in the chapter, five of them item pickups. It suits him, but it becomes a tic. Vary one or two. - `12ff8`: `A kunai. I see.` / `12650`: `Ah, strawberry shortcake.` - waived: round 4, taste; the rounds began to contradict each other
+- [x] `talk_n_2_1:90c4` - 攻撃がかなりはげしいな… - the speaker tag is Yoshimori in a Masamori-only stage. The tag looks like a source leftover, and the English suits Masamori. No text change; check which portrait shows in game. - waived: round 4, taste; the rounds began to contradict each other
+- [x] Notes: - waived: round 4, taste; the rounds began to contradict each other
+- [x] **Continuity:** the boss tips follow the same order and logic as Yoshimori's versions. - waived: round 4, taste; the rounds began to contradict each other
+- [x] **Gen's scene (`ad34`-`b314`):** the apology, "something I have to protect", Masamori's stern order and "Yes, sir!" all land. Nothing hints at Gen's death. - waived: round 4, taste; the rounds began to contradict each other
+- [x] **Kurohime:** the synopsis calls her silent, but the Japanese gives her two spoken tips (`69dc`, `6ac4`). The English is right to keep them. - waived: round 4, taste; the rounds began to contradict each other
+- [x] `event:ce50` - JP: unlike those humans, who don't become nourishment. "Don't make good nourishment" softens the contrast that makes Yoshimori and Madarao his targets. Suggested: "You're a little different, I think... Not like those humans who were no use as nourishment..." - waived: round 4, taste; the rounds began to contradict each other
+- [x] `talk_n_1_9:82cc` - JP: no, it didn't run, it'll attack from a distance. "It didn't flee" is stiff for this worldly, Madarao-style voice; Hakubi's twin line (`talk_n_1_1:e12c`) sounds natural. Suggested: "No, it's not running away. It'll attack from a distance! Watch yourself!" - waived: round 4, taste; the rounds began to contradict each other
+- [x] `talk_n_1_9:9ad4`, `9ca4`, `9d8c`, `9e74`, `bbcc` - these are Masamori's lines (俺の絶界, "Yes, I know") sitting in Kurohime's slot, though Kurohime is meant to be silent. The mix-up is in the Japanese data and the English follows it faithfully. No text change; worth noting if these lines are ever shown. - waived: round 4, taste; the rounds began to contradict each other
+- [x] *Checked and fine** - waived: round 4, taste; the rounds began to contradict each other
+- [x] **Mino scene:** it follows line to line, Madarao's panic and Yoshimori's delayed "Whaaat!?" both land, and no later reveal is given away. - waived: round 4, taste; the rounds began to contradict each other
+- [x] **Hakubi:** steady throughout ("Honey", "Yosshi", "ain't", dropped g's). The stink gags and the "Well, yeah. Sure it does." reply keep their punchlines. - waived: round 4, taste; the rounds began to contradict each other
+- [x] **Tokine:** stays herself even where `talk_n_1_9` reuses Yoshimori's rough lines (ちくしょう, ～ぜ). - waived: round 4, taste; the rounds began to contradict each other
+- [x] **Split tips:** two-part lines join up correctly (`fb5c`/`fc44`, `f774`/`f85c`, `8fc4`/`90ac`, `9464`/`954c`, `a294`/`a37c`). - waived: round 4, taste; the rounds began to contradict each other
+- [x] **Terms:** jutsu calls, item names and button names match the glossary. - waived: round 4, taste; the rounds began to contradict each other
