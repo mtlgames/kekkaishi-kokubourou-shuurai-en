@@ -13,6 +13,7 @@ import build  # noqa: E402
 import font  # noqa: E402
 import insert  # noqa: E402
 import marker  # noqa: E402
+import ndsrom  # noqa: E402
 import script  # noqa: E402
 import seq  # noqa: E402
 from ndspy import _common  # noqa: E402
@@ -35,17 +36,20 @@ def test_message_limits():
             insert.message(bad)
 
 
-@pytest.fixture(scope="module")
-def roms():
+@pytest.fixture(scope="module", params=["marker", "english"])
+def roms(request):
+    """The dump, a build without the graphics (test_redraw.py has those), and the texts meant for it."""
     orig = build.ROM.read_bytes()
-    return build.load(orig), build.load(build.build_bytes(orig, marked=True))
+    old, new = build.load(orig), build.load(orig)
+    texts = marker.build_texts(old) if request.param == "marker" else insert.english()
+    insert.apply(new, texts)
+    return old, build.load(ndsrom.save(new, orig)), texts
 
 
 @needs_rom
-def test_marker_build(roms):
-    old, new = roms
+def test_every_pointer(roms):
+    old, new, want = roms
     refs = script.refs(old)
-    want = marker.build_texts(old)
     arm9, files = bytes(new.arm9), {}
     for r in refs:
         if r.file == "banner":
@@ -70,7 +74,7 @@ def test_marker_build(roms):
 @needs_rom
 def test_nothing_else_changes(roms):
     """Outside the operands, the appended strings, the font's letters and the two ARM9 text blocks, every byte is the dump's."""
-    old, new = roms
+    old, new, _ = roms
     places = {}
     for r in script.refs(old):
         places.setdefault(r.file, set()).add(r.place)
@@ -98,5 +102,5 @@ def test_nothing_else_changes(roms):
         a[lo - script.RAM:hi - script.RAM] = b[lo - script.RAM:hi - script.RAM] = bytes(hi - lo)
     assert a == b
     assert old.iconBanner[4:0x240] == new.iconBanner[4:0x240]
-    for rom in roms:
+    for rom in (old, new):
         assert struct.unpack_from("<H", rom.iconBanner, 2)[0] == _common.crc16(bytes(rom.iconBanner[0x20:0x840]))
