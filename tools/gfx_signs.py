@@ -36,7 +36,7 @@ class Page:
         im.save(gfx.SPECS / "art" / out, optimize=True)
 
 
-def sign(page, text, x, y, w, h, clean):
+def sign(page, text, x, y, w, h, clean, face="narrow"):
     """Wall lettering in x, y, w, h: covered with the 8 px wide piece of wall at `clean`, then English with the old light and shadow."""
     old = Counter(page.get(i, j) for i in range(x, x + w) for j in range(y, y + h))
     light = lambda k: sum(page.pal[k])  # noqa: E731
@@ -45,7 +45,7 @@ def sign(page, text, x, y, w, h, clean):
     for i in range(x, x + w):
         for j in range(y, y + h):
             page.new[i, j] = page.s.get(clean + (i - clean) % 8, j)[1]
-    letters, width, cap = gfx.mask(text, "narrow", 11)
+    letters, width, cap = gfx.mask(text, face, 11)
     left, top = x + (w - width) // 2, y + (h - cap) // 2
     page.new.update({(i + left + 1, j + top + 1): dark for i, j in letters})
     page.new.update({(i + left, j + top): ink for i, j in letters})
@@ -105,7 +105,7 @@ def logo(page):
                 page.new[i, j] = page.near(tuple(sum(c) // len(near) for c in zip(*near)))
                 break
     for text, face, size, sp, mid, top, tall, fill, rings in (
-            ("Kekkaishi", "brush", 32, 1, 178, 62, 1.45, fire, [black, black, white]),
+            ("Kekkaishi", "brush", 30, 0, 178, 64, 1.45, fire, [black, black, white]),
             ("The Kokuboro", "label", 14, 0, 179, 105, 1, [page.near((120, 40, 16))], [white]),
             ("Invasion", "label", 14, 0, 179, 119, 1, [page.near((120, 40, 16))], [white])):
         letters, width, cap = gfx.mask(text, face, size, sp)
@@ -117,7 +117,7 @@ def logo(page):
 def main():
     for m in ("bg/map_n02a/02.NSCR", "bg/map_n03a/02.NSCR"):
         page = Page(m)
-        sign(page, "Roof", 1544, 72, 32, 16, 1536)
+        sign(page, "Roof", 1544, 72, 32, 16, 1536, "pixel")  # the narrow f reads as P
         for x in (64, 656):  # the same wall piece for both, so they share tiles: there are only 1,024
             sign(page, "Staff Room", x, 648, 48, 16, 112)
         if "n03a" in m:  # the box in map_n02a is a blur

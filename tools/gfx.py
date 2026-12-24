@@ -7,6 +7,7 @@
     gfx.py check [GROUP]        every row of gfx/*.tsv (or of one) applies; without GROUP also: no live survey row is missing
 
 STEM is a path under file/ without extension, e.g. ui/ui_mmenu/ui10_obj_dn. Needs tools/unpack.py once (build: reads the ROM)."""
+import re
 import struct
 import sys
 from collections import Counter
@@ -25,6 +26,61 @@ FONTS = {"brush": "Knewave-Regular.ttf", "label": "LilitaOne-Regular.ttf", "narr
 
 
 # ---- lettering ----
+def letter(c, ft):
+    """One letter of a face without smoothing, as {(x, y)} from the point it is drawn at."""
+    im = Image.new("L", (ft.size * 2, ft.size * 3), 0)
+    d = ImageDraw.Draw(im)
+    d.fontmode = "1"
+    d.text((0, 0), c, font=ft, fill=255)
+    px = im.load()
+    return {(i, j) for j in range(im.height) for i in range(im.width) if px[i, j]}
+
+
+def dot_gap(c, ft):
+    """The row to clear so that the dot of an i, j or ! stands clear of its stem; [] when the face leaves one at this size."""
+    if c not in "ij!":
+        return []
+    rows = {j for _, j in letter(c, ft)}
+    if len(rows) < max(rows) - min(rows) + 1:
+        return []
+    return [max(rows) - 2] if c == "!" else [min(rows) + 2]
+
+
+DRAWN = {  # (face, letter, size) -> our own shape: both faces' G reads as a C at these sizes
+    ("label", "G", 14): (".#####.", "#######", "###..##", "###....", "###....", "###.###", "###.###", "###..##", "#######", ".#####."),
+    ("narrow", "G", 15): (".#####.", "##...##", "##...##", "##.....", "##.....", "##.####", "##.####", "##...##", "##...##", "##...##",
+                          ".#####."),
+    ("label", ".", 13): ("###", "###", "###"),  # 3 x 2 reads as a hyphen
+}
+
+
+def stand_in(c, face, ft):
+    """A readable shape for a letter that isn't at this size, in the place of the face's own; None = keep the face's own."""
+    other = "label"
+    if (face, c, ft.size) in DRAWN:
+        rows, own = DRAWN[face, c, ft.size], letter(c, ft)
+        foot = letter("n", ft) if c == "." else own  # the small letters end a row below the face's own full stop
+        x, y = min(i for i, _ in own), max(j for _, j in foot) - len(rows) + 1
+        return {(x + i, y + j) for j, r in enumerate(rows) for i, v in enumerate(r) if v == "#"}
+    if face == "brush" and c in "aNP":  # read as o, M and A: the label face's, as high and as slanted
+        sizes, slant = range(ft.size + 8, 5, -1), 0.25
+    elif face == "brush" and c == "M" and ft.size < 20:  # reads as an H; the label face's is too wide
+        sizes, slant, other = range(ft.size + 10, 5, -1), 0.25, "narrow"
+    elif (face, c, ft.size) == ("label", "r", 14):  # reads as a v
+        sizes, slant = [15, 13], 0
+    else:
+        return None
+    own = letter(c, ft)
+    ys, xs = [j for _, j in own], [i for i, _ in own]
+    for size in sizes:
+        ink = letter(c, ImageFont.truetype(str(ROOT / "fonts" / FONTS[other]), size))
+        low = max(j for _, j in ink)
+        if low - min(j for _, j in ink) <= max(ys) - min(ys):
+            ink = {(i + round((low - j) * slant), j - low + max(ys)) for i, j in ink}
+            left, right = min(i for i, _ in ink), max(i for i, _ in ink)
+            return {(i + (min(xs) + max(xs) - left - right) // 2, j) for i, j in ink}
+
+
 def mask(text, face, size, sp=0):
     """One line as {(x, y)} of ink, y 0 = top of the capitals; returns (ink, width, capital height)."""
     if face == "pixel":  # the message font, 8 px capitals
@@ -37,15 +93,30 @@ def mask(text, face, size, sp=0):
     im = Image.new("L", (int(ft.getlength(text)) + len(text) * max(sp, 0) + 40, size * 3), 0)
     d = ImageDraw.Draw(im)
     d.fontmode = "1"
-    x = 10.0
-    if sp:
-        for c in text:
-            d.text((round(x), size), c, font=ft, fill=255)
-            x += ft.getlength(c) + sp
-    else:
-        d.text((10, size), text, font=ft, fill=255)
     top, base = (ft.getbbox("H", mode="1")[k] + size for k in (1, 3))
     px = im.load()
+    at = [10 + round(ft.getlength(text[:k]) + sp * k) for k in range(len(text))]
+    other = {c: stand_in(c, face, ft) for c in set(text)}
+    moved = False
+    for k in [m.end() - 1 for m in re.finditer(r"[a-z]\.(?= |$)", text)] if face == "label" else []:
+        word, dot = ({i + at[n] for i, _ in letter(text[n], ft)} for n in (k - 1, k))
+        if min(dot) < max(word) + 2:  # a full stop that touches its word moves off it
+            at[k] += max(word) + 2 - min(dot)
+            moved = True
+    if sp or moved or any(other.values()):
+        for c, x in zip(text, at):
+            if other[c]:
+                for i, j in other[c]:
+                    px[x + i, size + j] = 255
+            else:
+                d.text((x, size), c, font=ft, fill=255)
+    else:
+        d.text((10, size), text, font=ft, fill=255)
+    if face != "brush":
+        for c, x in zip(text, at):
+            for j in dot_gap(c, ft):
+                for i in range(x, x + round(ft.getlength(c))):
+                    px[i, size + j] = 0
     ink = {(i, j - top) for j in range(im.height) for i in range(im.width) if px[i, j]}
     x0 = min(i for i, _ in ink)
     return {(i - x0, j) for i, j in ink}, max(i for i, _ in ink) - x0 + 1, base - top
@@ -280,14 +351,14 @@ class Bank:
         self.grown += n
         return idx
 
-    def replace(self, ci, objs, parts):
+    def replace(self, ci, objs, parts, whole=False):
         """New objects for parts [(palette, {(x, y): index})] (cell box coordinates) instead of the chosen ones, in every cell that
-        drew them."""
+        drew them. whole: one 64x64 object per part, for labels the game zooms (it scales each object around its own middle)."""
         groups = self.twins(ci, objs)
         x0, y0, _, _ = self.box(self.cells[ci])
         made = []
         for pal, px in parts:
-            for x, y, w, h in split(px):
+            for x, y, w, h in [square(px)] if whole else split(px):
                 idx = self.alloc(w, h)
                 for j in range(h):
                     for i in range(w):
@@ -381,6 +452,14 @@ def split(px):
                 k += 1
         y += h
     return out
+
+
+def square(px):
+    """One 64x64 object with the ink in its middle."""
+    x0, y0, x1, y1 = (f(p[k] for p in px) for f in (min, max) for k in (0, 1))
+    if x1 - x0 > 63 or y1 - y0 > 63:
+        raise ValueError("whole=1: the ink is bigger than 64x64")
+    return (x0 + x1 + 1) // 2 - 32, (y0 + y1 + 1) // 2 - 32, 64, 64
 
 
 # ---- screens ----
@@ -582,7 +661,7 @@ def label(bank, ci, text, o):
             y = (min(ys) + max(ys) + 1 - h) // 2
         got, used = fit(text, o, styles := styles_from(px, o, bg), x, y, w, h) if text else ([], None)
         if got:
-            bank.replace(ci, objs, [(styles[s].pal, new) for s, new in got])
+            bank.replace(ci, objs, [(styles[s].pal, new) for s, new in got], "whole" in o)
         else:
             for c, ks in bank.twins(ci, objs):
                 bank.cells[c] = [q for k, q in enumerate(bank.cells[c]) if k not in ks]

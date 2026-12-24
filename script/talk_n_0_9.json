@@ -158,7 +158,7 @@
    "in": "0_9",
    "box": "bubble",
    "jp": "！[n]あぶねえなあ。",
-   "en": "! That was close."
+   "en": "![n]That was close."
   },
   {
    "id": "talk_n_0_9:798c",
@@ -166,7 +166,7 @@
    "in": "0_9",
    "box": "bubble",
    "jp": "くっそお！[n]きりがないぜ。[n]どうにかしない[n]と、やられちま[n]う！[n]",
-   "en": "Dammit! There's[n]no end to[n]this. Gotta do[n]something, or[n]I'm done for!"
+   "en": "Dammit! There's[n]no end to this.[n]Gotta do[n]something, or[n]I'm done for!"
   },
   {
    "id": "talk_n_0_9:7abc",

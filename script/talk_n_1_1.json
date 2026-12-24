@@ -970,7 +970,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "攻撃方法は[n]ちがうけど、[n]やつらも[n]攻撃後のスキは[n]変わらないな。[n]",
-   "en": "They attack[n]different, but[n]they still leave[n]an opening[n]right after,[n]same as before."
+   "en": "They attack[n]different, but[n]they still leave[n]the same opening[n]right after."
   },
   {
    "id": "talk_n_1_1:b900",
@@ -1321,7 +1321,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "妖を「結」した[n]ら、下画面の[n]「滅ボタン」を[n]タッチすると[n]「滅」できる。[n]",
-   "en": "Used Ketsu on[n]an ayakashi?[n]Touch the Metsu[n]Button on the[n]lower screen[n]to use Metsu."
+   "en": "Used Ketsu on an[n]ayakashi? For[n]Metsu, touch the[n]Metsu Button on[n]the lower screen."
   },
   {
    "id": "talk_n_1_1:ef14",
@@ -1375,7 +1375,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "いつもよりも[n]大きなダメージ[n]を与えられる[n]ぜ！",
-   "en": "It'll do more[n]damage[n]than usual!"
+   "en": "It'll do[n]more damage[n]than usual!"
   },
   {
    "id": "talk_n_1_1:f5a4",
@@ -1384,7 +1384,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "あぶなくなった[n]らＬボタン[n](左利き設定[n]ならＲボタン)[n]を押すんだ。[n]",
-   "en": "If you're in[n]danger, press[n]the L Button[n](R Button if[n]you're set to[n]left-handed)."
+   "en": "In danger? Press[n]the L Button[n](R Button if set[n]to left-handed)."
   },
   {
    "id": "talk_n_1_1:f68c",

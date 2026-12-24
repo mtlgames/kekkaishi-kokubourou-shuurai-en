@@ -4,28 +4,28 @@ bg/map_n05a/map_n05a_kousya3.NSCR	-	540	club banner cloth, one flat colour now
 bg/map_n05a/map_n05a_kousya4.NSCR	-	532	club banner cloth, one flat colour now
 bossdemo/obj_name	132	12	speech bubble, letters reach its rim
 bossdemo/obj_name	34	319	outline shared with the next letters, all replaced
-bossdemo/obj_name	96	97	outline shared with the next letters, all replaced
+bossdemo/obj_name	96	107	outline shared with the next letters, all replaced
 efect_etc/efc_etc01/efc_etc01	148	12	speech bubble, letters reach its rim
 efect_etc/efc_etc02/efc_etc02	148	12	speech bubble, letters reach its rim
 efect_etc/efc_etc03/efc_etc03	128	12	speech bubble, letters reach its rim
-mini_game/mini_g_1/mini_g_dn_0	0	103	old kanji touches the diamond's edge
-mini_game/mini_g_1/mini_g_dn_0	1	94	old kanji touches the diamond's edge
-mini_game/mini_g_1/mini_g_dn_0	2	106	old kanji touches the diamond's edge
-mini_game/mini_g_1/mini_g_up_0	37	52	the English word is wider than the ring's gap: covers its lower left end
+mini_game/mini_g_1/mini_g_dn_0	0	99	old kanji touches the diamond's edge
+mini_game/mini_g_1/mini_g_dn_0	1	82	old kanji touches the diamond's edge
+mini_game/mini_g_1/mini_g_dn_0	2	103	old kanji touches the diamond's edge
+mini_game/mini_g_1/mini_g_up_0	37	51	the English word is wider than the ring's gap: covers its lower left end
 mini_game/mini_g_1/mini_g_up_0	6	8	units drawn on the brush stroke
 mini_game/mini_g_1/mini_g_up_0	9	3	units drawn on the brush stroke
 mini_game/mini_g_1/mini_g_up_1	30	8	units drawn on the brush stroke
 mini_game/mini_g_1/mini_g_up_1	31	3	units drawn on the brush stroke
 mini_game/mini_g_2/mini_g2_up_1	56	1	units drawn on the brush stroke
-mini_game/mini_g_3/mini_g3_up_cha1	19	44	units drawn on the brush stroke
+mini_game/mini_g_3/mini_g3_up_cha1	19	64	units drawn on the brush stroke
 mini_game/mini_g_3/mini_g3_up_cha1	21	50	units drawn on the brush stroke
 mini_game/mini_g_4/mini_g4_up_cha1	19	88	units drawn on the brush stroke
 mini_game/mini_g_4/mini_g4_up_cha1	21	50	units drawn on the brush stroke
-ui/ui_bs02/ui23_obj_dn02	2	43	old kanji over the picture frame
+ui/ui_bs02/ui23_obj_dn02	2	37	old kanji over the picture frame
 ui/ui_bs05/ui27_bg_up02.NSCR	-	24	units drawn on the brush stroke
-ui/ui_bs05/ui27_obj_up	0	44	old kanji runs into the brush stroke
+ui/ui_bs05/ui27_obj_up	0	26	old kanji runs into the brush stroke
 ui/ui_bs06/ui30_bg_up02.NSCR	-	24	units drawn on the brush stroke
-ui/ui_bs06/ui30_obj_up	0	44	old kanji runs into the brush stroke
+ui/ui_bs06/ui30_obj_up	0	26	old kanji runs into the brush stroke
 ui/ui_cl01/ui03_obj_dn	34	3	speech bubble, letters reach its rim
 ui/ui_cl01/ui03_obj_dn	35	3	speech bubble, letters reach its rim
 ui/ui_load/ui07_obj_dn	44	1	one old ink pixel on the lower edge
@@ -41,8 +41,8 @@ ui/ui_night/ui01_obj_dn	1	2	old kanji touches the diamond's edge
 ui/ui_night/ui01_obj_dn	3	81	old kanji touches the diamond's edge
 ui/ui_night/ui01_obj_dn	4	1	old kanji touches the diamond's edge
 ui/ui_night/ui01_obj_dn	5	10	old kanji touches the diamond's edge
-ui/ui_night/ui01_obj_up	0	44	old kanji runs into the brush stroke
-ui/ui_night/ui01_obj_up02	0	44	old kanji runs into the brush stroke
+ui/ui_night/ui01_obj_up	0	26	old kanji runs into the brush stroke
+ui/ui_night/ui01_obj_up02	0	26	old kanji runs into the brush stroke
 ui/ui_noon/ui02_obj_dn	0	76	old kanji touches the diamond's edge
 ui/ui_noon/ui02_obj_dn	1	1	old kanji touches the diamond's edge
 ui/ui_noon/ui02_obj_dn	2	3	old kanji touches the diamond's edge

@@ -38,3 +38,18 @@ One line each: the reference file it belongs in, then the fact.
 - `pipeline.md` §Checks: a NDS build moves every file, so `romdiff.py` over the whole image says little and is slow: give it the bytes before
   the first file, and compare files one by one. For redrawn graphics, compare every cell and screen of a touched tile file with the
   original and fail on any that no redraw row names (`tests/test_redraw.py`).
+- `emulator-qa.md` §Visual QA: a sheet maker that globs a shared shots dir picks up blocks left by a run on the original (43 "all Japanese"
+  sheets here). Delete the blocks the current run does not name before making sheets, and a block's own old shots before each run: one with
+  fewer messages than last time keeps the rest (`tools/debug/view.py`).
+- `qa_gate.py init` looks for `*sheet*.png` by default and says nothing about the PNGs it leaves out: 11 new sheets were missing from the
+  manifest. Give `--glob "*.png"` every time and compare the count with the folder.
+- `qa_gate.py`: don't rewrite sheets while a review runs. The verdict file is written at the end, so it counts for the new pixels nobody saw.
+- `platform-nds.md`: a sprite the game zooms is scaled around its own middle and clipped to its own box: a label cut into several objects
+  flies in as loose pieces. Give it one 64x64 object.
+- `emulator-qa.md` §Visual QA: which redrawn labels a tour has really shown can be checked by machine: dump VRAM and OAM in the tour and look
+  for the changed tiles (`tools/seen.py`). DS sprites drawn by the 3D engine are in no dump: match their shape in the shots.
+- `platform-nds.md`: rare screens (a second DS, a rare result) can be shown without playing to them by writing other commands into the
+  loaded script (`tools/debug/patches.tsv`) or by swapping the cell number a sprite shows (`cells=`); a cell bank in RAM is only
+  halfword-aligned, so search it by halfwords.
+- `emulator-qa.md` §inkbox: before calling a button off centre, run the same rect on the original's shot: the DS menus here have two
+  copies of the "Back" button, one drawn 1 px to the left by the game itself.

@@ -1,12 +1,12 @@
-mini_game/mini_g_1/mini_g_dn_0	0	Done	objs=0-3 box=13,13,24,11 bg=4 fill=15 ring=0 font=pixel
+mini_game/mini_g_1/mini_g_dn_0	0	OK	objs=0-3 box=13,13,24,11 bg=4 fill=15 ring=0 font=label size=12
 mini_game/mini_g_1/mini_g_dn_0	0		objs=0-3 box=22,9,6,2 bg=4
 mini_game/mini_g_1/mini_g_dn_0	0		objs=0-3 box=17,11,16,2 bg=4
 mini_game/mini_g_1/mini_g_dn_0	0		objs=0-3 box=17,24,17,2 bg=4
-mini_game/mini_g_1/mini_g_dn_0	1	Done	objs=0-3 box=13,13,24,11 bg=10 fill=13 ring=0 font=pixel
+mini_game/mini_g_1/mini_g_dn_0	1	OK	objs=0-3 box=13,13,24,11 bg=10 fill=13 ring=0 font=label size=12
 mini_game/mini_g_1/mini_g_dn_0	1		objs=0-3 box=22,9,6,2 bg=10
 mini_game/mini_g_1/mini_g_dn_0	1		objs=0-3 box=17,11,16,2 bg=10
 mini_game/mini_g_1/mini_g_dn_0	1		objs=0-3 box=17,24,17,2 bg=10
-mini_game/mini_g_1/mini_g_dn_0	2	Done	objs=0-3 box=13,13,24,11 bg=7 fill=12 ring=0 font=pixel
+mini_game/mini_g_1/mini_g_dn_0	2	OK	objs=0-3 box=13,13,24,11 bg=7 fill=12 ring=0 font=label size=12
 mini_game/mini_g_1/mini_g_dn_0	2		objs=0-3 box=22,9,6,2 bg=7
 mini_game/mini_g_1/mini_g_dn_0	2		objs=0-3 box=17,11,16,2 bg=7
 mini_game/mini_g_1/mini_g_dn_0	2		objs=0-3 box=17,24,17,2 bg=7
@@ -32,7 +32,7 @@ mini_game/mini_g_1/mini_g_up_0	7	Training Results	objs=2-4 new=1 box=17,-5,103,3
 mini_game/mini_g_1/mini_g_up_0	10	Results	objs=0-1 size=17 fill=1 ring=15
 mini_game/mini_g_1/mini_g_up_0	19	Start	objs=0-1 size=40 font=brush fill=4,4,6,7,8,9,10,12,13 ring=2,15
 mini_game/mini_g_1/mini_g_up_0	20	Finish	objs=0-1 size=38 font=brush fill=4,4,6,7,8,9,10,12,13 ring=2,15
-mini_game/mini_g_1/mini_g_up_0	37	Question	box=8,31,52,14 bg=7 keep=5,7,8 fill=1 ring=15 font=narrow size=14
+mini_game/mini_g_1/mini_g_up_0	37	Question	box=6,31,52,14 bg=7 keep=5,7,8 fill=1 ring=15 font=narrow size=14
 mini_game/mini_g_1/mini_g_up_0	40	Choose the number of questions!	new=1 box=0,0,192,32 font=narrow size=17 fill=1 ring=15
 mini_game/mini_g_1/mini_g_up_1	29		objs=0 box=89,1,32,32
 mini_game/mini_g_1/mini_g_up_1	29	Questions:	objs=1 box=0,0,64,32 font=narrow size=16 fill=1 ring=15
@@ -44,7 +44,7 @@ mini_game/mini_g_1/mini_g_up_1	31	sec.	objs=1 box=164,11,28,20 align=l font=narr
 mini_game/mini_g_1/mini_g_up_1	32	Training Results	objs=2-4 new=1 box=17,-5,103,32 size=15 min=13 fill=1 ring=15
 mini_game/mini_g_2/mini_g2_dwn_2	88	Finish	objs=0-1 size=38 font=brush fill=4,4,6,7,8,9,10,12,13 ring=2,15
 mini_game/mini_g_2/mini_g2_dwn_2	89	Start	objs=0-1 size=40 font=brush fill=4,4,6,7,8,9,10,12,13 ring=2,15
-mini_game/mini_g_2/mini_g2_up_1	52	min.	objs=0 box=70,3,30,24 align=l font=narrow size=15 fill=8 ring=1
+mini_game/mini_g_2/mini_g2_up_1	52	min.	objs=0 box=66,3,30,24 align=l font=narrow size=15 fill=8 ring=1
 mini_game/mini_g_2/mini_g2_up_1	52	sec.	objs=1 box=120,4,28,24 align=l font=narrow size=15 fill=8 ring=1
 mini_game/mini_g_2/mini_g2_up_1	53	Results	objs=2-3 size=17 fill=1 ring=8
 mini_game/mini_g_2/mini_g2_up_1	56		objs=5 box=163,33,16,16
@@ -52,8 +52,8 @@ mini_game/mini_g_2/mini_g2_up_1	56		objs=8 new=1 box=34,29,36,18 align=l font=na
 mini_game/mini_g_2/mini_g2_up_1	60		objs=5 box=187,14,16,16
 mini_game/mini_g_2/mini_g2_up_1	60		objs=4 new=1 box=23,15,27,16 align=l font=pixel fill=8 ring=2
 mini_game/mini_g_3/mini_g3_dw_cha1	0	Finish	size=38 font=brush fill=4,4,6,7,8,9,10,12,13 ring=2,15
-mini_game/mini_g_3/mini_g3_up_cha1	19		box=93,5,20,9 bg=0
-mini_game/mini_g_3/mini_g3_up_cha1	19	points	objs=1 box=91,14,36,12 align=l font=narrow size=14 bg=1 font=pixel fill=15 ring=1 font=pixel
+mini_game/mini_g_3/mini_g3_up_cha1	19		box=93,5,20,15 bg=0
+mini_game/mini_g_3/mini_g3_up_cha1	19	points	objs=1 box=71,20,37,11 align=r clear=0 font=pixel fill=15 ring=1
 mini_game/mini_g_3/mini_g3_up_cha1	20	Results	objs=2-3 size=17 fill=1 ring=15
 mini_game/mini_g_3/mini_g3_up_cha1	21		box=27,11,17,10 bg=0
 mini_game/mini_g_3/mini_g3_up_cha1	21		box=27,21,18,1 bg=0

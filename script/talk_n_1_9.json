@@ -366,7 +366,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "戦い方は覚えて[n]いるかい？右利[n]き設定の場合、[n]十字ボタンの左[n]右で移動だよ。[n]",
-   "en": "Remember how[n]to fight? If set[n]to right-handed,[n]left and right[n]on the +Control[n]Pad move you."
+   "en": "Remember how[n]to fight? Set to[n]right-handed, it's[n]left and right on[n]the +Control Pad."
   },
   {
    "id": "talk_n_1_9:8cf4",
@@ -474,7 +474,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "あぶなくなった[n]らＬボタン[n]（左利き設定[n]ならＲボタン）[n]だな。[n]",
-   "en": "If you're in[n]danger, it's the[n]L Button (R[n]Button if set to[n]left-handed)."
+   "en": "If in danger, it's[n]the L Button[n](R Button if set[n]to left-handed)."
   },
   {
    "id": "talk_n_1_9:9ad4",

@@ -41,6 +41,10 @@ stage when flag 3DF is set; what sets it is not worked out. The game offers two 
 
 End any running screen with an answer: write `G+0x74`, then `SYS+0x2C` = 0x80. For modes the menus don't offer, patch the four
 constants of the options branch (`0x2027668`, `74`, `80`, `88`): it runs one mode with r0-r2 and returns to the main menu.
+Any room: `0x2032A14(story, event)` answers `level << 16 | stage` for the room a chapter starts in (table `0x20CAB24`, four equal words a
+chapter); `tools/tour.py`'s `room=LEVEL/STAGE` makes it answer something else. A room is a record of 0x50 bytes at `0x20C9F30` (level,
+area, ?, its three background layers at `0x20CA780`..): 1 school yard, 2 and 3 school corridors by night, 4 roof, 5 tennis fence and pool,
+6 sports field, 8 to 11 inside Kokuboro. Stages count from 1, 8 and up are the boss rooms (table `0x20CA8E0`, by boss).
 Win or lose a stage: set status bit 0x1000000 or 0x2000000 and `G+0x1FC` = 0x1E.
 Boss talk and name card in any stage: flag 110 clear, `G+0x200` = boss, `G+0xC` = 5, `G+8` = 0 (what `0x2022BF4` does; the states are at
 `0x2020D84`, the card is the task `0x2090710`). Bosses: 2 Tsuchigama, 3 Sasorigama, 4 Shirahago, 5 Okubiguruma, 6 the Four, 7 Raizo,

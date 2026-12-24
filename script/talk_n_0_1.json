@@ -1126,7 +1126,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9",
    "box": "bubble",
    "jp": "ちくしょう！[n]片っ端から滅し[n]てやるぜ！[n]力勝負なら負け[n]ねぇぞ！！[n]",
-   "en": "Dammit! I'll wipe[n]out every last[n]one of 'em![n]No way I'm[n]losing a contest[n]of strength!!"
+   "en": "Dammit! I'll wipe[n]out all of 'em![n]No way I'm[n]losing a contest[n]of strength!!"
   },
   {
    "id": "talk_n_0_1:d920",
@@ -1214,7 +1214,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "くっそお！[n]きりがないぜ。[n]どうにか[n]しないと、[n]やられちまう！[n]",
-   "en": "Dammit! There's[n]no end to[n]this. Gotta do[n]something, or[n]I'm done for!"
+   "en": "Dammit! There's[n]no end to this.[n]Gotta do[n]something, or[n]I'm done for!"
   },
   {
    "id": "talk_n_0_1:e898",
@@ -1302,7 +1302,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "妖を「結」した[n]ら、下画面の[n]「滅ボタン」を[n]タッチすると、",
-   "en": "Once you've[n]used Ketsu on[n]an ayakashi,[n]touch the Metsu[n]Button on the[n]lower screen,"
+   "en": "Use Ketsu on an[n]ayakashi. Then[n]touch the Metsu[n]Button on the[n]lower screen,"
   },
   {
    "id": "talk_n_0_1:f600",
@@ -1366,7 +1366,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "いつもよりも大[n]きなダメージを[n]与えられるよ！",
-   "en": "It'll do more[n]damage[n]than usual!"
+   "en": "It'll do[n]more damage[n]than usual!"
   },
   {
    "id": "talk_n_0_1:fe60",
@@ -1374,7 +1374,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "あぶなくなった[n]らＬボタン[n]（左利き設定[n]ならＲボタン）[n]を押すんだよ。[n]",
-   "en": "If you're in[n]trouble, press[n]the L Button (or[n]the R Button if[n]you're set to[n]left-handed)."
+   "en": "In trouble? Press[n]the L Button[n](R Button if set[n]to left-handed)."
   },
   {
    "id": "talk_n_0_1:ff48",
@@ -1838,7 +1838,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 1_4 2_4",
    "box": "bubble story",
    "jp": "よっしゃあ！[n]落ちてきた！",
-   "en": "All riiight! He[n]knocked it down!"
+   "en": "All riiight![n]He knocked[n]it down!"
   },
   {
    "id": "talk_n_0_1:141e8",
@@ -1854,7 +1854,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "大体君さぁ、[n]つもりになって[n]るだけで、",
-   "en": "I mean, c'mon,[n]you only thought[n]you knew[n]him, y'know?"
+   "en": "I mean, c'mon,[n]you only thought[n]you knew him,[n]y'know?"
   },
   {
    "id": "talk_n_0_1:14444",
@@ -2046,7 +2046,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "全てを断ち斬り[n]さいて、[n]何も残らなけれ[n]ばいいと。",
-   "en": "A wish to slash[n]everything[n]apart, till there's[n]nothing left at all."
+   "en": "A wish to slash[n]everything apart,[n]till there's[n]nothing left at all."
   },
   {
    "id": "talk_n_0_1:15b78",
@@ -3806,7 +3806,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "………。[n]お前は甘いよ…。",
-   "en": "... You're soft..."
+   "en": "...You're soft..."
   },
   {
    "id": "talk_n_0_1:24e90",

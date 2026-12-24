@@ -1,0 +1,6 @@
+# Script patches for tours (tours.tsv: patch=NAME): screens that need a second DS or a rare state, shown with the script's own sprites.
+# name	script	mode	offset	commands as in `seq.py --dis`, `;` between them; `wN` = wait N frames, `self` = stop here for good
+# lobby, host of a mini-game: sending, sent, distribute (on, pressed), no reply with its OK button
+lobby_send	lobby	13	38c	w60;6.11 7 0x150615;6.3 8 32 1;w90;6.11 8 0x150815;6.3 8 32 2;w90;6.11 10 0x150d15;w60;6.11 10 0x150e15;w60;6.11 7 0x160215;6.11 8 0x160615;6.3 6 32 1;6.3 10 32 1;w90;6.11 10 0x160315;6.3 10 32 2;w90;self
+# lobby, co-op boss rush, host: the same, then its other buttons and headings
+lobby_boss	lobby	13	86c	w60;6.11 7 0x150615;6.3 8 32 1;w90;6.11 8 0x150815;6.3 8 32 2;w90;6.11 10 0x150a15;w60;6.11 10 0x150b15;w60;6.11 10 0x150c15;w60;6.11 10 0x150d15;w60;6.11 10 0x150f15;w60;6.11 10 0x151015;6.11 9 0x150915;w60;6.11 4 0x140414;w60;6.11 4 0x140514;w60;self

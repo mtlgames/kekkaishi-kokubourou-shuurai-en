@@ -5,7 +5,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-SPLIT = {"test_insert.py": "marker"}  # two builds: each half beside the other
+SPLIT = {"test_insert.py": "marker", "test_redraw.py": "only_named"}  # the slow files: each half beside the other
 jobs = [(["tools/batches.py", c], "batches.py " + c) for c in ("check", "lint")]
 for p in sorted((ROOT / "tests").glob("test_*.py")):
     half = SPLIT.get(p.name)

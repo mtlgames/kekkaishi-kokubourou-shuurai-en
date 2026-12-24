@@ -35,5 +35,11 @@ draft for the graphics phase, not a glossary ruling. Coverage of the sweep:
 - The boss names in `bossdemo/obj_name.NCER` are animated cells that fade or slide one kanji at a time, so an English name needs new cells.
 - **Download Play**: the art inside `mb/kds_mg1-4.srl` is byte-identical to files in the main ROM except three backgrounds without
   text that differ only in their padding (verified by hash). One redraw could serve both, but those ROMs are signed: see [files.md](files.md) before editing one.
-- Not checked: whether every listed file is really loaded by the game (some `_new` / `b` / `test` files may be leftovers). The
-  survey is a static sweep; the marker build's tour (phase 5) is the cross-check for anything it missed.
+- Which files the game really loads: `tools/re/live_gfx.py`. Leftovers though a script names them, because no code names that script:
+  `ui/ui_noon/ui02_obj_dn` (`cell_test.seq`), `ui/ui_whf01/*` and `ui/ui_whf02/*` (trial version, `whf01.seq`, `whf02.seq`). Loaded but
+  kept hidden: `ui/ui_title/ui17_obj_up` cell 1 ("Trial Version"), `opening_ending/epilogue/epi_obj`.
+- Every other redrawn label was seen on screen in the phase 8 tours: `tools/seen.py work/qa/raw/en`, exceptions with their reason in
+  [gfx_unseen.tsv](../gfx_unseen.tsv). The tours showed no Japanese label the survey had missed.
+- Stage-start banner: `BATTLE START!` (`map_name`), or `FIND THE BOSS!` (`map_name3`) when the banner object has bit
+  30 at +4, story flag 0x14 is off, and flag 0xF or bit 26 of the game state is off (`0x208F9DC`; tour `find_boss` forces that branch, no
+  chapter's start took it by itself); `BATTLE OVER!` is `map_name2`.

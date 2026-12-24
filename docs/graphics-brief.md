@@ -22,7 +22,8 @@ Do all the drawing yourself; do not dispatch subagents.
   - `objs=0-3`: the objects of the cell that hold the lettering (see `gfx.py info`). They are replaced by new objects over the same
     place. Use it when the lettering has its own objects apart from the plate. One row per cell then holds all its text.
   - `box=X,Y,W,H`: instead, paint inside this rectangle, for lettering drawn on its plate (screens always need it). `bg=N[,N]` are the
-    paper colours, the first one fills the box; `keep=N,N` leaves those colours alone. `box=.. new=1` with `objs=`: new objects, placed there.
+    paper colours, the first one fills the box; `keep=N,N` leaves those colours alone. `box=.. new=1` with `objs=`: new objects, placed there. `whole=1`: as one 64x64 object, for a label the game zooms
+    (put these rows after the file's other rows: `twins()` also matches tiles a new object reuses).
     On a button always add `frame=1`: shapes that go on outside the box (the plate's edge) stay. Old ink that touches the edge stays too:
     clear those pixels with extra rows (`box=X,Y,W,1 bg=N`, no text). `clear=0`: draw the letters only.
   - `font=label|brush|narrow|pixel` (`label` is the default; `brush` for brush titles; `narrow` when tight; `pixel` = 8 px message font

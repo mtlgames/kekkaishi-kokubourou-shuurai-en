@@ -1,12 +1,12 @@
 ui/ui_mmenu/ui10_obj_dn	0	Story	objs=0-1 font=brush size=20
 ui/ui_mmenu/ui10_obj_dn	2	Story	objs=0-1 font=brush size=20
-ui/ui_mmenu/ui10_obj_dn	3	Mini-Games	objs=0-2 font=brush size=20 as=9:0-3 sp=1
-ui/ui_mmenu/ui10_obj_dn	5	Mini-Games	objs=0-2 font=brush size=20 as=11:0-3 sp=1
+ui/ui_mmenu/ui10_obj_dn	3	Mini-Games	objs=0-2 font=brush size=18 new=1 box=36,15,136,32 fill=9,9,10,10,12,12,13,14,15,15,15 ring=1 sp=1
+ui/ui_mmenu/ui10_obj_dn	5	Mini-Games	objs=0-2 font=brush size=18 new=1 box=36,15,136,32 sp=1
 ui/ui_mmenu/ui10_obj_dn	6	Challenge Mode	objs=0-2 font=brush size=17 new=1 box=36,15,136,32 fill=6,6,9,11,11,13,14,14,14,15,15,15 ring=1
 ui/ui_mmenu/ui10_obj_dn	8	Challenge Mode	objs=0-2 font=brush size=17 new=1 box=36,15,136,32
-ui/ui_mmenu/ui10_obj_dn	9	Score Attack	objs=0-3 font=brush size=20
+ui/ui_mmenu/ui10_obj_dn	9	Score Attack	objs=0-3 font=brush size=20 fill=9,9,10,10,12,12,13,14,15,15,15 ring=1
 ui/ui_mmenu/ui10_obj_dn	11	Score Attack	objs=0-3 font=brush size=20
 ui/ui_mmenu/ui10_obj_dn	12	Back	objs=0-1
 ui/ui_mmenu/ui10_obj_dn	14	Options	box=11,9,68,14 bg=4 fill=15 ring=1
-ui/ui_mmenu/ui10_obj_dn	15	Options	box=11,12,68,14 bg=4 fill=15 ring=1
+ui/ui_mmenu/ui10_obj_dn	15	Options	box=11,12,68,14 bg=4 fill=14 ring=1
 ui/ui_mmenu/ui10_obj_up	9	What'll it be?	objs=0-3 size=18 sp=1

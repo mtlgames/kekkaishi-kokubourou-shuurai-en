@@ -12,6 +12,7 @@ Equal texts are shown once per kind, under their first id. Output: DIR/<kind><bl
 "TEXT <id> <frame>". A block whose strings haven't changed is skipped. Exit 1 when a string wasn't shown."""
 import argparse
 import hashlib
+import shutil
 import struct
 import sys
 from pathlib import Path
@@ -78,6 +79,9 @@ def main():
         ms = [m for m in msgs if m[1] == kind]
         for n in range(0, len(ms), a.block):
             blocks["%s%03d" % (kind, n // a.block)] = ms[n:n + a.block]
+        for old in a.out.glob(kind + "[0-9][0-9][0-9]") if ms and not (a.ids or a.text) else ():  # a run of another ROM or block size had more
+            if old.name not in blocks:
+                shutil.rmtree(old)
     code = b"".join((HERE / f).read_bytes() for f in ("warp.lua", "view.lua"))
     if a.rom.resolve() != build.ROM:  # what else the shots depend on in a build: the letters and the text position
         code += font.SRC.read_bytes() + repr(insert.PATCHES).encode()
@@ -91,6 +95,8 @@ def main():
 
     def run(name):
         kind = blocks[name][0][1]
+        for f in (a.out / name).glob("s*.png"):  # the last run of this block may have had more messages
+            f.unlink()
         frames = 4000 + sum(2 * len(s) + 300 for _, _, s in blocks[name])
         rc = pool.run_cmd([sys.executable, "-X", "utf8", str(Path(SCRIPTS) / "emu.py"), str(a.rom), "--out", str(a.out / name),
                            "--script", str(HERE / "warp.lua"), "--script", str(HERE / "view.lua"), "--frames", str(frames),

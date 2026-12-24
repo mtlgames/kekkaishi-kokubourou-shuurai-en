@@ -14,7 +14,7 @@ ui/ui_title/ui17_obj_up	3	Koku	new=1 box=-5,18,50,28 font=brush size=18 min=16 f
 ui/ui_title/ui17_obj_up	4	boro	new=1 box=5,18,50,28 font=brush size=18 min=16 fill=15,12,12,12,12,8,8,4,4,2 ring=5,14
 ui/ui_title/ui17_obj_up	5	Inva	new=1 box=17,18,50,28 font=brush size=18 min=16 fill=15,12,12,12,12,8,8,4,4,2 ring=5,14
 ui/ui_title/ui17_obj_up	6	sion	new=1 box=27,18,50,28 font=brush size=18 min=16 fill=15,12,12,12,12,8,8,4,4,2 ring=5,14
-ui/ui_title/ui17_obj_up	0	(C) Yellow Tanabe / Shogakukan,|Yomiuri TV, Sunrise 2006|(C) 2008 NBGI	new=1 box=0,-7,224,32 font=pixel size=11 min=11 gap=2 ring=1
+ui/ui_title/ui17_obj_up	0	(C) Yellow Tanabe / Shogakukan,|Yomiuri TV, Sunrise 2006|(C) 2008 NBGI	new=1 box=0,-7,224,32 font=pixel size=11 min=11 gap=3 ring=1
 ui/ui_title/ui17_bg_up02_new.NSCR	-	-	art=ui17_bg_up02_new.png
 ui/ui_title/ui17_bg_up03_new.NSCR	-	-	art=ui17_bg_up03_new.png
 ui/ui_whf01/ui90_bg_up.NSCR	-	-	art=ui90_bg_up.png

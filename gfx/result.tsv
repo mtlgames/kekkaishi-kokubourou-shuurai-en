@@ -21,19 +21,19 @@ ui/ui_cl01/ui03_obj_up	1	t	new=1 box=12,8,22,48 font=brush size=35 min=35 fill=6
 ui/ui_cl01/ui03_obj_up	9	t	new=1 box=-4,-8,22,48 font=brush size=35 min=35 fill=6,7,9,11,12,13,14,15 ring=1,1 pal=0
 ui/ui_cl01/ui03_obj_up	2	a	new=1 box=2,8,22,48 font=brush size=35 min=35 fill=6,7,9,11,12,13,14,15 ring=1,1 pal=0
 ui/ui_cl01/ui03_obj_up	10	a	new=1 box=-14,-8,22,48 font=brush size=35 min=35 fill=6,7,9,11,12,13,14,15 ring=1,1 pal=0
-ui/ui_cl01/ui03_obj_up	3	ge	new=1 box=-8,8,41,48 font=brush size=35 min=35 fill=6,7,9,11,12,13,14,15 ring=1,1 pal=0
-ui/ui_cl01/ui03_obj_up	11	ge	new=1 box=-24,-8,41,48 font=brush size=35 min=35 fill=6,7,9,11,12,13,14,15 ring=1,1 pal=0
-ui/ui_cl01/ui03_obj_up	4	Cl	new=1 box=10,8,39,48 font=brush size=35 min=35 fill=6,7,9,11,12,13,14,15 ring=1,1 pal=0
-ui/ui_cl01/ui03_obj_up	12	Cl	new=1 box=-6,-8,39,48 font=brush size=35 min=35 fill=6,7,9,11,12,13,14,15 ring=1,1 pal=0
-ui/ui_cl01/ui03_obj_up	5	ea	new=1 box=13,8,39,48 font=brush size=35 min=35 fill=6,7,9,11,12,13,14,15 ring=1,1 pal=0
-ui/ui_cl01/ui03_obj_up	13	ea	new=1 box=5,0,39,48 font=brush size=35 min=35 fill=6,7,9,11,12,13,14,15 ring=1,1 pal=0
+ui/ui_cl01/ui03_obj_up	4	Cl	box=-5,0,69,64 bg=0 font=brush size=35 min=35 fill=6,7,9,11,12,13,14,15 ring=1,1 pal=0
+ui/ui_cl01/ui03_obj_up	5	ea	box=-3,0,67,64 bg=0 font=brush size=35 min=35 fill=6,7,9,11,12,13,14,15 ring=1,1 pal=0
 ui/ui_cl01/ui03_obj_up	6	r	new=1 box=18,8,19,48 font=brush size=35 min=35 fill=6,7,9,11,12,13,14,15 ring=1,1 pal=0
 ui/ui_cl01/ui03_obj_up	14	r	new=1 box=2,-8,19,48 font=brush size=35 min=35 fill=6,7,9,11,12,13,14,15 ring=1,1 pal=0
 ui/ui_cl01/ui03_obj_up	7	!	new=1 box=11,8,21,48 font=brush size=35 min=35 fill=6,7,9,11,12,13,14,15 ring=1,1 pal=0
 ui/ui_cl01/ui03_obj_up	15	!	new=1 box=-13,-8,21,48 font=brush size=35 min=35 fill=6,7,9,11,12,13,14,15 ring=1,1 pal=0
+ui/ui_cl01/ui03_obj_up	3	ge	new=1 whole=1 box=-8,8,41,48 font=brush size=35 min=35 fill=6,7,9,11,12,13,14,15 ring=1,1 pal=0
+ui/ui_cl01/ui03_obj_up	11	ge	new=1 whole=1 box=-24,-8,41,48 font=brush size=35 min=35 fill=6,7,9,11,12,13,14,15 ring=1,1 pal=0
+ui/ui_cl01/ui03_obj_up	12	Cl	new=1 whole=1 box=-6,-8,39,48 font=brush size=35 min=35 fill=6,7,9,11,12,13,14,15 ring=1,1 pal=0
+ui/ui_cl01/ui03_obj_up	13	ea	new=1 whole=1 box=1,0,39,48 font=brush size=35 min=35 fill=6,7,9,11,12,13,14,15 ring=1,1 pal=0
 ui/ui_cl02/ui04_obj_up	0	Metsu	objs=0-2 new=1 box=-20,0,120,64 font=brush size=32
-ui/ui_re/ui06_obj_dn	0	Keep Trying!	objs=0-1 new=1 box=40,12,144,32 font=brush size=18 sp=2 fill=4,6,8,10,12,13,14,14,15,15,15,15
-ui/ui_re/ui06_obj_dn	2	Give Up	objs=0-1 new=1 box=40,13,144,32 font=brush size=17 sp=1
-ui/ui_re/ui06_obj_up	9	Try Again?	objs=0-4 new=1 box=56,16,160,32 font=brush size=19 sp=1
-ui/ui_cl01/ui03_obj_dn	34	Tap!	box=6,21,20,9 bg=15 font=pixel fill=11 ring=0
-ui/ui_cl01/ui03_obj_dn	35	Tap!	box=6,22,20,9 bg=15 font=pixel fill=11 ring=0
+ui/ui_re/ui06_obj_dn	0	Keep Trying!	objs=0-1 new=1 box=46,12,144,32 font=brush size=17 sp=1 fill=4,6,8,10,12,13,14,14,15,15,15,15
+ui/ui_re/ui06_obj_dn	2	Give Up	objs=0-1 new=1 box=40,13,144,32 font=brush size=18 sp=1 fill=9,9,10,10,12,12,13,14,15,15,15 ring=1
+ui/ui_re/ui06_obj_up	9	Try Again?	objs=0-4 new=1 box=49,16,160,32 font=brush size=19 sp=1
+ui/ui_cl01/ui03_obj_dn	34	Tap	box=6,21,20,9 bg=15 font=pixel fill=11 ring=0
+ui/ui_cl01/ui03_obj_dn	35	Tap	box=6,22,20,9 bg=15 font=pixel fill=11 ring=0

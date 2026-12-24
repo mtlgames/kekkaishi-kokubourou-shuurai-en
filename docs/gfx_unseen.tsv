@@ -1,0 +1,21 @@
+# Redrawn labels tools/seen.py can't find in the tours: file, cell or `*`, why that is fine
+ui/ui_noon/ui02_obj_dn	*	leftover: only cell_test.seq names it, and no code names that script
+ui/ui_whf01/ui90_bg_up.NSCR	*	leftover of the trial version: only whf01.seq names it, and no code names that script
+ui/ui_whf01/ui90_bg_dn.NSCR	*	leftover of the trial version: only whf01.seq names it, and no code names that script
+ui/ui_whf02/uiwhf02_bg_dn.NSCR	*	leftover of the trial version: only whf02.seq names it, and no code names that script
+ui/ui_whf02/uiwhf02_obj_up	*	leftover of the trial version: only whf02.seq names it, and no code names that script
+ui/ui_whf02/uiwhf02_obj_dn	*	leftover of the trial version: only whf02.seq names it, and no code names that script
+ui/ui_title/ui17_obj_up	1	"Trial Version": title.seq creates this sprite hidden and never shows it
+opening_ending/epilogue/epi_obj	*	epilogue.seq creates the cards hidden and never shows them (docs/re/flow.md)
+ui/ui_night/ui01_obj_dn	*	drawn by the 3D engine; read by eye on every room_* sheet (Swap, Metsu) and item_* sheet (grey Metsu)
+bossdemo/obj_name	67	last syllable of Shirahago; read by eye on the boss_4 sheets
+bg/map_n05a/map_n05a_kousya2.NSCR	*	the same fence, room_5_2 sheets
+bg/map_n05a/map_n05a_kousya3.NSCR	*	the same fence, room_5_3 sheets
+bg/map_n05a/map_n05a_kousya4.NSCR	*	the same fence, room_5_4 sheets
+bg/map_n02a/02.NSCR	*	door signs, loaded piece by piece as it scrolls; read by eye on the room_2_2 and room_2_3l sheets
+bg/map_n08a/03.NSCR	*	floor plaques, loaded piece by piece as it scrolls; read by eye on the room_8_1 sheets
+bg/map_n10a/03.NSCR	*	floor plaques, loaded piece by piece as it scrolls; read by eye on the room_10_1 sheets
+mini_game/mini_g_1/mini_g_up_1	*	results page after 5 to 50 solved questions, not reached by a tour; the same labels as mini_g_up_0, which the c_mg1up sheets show; compared with `gfx.py show`
+ui/ui_cl02/ui04_obj_up	0	big "Metsu" of the page after a boss's results, not reached by a tour; checked with `gfx.py show`; to be looked at in the phase 9 playtest
+ui/ui_map_name/map_name3	32	"FIND THE BOSS!"; the other syllables are found, this one read by eye on the find_boss sheets
+ui/ui_map_name/map_name3	35	"FIND THE BOSS!"; the other syllables are found, this one read by eye on the find_boss sheets

@@ -1,0 +1,6 @@
+# centred text, measured by tools/phase8_check.py with the skill's inkbox.py: shot under work/qa/raw/en, options, x,y,w,h inside each box
+error1/s04.png	--diff 150	52,274,152,14 52,294,152,14
+error1/s04.png	--ink 255,255,255	104,318,44,10
+option/s04.png	--diff 150	42,142,172,22 19,364,42,11 142,231,31,14 186,231,32,14
+datasel/s04.png	--diff 150	42,142,172,22
+bossmenu/s04.png	--ink 255,255,255	170,361,74,14

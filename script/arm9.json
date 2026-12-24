@@ -19,7 +19,7 @@
    "group": "help3",
    "box": "help",
    "jp": "上画面にお手本の結界の絵が出るの[n]で下画面にタッチペンでタッチして[n]結界を作り、同じ形の絵にします。[n]結界を作る場所を間違えたらもう一[n]度結界をタッチすることで消すこと[n]ができます。お手本と同じ形ができ[n]たら右下の完成アイコンをタッチし[n]ます。５～５０問出題され、最後に[n]全問完成までの時間が表示されます",
-   "en": "The upper screen shows a pattern[n]of kekkai. Copy it on the lower screen[n]with the stylus. Touch a kekkai again to[n]remove it. When the two match, touch[n]Done at the lower right. After 5 to[n]50 questions you see your total time."
+   "en": "The upper screen shows a pattern[n]of kekkai. Copy it on the lower screen[n]with the stylus. Touch a kekkai again to[n]remove it. When the two match, touch[n]OK at the lower right. After 5 to[n]50 questions you see your total time."
   },
   {
    "id": "arm9:20378e0",

@@ -2,7 +2,8 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator: not started. Last build (2026-12-24): all text and all live graphics in English, phase 7 checks pass.
+- **Phase:** 9. Release: not started (`tools/release.py` from the skill's `assets/release.py`, agent playtest of every chapter, README hashes).
+  Last build (2026-12-25, sha1 `a2dee25e`): phase 8 passes, all 638 tour sheets have an `ok`.
 - **Done:**
   - Phase 0: hooks, guard, dump check, build and check commands, DeSmuME QA fork qa-5, xdelta3, boot route, rulings D1-D9.
   - Phase 1 (2026-12-24): notes in `docs/re/` (index in its README). The `.seq` script format is decoded with a derived table of 331
@@ -29,7 +30,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
     time; `gfx/*.done` has one line per live survey row, done or `kept: reason`. `gfx/art/` holds changed pixels only (title logo,
     thank-you screens, door signs, floor plaques, credits logo; the last three groups come from `tools/gfx_signs.py`).
     All of it: `tools/phase6_check.py`; re-run it after any `glossary.md` edit (every row is enforced on dialogue; a graphics-only
-    term that is also a common word gets a suffix, `持ち物 (menu label)`). In-game look: `tools/tour.py OUT SCENE ..` (last frame of many scenes on one sheet).
+    term that is also a common word gets a suffix, `持ち物 (menu label)`). In-game look: `tools/montage.py OUT.png COLUMNS SCENE ..` (last shot of many tours on one sheet).
   - Phase 7 (2026-12-24): `tools/phase7_check.py` (40 s). `tests/test_redraw.py`: `romdiff.py` finds no write outside the allowed ranges,
     and no sprite, screen or file changes that `gfx/*.tsv` doesn't name. `tests/test_insert.py`: every pointer of the English build shows
     its English. Seen in game: whole credits with logo, map banners, BATTLE START, all eight boss cards (new scenes `boss_2` ..
@@ -39,15 +40,15 @@ Updated at the end of every session. Keep it to what the next session needs; his
     bare digit (D12), units "min." / "sec." (D13); the orange box says "Oranges". After the second review: "Tokine!" on `chrsel` has the original's green to
     yellow, two mini-game titles are clear of the screen edge, the disabled "Distribute the Game!" is grey (all seen in game).
     Judge lettering colours in game: `gfx.py show` can use another palette than the game.
-- **Next:** phase 8. `warp.lua` and the build changed, so `tools/phase2_check.py` shows every scene and message again (background).
-  Look at these:
-  - Not seen in game yet: BATTLE OVER banner, door signs and floor plaques, thank-you screens, the mini-games' result
-    bars with ranks (a game played alone ends on "Continue this game?" without them).
-  - Tornado of Passion's timer: the tens digit of the seconds covers the dot of "min." (`mini_g2_up_1` cell 52).
-  - Lettering that may be hard to read: the brush face on menu buttons (`e` and `a` look alike in "Kekkai", `t` like `f` in "Metsu"), and
-    the label face at size 17 or less, where the dot of `i` runs into its stem. `font=narrow` fixed it for "10 Questions".
-  - Chapter 4's card title ends close to its closing bracket. "Question" covers the lower left end of its red ring
-    (`mini_g_up_0` cell 37). The new "Oranges" box (`map_n03a`, floor 1) was only seen in the rendered map.
+  - Phase 8 (2026-12-25): `tools/phase8_check.py` (50 s; needs the tour and the verdicts in `work/qa` made on the build as it is).
+    Order after any change: `build.py`, `tools/tour.py` (15 min, in the background), `qa_gate.py init`, `todo`, `vqa.py --jobs 8` (with
+    four runs at once many reviewers died at start, exit 3221225794, cause unknown), the check. A build that differs moves the animation in about 150 stage sheets, so they all need a new
+    review: collect fixes, try them with `tour.py NAME ..`, then tour once. Not covered: a real DS, a second player, a playthrough.
+    `tools/tour.py` plays every scene of both ROMs (`tools/debug/tours.tsv`: steps, rare sprites, edited saves) and makes
+    sheets in `work/qa/tour`; `tools/seen.py work/qa/raw/en` proves every redrawn label was on screen, `tools/textcov.py` every string;
+    waivers with reasons in `docs/gfx_unseen.tsv` and `docs/text_unshown.tsv`. Review: `qa_gate.py init --glob "*.png"`, `todo`,
+    `vqa.py`, `check`; what the reviewer may pass is in `docs/visual-qa-brief.md`.
+- **Next:** see the Phase line.
 - **For later phases:**
   - The limits of the Download Play strings and the banner title are guesses: the DS menu draws them, the emulator can't show it.
   - Kept in Japanese: 29 ranking titles the game hides (`ranking.seq` 0x3FC), the password screen (never opened), wall calligraphy, box

@@ -1,28 +1,28 @@
-ui/ui_map_name/map_name	24	Karasumori  Academy  Front	box=-16,0,152,32 new=1 objs=0-3 font=label size=14 min=9 fill=15 ring=1,11
-ui/ui_map_name/map_name	25	Near  the  Side  Gate	box=-16,0,120,32 new=1 objs=0-2 font=label size=14 min=9 fill=15 ring=1,11
-ui/ui_map_name/map_name	26	Middle  School	box=-20,0,96,32 new=1 objs=0-2 font=label size=14 min=9 fill=15 ring=1,11
+ui/ui_map_name/map_name	24	Karasumori|Academy Front	box=-16,0,152,32 new=1 objs=0-3 font=pixel gap=3 fill=15 ring=1,11
+ui/ui_map_name/map_name	25	Near|Side Gate	box=-16,0,120,32 new=1 objs=0-2 font=pixel gap=3 fill=15 ring=1,11
+ui/ui_map_name/map_name	26	Middle School	box=-20,0,96,32 new=1 objs=0-2 font=narrow size=12 min=12 fill=15 ring=1,11
 ui/ui_map_name/map_name	27	High  School	box=-20,0,96,32 new=1 objs=0-2 font=label size=14 min=9 fill=15 ring=1,11
 ui/ui_map_name/map_name	28	Near  the  Pool	box=-16,0,112,32 new=1 objs=0-1 font=label size=14 min=9 fill=15 ring=1,11
 ui/ui_map_name/map_name	29	Sports  Field	box=-16,0,112,32 new=1 objs=0-1 font=label size=14 min=9 fill=15 ring=1,11
 ui/ui_map_name/map_name	30	Back  Courtyard	box=-20,0,96,32 new=1 objs=0-2 font=label size=14 min=9 fill=15 ring=1,11
 ui/ui_map_name/map_name	31	School  Roof	box=-16,0,104,32 new=1 objs=0-1 font=label size=14 min=9 fill=15 ring=1,11
 ui/ui_map_name/map_name	32	Kokuboro	box=-16,0,96,32 new=1 objs=0-0 font=label size=14 min=9 fill=15 ring=1,11
-ui/ui_map_name/map_name3	24	Karasumori  Academy  Front	box=-16,0,152,32 new=1 objs=0-3 font=label size=14 min=9 fill=15 ring=1,11
-ui/ui_map_name/map_name3	25	Near  the  Side  Gate	box=-16,0,120,32 new=1 objs=0-2 font=label size=14 min=9 fill=15 ring=1,11
-ui/ui_map_name/map_name3	26	Middle  School	box=-20,0,96,32 new=1 objs=0-2 font=label size=14 min=9 fill=15 ring=1,11
+ui/ui_map_name/map_name3	24	Karasumori|Academy Front	box=-16,0,152,32 new=1 objs=0-3 font=pixel gap=3 fill=15 ring=1,11
+ui/ui_map_name/map_name3	25	Near|Side Gate	box=-16,0,120,32 new=1 objs=0-2 font=pixel gap=3 fill=15 ring=1,11
+ui/ui_map_name/map_name3	26	Middle School	box=-20,0,96,32 new=1 objs=0-2 font=narrow size=12 min=12 fill=15 ring=1,11
 ui/ui_map_name/map_name3	27	High  School	box=-20,0,96,32 new=1 objs=0-2 font=label size=14 min=9 fill=15 ring=1,11
 ui/ui_map_name/map_name3	28	Near  the  Pool	box=-16,0,112,32 new=1 objs=0-1 font=label size=14 min=9 fill=15 ring=1,11
 ui/ui_map_name/map_name3	29	Sports  Field	box=-16,0,112,32 new=1 objs=0-1 font=label size=14 min=9 fill=15 ring=1,11
 ui/ui_map_name/map_name3	30	Back  Courtyard	box=-20,0,96,32 new=1 objs=0-2 font=label size=14 min=9 fill=15 ring=1,11
 ui/ui_map_name/map_name3	31	School  Roof	box=-16,0,104,32 new=1 objs=0-1 font=label size=14 min=9 fill=15 ring=1,11
 ui/ui_map_name/map_name	33	BAT	box=2,0,60,64 bg=0 font=brush size=26 min=14 align=r fill=9,10,11,6,7,8,12,13,14 ring=1,15,15
-ui/ui_map_name/map_name	34	TLE	box=5,0,55,64 bg=0 font=brush size=26 min=14 align=l fill=9,10,11,6,7,8,12,13,14 ring=1,15,15
+ui/ui_map_name/map_name	34	TLE	box=7,0,55,64 bg=0 font=brush size=26 min=14 align=l fill=9,10,11,6,7,8,12,13,14 ring=1,15,15
 ui/ui_map_name/map_name	35	STA	box=12,0,52,64 bg=0 font=brush size=26 min=14 align=r fill=9,10,11,6,7,8,12,13,14 ring=1,15,15
 ui/ui_map_name/map_name	35		box=0,0,12,64 bg=0
 ui/ui_map_name/map_name	36	RT!	box=7,0,55,64 bg=0 font=brush size=26 min=14 align=l fill=9,10,11,6,7,8,12,13,14 ring=1,15,15
 ui/ui_map_name/map_name	36		box=0,0,7,64 bg=0
 ui/ui_map_name/map_name2	32	BAT	box=2,0,60,64 bg=0 font=brush size=26 min=14 align=r fill=6,6,8,10,11,13,14,14,14 ring=1,15,15
-ui/ui_map_name/map_name2	33	TLE	box=5,0,55,64 bg=0 font=brush size=26 min=14 align=l fill=6,6,8,10,11,13,14,14,14 ring=1,15,15
+ui/ui_map_name/map_name2	33	TLE	box=7,0,55,64 bg=0 font=brush size=26 min=14 align=l fill=6,6,8,10,11,13,14,14,14 ring=1,15,15
 ui/ui_map_name/map_name2	34	OV	box=16,0,48,64 bg=0 font=brush size=26 min=14 align=r fill=6,6,8,10,11,13,14,14,14 ring=1,15,15
 ui/ui_map_name/map_name2	34		box=0,0,16,64 bg=0
 ui/ui_map_name/map_name2	35	ER!	box=7,0,55,64 bg=0 font=brush size=26 min=14 align=l fill=6,6,8,10,11,13,14,14,14 ring=1,15,15
@@ -35,7 +35,7 @@ ui/ui_map_name/map_name3	35	BO	box=15,0,49,64 bg=0 font=brush size=26 min=14 ali
 ui/ui_map_name/map_name3	35		box=0,0,15,64 bg=0
 ui/ui_map_name/map_name3	38	SS	box=11,0,48,64 bg=0 font=brush size=26 min=14 align=l fill=7,7,9,10,12,12,13 ring=2,15,15
 ui/ui_map_name/map_name3	38		box=0,0,11,64 bg=0
-ui/ui_map_name/map_name3	39	!	box=23,0,24,64 bg=0 font=brush size=26 min=14 align=l fill=7,7,9,10,12,12,13 ring=2,15,15
+ui/ui_map_name/map_name3	39	!	box=17,0,30,64 bg=0 font=brush size=26 min=14 align=l fill=7,7,9,10,12,12,13 ring=2,15,15
 bg/map_n05a/map_n05a_kousya1.NSCR	-	TE	box=233,497,14,14 font=pixel fill=231 ring=0
 bg/map_n05a/map_n05a_kousya1.NSCR	-	NN	box=281,497,14,14 font=pixel fill=231 ring=0
 bg/map_n05a/map_n05a_kousya1.NSCR	-	IS	box=329,497,14,14 font=pixel fill=231 ring=0
@@ -68,6 +68,6 @@ bg/map_n05a/map_n05a_kousya4.NSCR	-	JO	box=521,497,14,14 font=pixel fill=231 rin
 bg/map_n05a/map_n05a_kousya4.NSCR	-	IN	box=569,497,14,14 font=pixel fill=231 ring=0
 bg/map_n05a/map_n05a_kousya4.NSCR	-	US	box=617,497,14,14 font=pixel fill=231 ring=0
 bg/map_n05a/map_n05a_kousya4.NSCR	-	!!	box=665,497,14,14 font=pixel fill=231 ring=0
-efect_etc/efc_etc01/efc_etc01	148	TAP!	objs=0-1 box=1,21,22,8 bg=15 font=pixel fill=11 ring=0
-efect_etc/efc_etc02/efc_etc02	148	TAP!	objs=0-1 box=1,21,22,8 bg=15 font=pixel fill=11 ring=0
-efect_etc/efc_etc03/efc_etc03	128	TAP!	objs=0-1 box=1,21,22,8 bg=15 font=pixel fill=11 ring=0
+efect_etc/efc_etc01/efc_etc01	148	TAP	objs=0-1 box=1,21,22,8 bg=15 font=pixel fill=11 ring=0
+efect_etc/efc_etc02/efc_etc02	148	TAP	objs=0-1 box=1,21,22,8 bg=15 font=pixel fill=11 ring=0
+efect_etc/efc_etc03/efc_etc03	128	TAP	objs=0-1 box=1,21,22,8 bg=15 font=pixel fill=11 ring=0
