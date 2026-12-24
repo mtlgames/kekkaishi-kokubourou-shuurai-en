@@ -6,7 +6,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "あと$d秒だよ！",
-   "en": ""
+   "en": "Seconds left: $d!"
   },
   {
    "id": "talk_n_0_1:1994",
@@ -14,7 +14,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "　[n]あと$d匹よ！",
-   "en": ""
+   "en": " [n]$d left to go!"
   },
   {
    "id": "talk_n_0_1:1bbc",
@@ -22,7 +22,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "　[n]あと$d匹[n]よ！",
-   "en": ""
+   "en": " [n]$d left to go!"
   },
   {
    "id": "talk_n_0_1:1ff0",
@@ -30,7 +30,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9",
    "box": "bubble",
    "jp": "ちっくしょう！",
-   "en": ""
+   "en": "Dammit!"
   },
   {
    "id": "talk_n_0_1:213c",
@@ -38,7 +38,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9",
    "box": "bubble",
    "jp": "くっそ―",
-   "en": ""
+   "en": "Damn iiit!"
   },
   {
    "id": "talk_n_0_1:2288",
@@ -46,7 +46,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9",
    "box": "bubble",
    "jp": "おっしゃ！[n]行くぜ！",
-   "en": ""
+   "en": "Oh yeah![n]Here I go!"
   },
   {
    "id": "talk_n_0_1:23d4",
@@ -54,7 +54,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9",
    "box": "bubble",
    "jp": "よっしゃ、[n]仕留めるぞ！",
-   "en": ""
+   "en": "All right, let's[n]finish it off!"
   },
   {
    "id": "talk_n_0_1:2520",
@@ -62,7 +62,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9",
    "box": "bubble",
    "jp": "結！（けつ！）",
-   "en": ""
+   "en": "Ketsu!"
   },
   {
    "id": "talk_n_0_1:266c",
@@ -70,7 +70,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9",
    "box": "bubble",
    "jp": "結ぅ！（けつぅ！）",
-   "en": ""
+   "en": "Ketsuu!"
   },
   {
    "id": "talk_n_0_1:27b8",
@@ -78,7 +78,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9",
    "box": "bubble",
    "jp": "ぐっ、[n]結ぅぅ！！[n]（けつぅぅ！！）",
-   "en": ""
+   "en": "Gh, Ketsuuu!!"
   },
   {
    "id": "talk_n_0_1:2904",
@@ -86,7 +86,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9",
    "box": "bubble",
    "jp": "んぐぐぐぐ…[n]結ぅぅ！！[n]（けつぅぅ！！）",
-   "en": ""
+   "en": "Nnngggh...[n]Ketsuuu!!"
   },
   {
    "id": "talk_n_0_1:2a50",
@@ -94,7 +94,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9",
    "box": "bubble",
    "jp": "滅！（めつ！）",
-   "en": ""
+   "en": "Metsu!"
   },
   {
    "id": "talk_n_0_1:2b9c",
@@ -102,7 +102,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9",
    "box": "bubble",
    "jp": "滅ぅ！[n]（めつぅ！！）",
-   "en": ""
+   "en": "Metsuu!"
   },
   {
    "id": "talk_n_0_1:2ce8",
@@ -110,7 +110,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9",
    "box": "bubble",
    "jp": "滅ぅぅ！！[n](めつぅぅ！)",
-   "en": ""
+   "en": "Metsuuu!!"
   },
   {
    "id": "talk_n_0_1:2e34",
@@ -118,7 +118,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9",
    "box": "bubble",
    "jp": "はぁ――[n]滅ぅぅ！！[n]（めつぅぅ！！）",
-   "en": ""
+   "en": "Haaah... Metsuuu!!"
   },
   {
    "id": "talk_n_0_1:2f80",
@@ -126,7 +126,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9",
    "box": "bubble",
    "jp": "解！（かい！）",
-   "en": ""
+   "en": "Kai!"
   },
   {
    "id": "talk_n_0_1:30cc",
@@ -134,7 +134,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9",
    "box": "bubble",
    "jp": "くらえ！",
-   "en": ""
+   "en": "Take this!"
   },
   {
    "id": "talk_n_0_1:3218",
@@ -142,7 +142,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9",
    "box": "bubble",
    "jp": "ふん！",
-   "en": ""
+   "en": "Hngh!"
   },
   {
    "id": "talk_n_0_1:3364",
@@ -150,7 +150,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9",
    "box": "bubble",
    "jp": "方位！[n]（ほうい！）",
-   "en": ""
+   "en": "Hoi!"
   },
   {
    "id": "talk_n_0_1:34b0",
@@ -158,7 +158,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9",
    "box": "bubble",
    "jp": "定礎！[n]（じょうそ！）",
-   "en": ""
+   "en": "Joso!"
   },
   {
    "id": "talk_n_0_1:35fc",
@@ -166,7 +166,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9",
    "box": "bubble",
    "jp": "天穴！[n]（てんけつ！）",
-   "en": ""
+   "en": "Tenketsu!"
   },
   {
    "id": "talk_n_0_1:3748",
@@ -174,7 +174,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9",
    "box": "bubble",
    "jp": "よっしゃ！",
-   "en": ""
+   "en": "All right!"
   },
   {
    "id": "talk_n_0_1:3894",
@@ -182,7 +182,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9",
    "box": "bubble",
    "jp": "これでどうだ！",
-   "en": ""
+   "en": "How's that!?"
   },
   {
    "id": "talk_n_0_1:39e0",
@@ -190,7 +190,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9",
    "box": "bubble",
    "jp": "絶好調！",
-   "en": ""
+   "en": "I'm in top form!"
   },
   {
    "id": "talk_n_0_1:3b2c",
@@ -198,7 +198,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9",
    "box": "bubble",
    "jp": "うっ！",
-   "en": ""
+   "en": "Ugh!"
   },
   {
    "id": "talk_n_0_1:3c78",
@@ -206,7 +206,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9",
    "box": "bubble",
    "jp": "ぐっ！",
-   "en": ""
+   "en": "Gh!"
   },
   {
    "id": "talk_n_0_1:3dc4",
@@ -214,7 +214,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9",
    "box": "bubble",
    "jp": "ぐわっ！",
-   "en": ""
+   "en": "Gwah!"
   },
   {
    "id": "talk_n_0_1:3f10",
@@ -222,7 +222,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9",
    "box": "bubble",
    "jp": "うわあぁぁ～！",
-   "en": ""
+   "en": "Uwaaaah!"
   },
   {
    "id": "talk_n_0_1:405c",
@@ -230,7 +230,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9",
    "box": "bubble",
    "jp": "はっ！",
-   "en": ""
+   "en": "Hah!"
   },
   {
    "id": "talk_n_0_1:41a8",
@@ -238,7 +238,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9",
    "box": "bubble",
    "jp": "いただきー！",
-   "en": ""
+   "en": "It's miiine!"
   },
   {
    "id": "talk_n_0_1:42f4",
@@ -246,7 +246,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9",
    "box": "bubble",
    "jp": "いくぜ！",
-   "en": ""
+   "en": "Here I go!"
   },
   {
    "id": "talk_n_0_1:4440",
@@ -254,7 +254,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9",
    "box": "bubble",
    "jp": "よし！",
-   "en": ""
+   "en": "Good!"
   },
   {
    "id": "talk_n_0_1:458c",
@@ -262,7 +262,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9",
    "box": "bubble",
    "jp": "到着っ！",
-   "en": ""
+   "en": "Made it!"
   },
   {
    "id": "talk_n_0_1:46d8",
@@ -270,7 +270,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9",
    "box": "bubble",
    "jp": "ゲット！",
-   "en": ""
+   "en": "Got it!"
   },
   {
    "id": "talk_n_0_1:4824",
@@ -278,7 +278,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9",
    "box": "bubble",
    "jp": "おっしゃー！",
-   "en": ""
+   "en": "Oh yeaaah!"
   },
   {
    "id": "talk_n_0_1:4970",
@@ -286,7 +286,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9",
    "box": "bubble",
    "jp": "行くよっ！",
-   "en": ""
+   "en": "Here we go!"
   },
   {
    "id": "talk_n_0_1:4abc",
@@ -294,7 +294,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "わかったよ！",
-   "en": ""
+   "en": "I hear you!"
   },
   {
    "id": "talk_n_0_1:4c08",
@@ -302,7 +302,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "ハイハイ…",
-   "en": ""
+   "en": "Yes, yes..."
   },
   {
    "id": "talk_n_0_1:4d54",
@@ -310,7 +310,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "近いよ",
-   "en": ""
+   "en": "It's close."
   },
   {
    "id": "talk_n_0_1:4ea0",
@@ -318,7 +318,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "何匹かいるよ",
-   "en": ""
+   "en": "There's a[n]few of them."
   },
   {
    "id": "talk_n_0_1:4fec",
@@ -326,7 +326,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "良守！[n]気をつけな！",
-   "en": ""
+   "en": "Yoshimori![n]Watch yourself!"
   },
   {
    "id": "talk_n_0_1:5138",
@@ -334,7 +334,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "何かあるよ",
-   "en": ""
+   "en": "There's[n]something here."
   },
   {
    "id": "talk_n_0_1:5284",
@@ -342,7 +342,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "この臭い…",
-   "en": ""
+   "en": "That smell..."
   },
   {
    "id": "talk_n_0_1:53d0",
@@ -350,7 +350,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "しっかりやんな[n]よ！",
-   "en": ""
+   "en": "Do it right,[n]you hear!"
   },
   {
    "id": "talk_n_0_1:551c",
@@ -358,7 +358,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "何やってんの[n]さ！？",
-   "en": ""
+   "en": "What do you think[n]you're doing!?"
   },
   {
    "id": "talk_n_0_1:5668",
@@ -366,7 +366,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "大丈夫かい！？",
-   "en": ""
+   "en": "Are you all right!?"
   },
   {
    "id": "talk_n_0_1:57b4",
@@ -374,7 +374,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "まだまだ[n]だねぇ―",
-   "en": ""
+   "en": "You've still got[n]a ways to go..."
   },
   {
    "id": "talk_n_0_1:5900",
@@ -382,7 +382,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "まあまあやる[n]じゃないか",
-   "en": ""
+   "en": "My, my, not[n]half bad."
   },
   {
    "id": "talk_n_0_1:5a4c",
@@ -390,7 +390,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "大したもん[n]だよ！",
-   "en": ""
+   "en": "Now that's[n]impressive!"
   },
   {
    "id": "talk_n_0_1:5b98",
@@ -398,7 +398,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "遅ぇよ（おせぇよ）",
-   "en": ""
+   "en": "Too slow."
   },
   {
    "id": "talk_n_0_1:5ce4",
@@ -406,7 +406,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "いくぜ！",
-   "en": ""
+   "en": "Going in!"
   },
   {
    "id": "talk_n_0_1:5e30",
@@ -414,7 +414,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "ぐっ",
-   "en": ""
+   "en": "Ngh."
   },
   {
    "id": "talk_n_0_1:5f7c",
@@ -422,7 +422,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "ガフッ…",
-   "en": ""
+   "en": "Gahk..."
   },
   {
    "id": "talk_n_0_1:731c",
@@ -430,7 +430,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "さっさと片付け[n]て帰るよ。",
-   "en": ""
+   "en": "Let's clean[n]this up quick[n]and go home."
   },
   {
    "id": "talk_n_0_1:744c",
@@ -438,7 +438,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "良守、[n]何かあるよ。",
-   "en": ""
+   "en": "Yoshimori, there's[n]something here."
   },
   {
    "id": "talk_n_0_1:757c",
@@ -446,7 +446,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "ちょっと邪気の[n]強い奴がいるね[n]…",
-   "en": ""
+   "en": "There's one here[n]with a rather[n]strong evil aura..."
   },
   {
    "id": "talk_n_0_1:76ac",
@@ -454,7 +454,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "強い邪気を感じ[n]るよ。[n]良守、[n]気をつけな。",
-   "en": ""
+   "en": "I sense a[n]strong evil[n]aura. Yoshimori,[n]watch yourself."
   },
   {
    "id": "talk_n_0_1:77dc",
@@ -462,7 +462,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "良守！[n]何か仕掛けてく[n]るよ！",
-   "en": ""
+   "en": "Yoshimori! It's[n]about to try[n]something!"
   },
   {
    "id": "talk_n_0_1:790c",
@@ -470,7 +470,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "アイツ、弱って[n]きてるよ！[n]あと少しだ！",
-   "en": ""
+   "en": "It's getting weak![n]Just a little more!"
   },
   {
    "id": "talk_n_0_1:7a3c",
@@ -478,7 +478,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "油断するんじゃ[n]ないよ！",
-   "en": ""
+   "en": "Don't you let[n]your guard down!"
   },
   {
    "id": "talk_n_0_1:7b6c",
@@ -486,7 +486,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "良守、もう後が[n]ないよ！",
-   "en": ""
+   "en": "Yoshimori, one[n]more slip and[n]you're done for!"
   },
   {
    "id": "talk_n_0_1:7c9c",
@@ -494,7 +494,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "あと～匹残って[n]るよ！",
-   "en": ""
+   "en": "There's still[n]a few left!"
   },
   {
    "id": "talk_n_0_1:7dcc",
@@ -502,7 +502,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "最後の１匹まで[n]気を抜くんじゃ[n]ないよ。",
-   "en": ""
+   "en": "Don't you[n]ease up till the[n]very last one."
   },
   {
    "id": "talk_n_0_1:7efc",
@@ -510,7 +510,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "コイツは[n]ただものじゃ[n]ないね！",
-   "en": ""
+   "en": "This one's[n]no small fry!"
   },
   {
    "id": "talk_n_0_1:7fe4",
@@ -518,7 +518,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "気をつけな！",
-   "en": ""
+   "en": "Watch yourself!"
   },
   {
    "id": "talk_n_0_1:814c",
@@ -526,7 +526,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "結界を斬った！",
-   "en": ""
+   "en": "It cut through[n]my kekkai!"
   },
   {
    "id": "talk_n_0_1:8234",
@@ -534,7 +534,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "しかも[n]囲めない！",
-   "en": ""
+   "en": "And I can't[n]trap it, either!"
   },
   {
    "id": "talk_n_0_1:831c",
@@ -542,7 +542,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "その武器が[n]怪しいねえ。",
-   "en": ""
+   "en": "That weapon[n]looks fishy to me..."
   },
   {
    "id": "talk_n_0_1:844c",
@@ -550,7 +550,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "ハサミがやつの[n]弱点だよ！",
-   "en": ""
+   "en": "The pincers are[n]its weak spot!"
   },
   {
    "id": "talk_n_0_1:8534",
@@ -558,7 +558,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "結界で足止め[n]するんだよ。",
-   "en": ""
+   "en": "Use your kekkai[n]to hold it in place."
   },
   {
    "id": "talk_n_0_1:874c",
@@ -566,7 +566,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "しんちょうに[n]ねらうんだよ。",
-   "en": ""
+   "en": "Take careful[n]aim, now."
   },
   {
    "id": "talk_n_0_1:887c",
@@ -574,7 +574,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9",
    "box": "bubble",
    "jp": "もうちょっと[n]じゃないかぁ。",
-   "en": ""
+   "en": "Come ooon,[n]you're[n]almost there."
   },
   {
    "id": "talk_n_0_1:8964",
@@ -582,7 +582,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9",
    "box": "bubble",
    "jp": "しっかりしな！",
-   "en": ""
+   "en": "Pull yourself[n]together!"
   },
   {
    "id": "talk_n_0_1:8acc",
@@ -590,7 +590,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "なかなか[n]素早いな！",
-   "en": ""
+   "en": "It's pretty[n]damn quick!"
   },
   {
    "id": "talk_n_0_1:8bb4",
@@ -598,7 +598,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "けっこう[n]大きいね。",
-   "en": ""
+   "en": "Rather big, too."
   },
   {
    "id": "talk_n_0_1:8c9c",
@@ -606,7 +606,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "つまり[n]やりづらいな！",
-   "en": ""
+   "en": "So basically, it's[n]a pain to fight!"
   },
   {
    "id": "talk_n_0_1:8e04",
@@ -614,7 +614,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "壁に[n]張り付いてる。",
-   "en": ""
+   "en": "It's stuck[n]to the wall."
   },
   {
    "id": "talk_n_0_1:8eec",
@@ -622,7 +622,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "危ない気がする[n]用心しな！",
-   "en": ""
+   "en": "I smell danger.[n]Be careful!"
   },
   {
    "id": "talk_n_0_1:901c",
@@ -630,7 +630,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "先を読むんだ！",
-   "en": ""
+   "en": "Think ahead!"
   },
   {
    "id": "talk_n_0_1:9104",
@@ -638,7 +638,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "できない相手[n]じゃないよ！",
-   "en": ""
+   "en": "It's nothing you[n]can't handle!"
   },
   {
    "id": "talk_n_0_1:9234",
@@ -646,7 +646,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "もうちょっと[n]だよ。",
-   "en": ""
+   "en": "Just a little[n]more, now."
   },
   {
    "id": "talk_n_0_1:931c",
@@ -654,7 +654,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "ほら！[n]頑張りな。",
-   "en": ""
+   "en": "Come on! Do[n]your best."
   },
   {
    "id": "talk_n_0_1:9484",
@@ -662,7 +662,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "幼虫よりは[n]臭くないかも…",
-   "en": ""
+   "en": "Might not stink[n]as bad as[n]the larvae..."
   },
   {
    "id": "talk_n_0_1:956c",
@@ -670,7 +670,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "おい！[n]頼むぞ！！",
-   "en": ""
+   "en": "Hey! I'm[n]counting on you!!"
   },
   {
    "id": "talk_n_0_1:968c",
@@ -678,7 +678,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "コイツは…。[n]でかいな…。",
-   "en": ""
+   "en": "This thing's...[n]It's huge..."
   },
   {
    "id": "talk_n_0_1:9774",
@@ -686,7 +686,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "やっぱり[n]臭いーー！",
-   "en": ""
+   "en": "It stinks[n]after aaall!"
   },
   {
    "id": "talk_n_0_1:985c",
@@ -694,7 +694,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "集中してくれ！",
-   "en": ""
+   "en": "Focus, will ya!"
   },
   {
    "id": "talk_n_0_1:99c4",
@@ -702,7 +702,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "くっそー。[n]あの鎌が[n]やっかいだ…。",
-   "en": ""
+   "en": "Damn iiit.[n]That sickle's[n]a real pain..."
   },
   {
    "id": "talk_n_0_1:9aac",
@@ -710,7 +710,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "でも他の足は[n]弱いみたい[n]だよ…。[n]…くさ。",
-   "en": ""
+   "en": "But its other[n]legs look weak,[n]I'd say... ...Phew,[n]that stink."
   },
   {
    "id": "talk_n_0_1:9c14",
@@ -718,7 +718,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "鎌が取れた！[n]よっしゃ！",
-   "en": ""
+   "en": "The sickle came[n]off! All right!"
   },
   {
    "id": "talk_n_0_1:9cfc",
@@ -726,7 +726,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "弱ってるよ！[n]このいきおいで[n]やっちまいな！",
-   "en": ""
+   "en": "It's weakening![n]Keep it up and[n]finish it off!"
   },
   {
    "id": "talk_n_0_1:a044",
@@ -734,7 +734,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "足場が悪い。[n]気をつけな。",
-   "en": ""
+   "en": "The footing's bad.[n]Watch yourself."
   },
   {
    "id": "talk_n_0_1:a12c",
@@ -742,7 +742,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "落ちたら[n]無傷じゃ[n]済まないよ！",
-   "en": ""
+   "en": "Fall, and you[n]won't come[n]out unhurt!"
   },
   {
    "id": "talk_n_0_1:a294",
@@ -750,7 +750,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "あちこち飛んで[n]囲みづらいな。",
-   "en": ""
+   "en": "They fly all[n]over. Hard[n]to box 'em in."
   },
   {
    "id": "talk_n_0_1:a37c",
@@ -758,7 +758,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "飛行パターンが[n]あるようだね。",
-   "en": ""
+   "en": "Seems there's[n]a pattern to[n]how they fly."
   },
   {
    "id": "talk_n_0_1:a464",
@@ -766,7 +766,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "体当りにも[n]気をつけな。",
-   "en": ""
+   "en": "Watch out for[n]their body[n]slams, too."
   },
   {
    "id": "talk_n_0_1:a5cc",
@@ -774,7 +774,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "合体した？！",
-   "en": ""
+   "en": "They merged!?"
   },
   {
    "id": "talk_n_0_1:a6b4",
@@ -782,7 +782,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "かなり大きい[n]結界が要るね！",
-   "en": ""
+   "en": "You'll need a[n]mighty big kekkai!"
   },
   {
    "id": "talk_n_0_1:a79c",
@@ -790,7 +790,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "ここはあんたの[n]出番だよ！",
-   "en": ""
+   "en": "This is your[n]time to shine!"
   },
   {
    "id": "talk_n_0_1:a904",
@@ -798,7 +798,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "ものすごい[n]攻撃だな！",
-   "en": ""
+   "en": "That's one hell[n]of an attack!"
   },
   {
    "id": "talk_n_0_1:a9ec",
@@ -806,7 +806,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "竜巻は[n]かわすしかない[n]ようだね。[n]羽は結界で[n]防げるよ！[n]",
-   "en": ""
+   "en": "Seems you can[n]only dodge the[n]tornadoes. Your[n]kekkai can block[n]the feathers!"
   },
   {
    "id": "talk_n_0_1:ab54",
@@ -814,7 +814,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "移動の時は[n]攻撃が[n]できないな。",
-   "en": ""
+   "en": "So I can't attack[n]while I'm moving."
   },
   {
    "id": "talk_n_0_1:ac3c",
@@ -822,7 +822,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "あいつが[n]止まる瞬間を[n]待つんだね。",
-   "en": ""
+   "en": "Then wait for the[n]moment it stops."
   },
   {
    "id": "talk_n_0_1:ad5c",
@@ -830,7 +830,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "俺が止まって[n]あいつを[n]誘ってみるか！",
-   "en": ""
+   "en": "Maybe I'll[n]stop and try[n]to lure it in!"
   },
   {
    "id": "talk_n_0_1:ae44",
@@ -838,7 +838,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "意外と[n]いいかもね。",
-   "en": ""
+   "en": "That might[n]just work."
   },
   {
    "id": "talk_n_0_1:afac",
@@ -846,7 +846,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "よし！[n]やったな！",
-   "en": ""
+   "en": "Good! We did it!"
   },
   {
    "id": "talk_n_0_1:b094",
@@ -854,7 +854,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "…当たり前だ。",
-   "en": ""
+   "en": "...Obviously."
   },
   {
    "id": "talk_n_0_1:b17c",
@@ -870,7 +870,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "くそ！[n]囲めない！",
-   "en": ""
+   "en": "Damn! I[n]can't trap it!"
   },
   {
    "id": "talk_n_0_1:b3cc",
@@ -878,7 +878,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "顔だけ[n]囲むんだよ。",
-   "en": ""
+   "en": "Box in just[n]the face."
   },
   {
    "id": "talk_n_0_1:b534",
@@ -886,7 +886,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "チームプレイか！",
-   "en": ""
+   "en": "Teamwork, huh!"
   },
   {
    "id": "talk_n_0_1:b61c",
@@ -894,7 +894,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "飛んでるやつも[n]持たれてる[n]やつも[n]攻撃後のスキが[n]ねらい目だね。[n]",
-   "en": ""
+   "en": "The flying one,[n]the one being[n]held: aim for the[n]opening after[n]they attack."
   },
   {
    "id": "talk_n_0_1:b784",
@@ -902,7 +902,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "あと二体！",
-   "en": ""
+   "en": "Two to go!"
   },
   {
    "id": "talk_n_0_1:b86c",
@@ -910,7 +910,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "走ってるやつも[n]クネクネしてる[n]やつも[n]攻撃後のスキは[n]変わらないね。[n]",
-   "en": ""
+   "en": "The runner, the[n]wriggler: they[n]leave an opening[n]after they attack,[n]same as ever."
   },
   {
    "id": "talk_n_0_1:b9d4",
@@ -918,7 +918,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "うわあ！[n]いてててて！",
-   "en": ""
+   "en": "Uwaah! Ow,[n]ow, ow, ow!"
   },
   {
    "id": "talk_n_0_1:bbdc",
@@ -926,7 +926,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "雷は周りにも[n]感電させるん[n]だな。",
-   "en": ""
+   "en": "So the lightning[n]shocks everything[n]around it, too."
   },
   {
    "id": "talk_n_0_1:bcfc",
@@ -934,7 +934,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "ああ。[n]危なっかしい。",
-   "en": ""
+   "en": "Yes. Dangerous[n]thing."
   },
   {
    "id": "talk_n_0_1:be9c",
@@ -942,7 +942,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "！！[n]素早い…！",
-   "en": ""
+   "en": "!! He's fast...!"
   },
   {
    "id": "talk_n_0_1:bf84",
@@ -950,7 +950,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "直接向かっても[n]当たらない[n]ようだね。",
-   "en": ""
+   "en": "Seems going[n]straight at it[n]won't land a hit."
   },
   {
    "id": "talk_n_0_1:c0a4",
@@ -958,7 +958,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8",
    "box": "bubble",
    "jp": "雷蔵の死角から[n]攻める…。",
-   "en": ""
+   "en": "I'll strike from[n]Raizo's blind spot..."
   },
   {
    "id": "talk_n_0_1:c18c",
@@ -966,7 +966,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "結界を頼むぞ。",
-   "en": ""
+   "en": "Kekkai's your job."
   },
   {
    "id": "talk_n_0_1:c2ac",
@@ -974,7 +974,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "任せろ！！",
-   "en": ""
+   "en": "Leave it to me!!"
   },
   {
    "id": "talk_n_0_1:c414",
@@ -982,7 +982,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "…。[n]カッコいい[n]じゃん。",
-   "en": ""
+   "en": "... Well, aren't[n]you cool."
   },
   {
    "id": "talk_n_0_1:c4fc",
@@ -990,7 +990,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "ハッ。",
-   "en": ""
+   "en": "Hah."
   },
   {
    "id": "talk_n_0_1:c6d4",
@@ -998,7 +998,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "何！？",
-   "en": ""
+   "en": "What!?"
   },
   {
    "id": "talk_n_0_1:c7bc",
@@ -1014,7 +1014,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8",
    "box": "bubble",
    "jp": "やつの腕が[n]減ってる…。",
-   "en": ""
+   "en": "He's got fewer[n]arms now..."
   },
   {
    "id": "talk_n_0_1:c98c",
@@ -1022,7 +1022,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8",
    "box": "bubble",
    "jp": "限くん、[n]…すごい。",
-   "en": ""
+   "en": "Gen-kun...[n]That's amazing."
   },
   {
    "id": "talk_n_0_1:caf4",
@@ -1030,7 +1030,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "なんてはげしい[n]攻撃なんだ！",
-   "en": ""
+   "en": "Man, what a[n]fierce attack!"
   },
   {
    "id": "talk_n_0_1:cbdc",
@@ -1038,7 +1038,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "こんなにも[n]はげしいのは[n]そう続かない。",
-   "en": ""
+   "en": "Anything this[n]fierce can't[n]last long."
   },
   {
    "id": "talk_n_0_1:ccc4",
@@ -1046,7 +1046,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "やつの息切れを[n]待つんだ。",
-   "en": ""
+   "en": "Wait for him to[n]run out of breath."
   },
   {
    "id": "talk_n_0_1:cde4",
@@ -1054,7 +1054,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "まずは遠巻きに[n]様子を見るか。",
-   "en": ""
+   "en": "First I'll hang[n]back and see[n]what he does."
   },
   {
    "id": "talk_n_0_1:cf4c",
@@ -1062,7 +1062,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "！！[n]結界が効いた！",
-   "en": ""
+   "en": "!! My kekkai[n]worked!"
   },
   {
    "id": "talk_n_0_1:d034",
@@ -1070,7 +1070,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "あんたも[n]強くなってる[n]ようだね。",
-   "en": ""
+   "en": "Seems you've[n]been getting[n]stronger, too."
   },
   {
    "id": "talk_n_0_1:d148",
@@ -1078,7 +1078,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "この攻撃？[n]みたいのさぁ、[n]あんま[n]意味ないよ。",
-   "en": ""
+   "en": "This, uh, attack?[n]Of yours? There's[n]not much point[n]to it, y'know?"
   },
   {
    "id": "talk_n_0_1:d278",
@@ -1086,7 +1086,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8",
    "box": "bubble",
    "jp": "（落ち着け…[n]　やつにも必ず[n]　隙がある。）",
-   "en": ""
+   "en": "(Calm down...[n]Even he's gotta[n]have an opening.)"
   },
   {
    "id": "talk_n_0_1:d360",
@@ -1094,7 +1094,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "（結界での[n]　攻撃は[n]　絶対に効く。）",
-   "en": ""
+   "en": "(Attacking with my[n]kekkai will work.[n]No question.)"
   },
   {
    "id": "talk_n_0_1:d4c8",
@@ -1102,7 +1102,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "くさ～い！[n]くさい！",
-   "en": ""
+   "en": "It stiiinks! It stinks!"
   },
   {
    "id": "talk_n_0_1:d5b0",
@@ -1110,7 +1110,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "おい！[n]大丈夫か！？",
-   "en": ""
+   "en": "Hey! You okay!?"
   },
   {
    "id": "talk_n_0_1:d6d0",
@@ -1118,7 +1118,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9",
    "box": "bubble",
    "jp": "コイツはでかい[n]くせに動きが[n]速そうだぞ！",
-   "en": ""
+   "en": "This thing's huge,[n]but it looks fast!"
   },
   {
    "id": "talk_n_0_1:d838",
@@ -1126,7 +1126,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9",
    "box": "bubble",
    "jp": "ちくしょう！[n]片っ端から滅し[n]てやるぜ！[n]力勝負なら負け[n]ねぇぞ！！[n]",
-   "en": ""
+   "en": "Dammit! I'll wipe[n]out every last[n]one of 'em![n]No way I'm[n]losing a contest[n]of strength!!"
   },
   {
    "id": "talk_n_0_1:d920",
@@ -1134,7 +1134,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "くさ～い！",
-   "en": ""
+   "en": "It stiiinks!"
   },
   {
    "id": "talk_n_0_1:da88",
@@ -1142,7 +1142,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9",
    "box": "bubble",
    "jp": "なんか弱ってき[n]てるんじゃねぇ[n]か！",
-   "en": ""
+   "en": "Hey, isn't it kinda[n]getting weaker!?"
   },
   {
    "id": "talk_n_0_1:db70",
@@ -1150,7 +1150,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "早くやっつけて[n]おくれ！[n]くさ～い！",
-   "en": ""
+   "en": "Hurry up and[n]beat it, will[n]you! It stiiinks!"
   },
   {
    "id": "talk_n_0_1:def0",
@@ -1158,7 +1158,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9",
    "box": "bubble",
    "jp": "うわぁ[n]高けぇ～！",
-   "en": ""
+   "en": "Whoa, that's hiiigh!"
   },
   {
    "id": "talk_n_0_1:dfd8",
@@ -1166,7 +1166,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "落ちないように[n]注意しなよ！",
-   "en": ""
+   "en": "Mind you[n]don't fall!"
   },
   {
    "id": "talk_n_0_1:e0c0",
@@ -1174,7 +1174,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "ヤツらの体当り[n]にもねぇ。",
-   "en": ""
+   "en": "And mind their[n]body slams, too."
   },
   {
    "id": "talk_n_0_1:e228",
@@ -1182,7 +1182,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9",
    "box": "bubble",
    "jp": "動きが速くて[n]捕まえ辛いぞ！",
-   "en": ""
+   "en": "They're so[n]fast, they're[n]hard to catch!"
   },
   {
    "id": "talk_n_0_1:e310",
@@ -1190,7 +1190,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "しっかりおし！[n]飛行パターンを[n]読むんだよ！",
-   "en": ""
+   "en": "Get it together![n]Read the pattern[n]in how they fly!"
   },
   {
    "id": "talk_n_0_1:e478",
@@ -1198,7 +1198,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9",
    "box": "bubble",
    "jp": "何か合体しや[n]がった！？[n]しかも上空へ[n]逃げたか！？",
-   "en": ""
+   "en": "Did they just[n]merge!? And[n]run off up[n]into the sky!?"
   },
   {
    "id": "talk_n_0_1:e560",
@@ -1206,7 +1206,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "いや、逃げたん[n]じゃない。[n]離れた位置から[n]攻撃してくる[n]よ！[n]",
-   "en": ""
+   "en": "No, it didn't run.[n]It'll attack us[n]from a distance!"
   },
   {
    "id": "talk_n_0_1:e7b0",
@@ -1214,7 +1214,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "くっそお！[n]きりがないぜ。[n]どうにか[n]しないと、[n]やられちまう！[n]",
-   "en": ""
+   "en": "Dammit! There's[n]no end to[n]this. Gotta do[n]something, or[n]I'm done for!"
   },
   {
    "id": "talk_n_0_1:e898",
@@ -1222,7 +1222,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "ヤツに近づか[n]ないと、正確に[n]攻撃できない[n]よ！さぁ！上空[n]へ追いかけな！[n]",
-   "en": ""
+   "en": "You can't hit it[n]accurately unless[n]you get close![n]Go on! Chase it[n]up into the sky!"
   },
   {
    "id": "talk_n_0_1:e980",
@@ -1230,7 +1230,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "さぁ！[n]上空へ追いかけ[n]な！",
-   "en": ""
+   "en": "Go on! Chase it[n]up into the sky!"
   },
   {
    "id": "talk_n_0_1:eae8",
@@ -1238,7 +1238,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "よし！[n]何とか近づけた[n]ぜ！",
-   "en": ""
+   "en": "Good! Managed[n]to get in close!"
   },
   {
    "id": "talk_n_0_1:ebd0",
@@ -1246,7 +1246,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "いっしゅんの[n]スキをつくん[n]だよ！",
-   "en": ""
+   "en": "Strike the[n]instant there's[n]an opening!"
   },
   {
    "id": "talk_n_0_1:ecb8",
@@ -1254,7 +1254,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9",
    "box": "bubble",
    "jp": "でかい結界で[n]一気に追い込ん[n]でやるぜ！",
-   "en": ""
+   "en": "I'll corner it in[n]one go with a[n]huge kekkai!"
   },
   {
    "id": "talk_n_0_1:f000",
@@ -1262,7 +1262,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "戦い方は覚えて[n]いるかい？",
-   "en": ""
+   "en": "Do you remember[n]how to fight?"
   },
   {
    "id": "talk_n_0_1:f0e8",
@@ -1270,7 +1270,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "右利き設定なら[n]十字ボタンの[n]左右で移動[n]だよ。",
-   "en": ""
+   "en": "If you're set to[n]right-handed,[n]press left or right[n]on the +Control[n]Pad to move."
   },
   {
    "id": "talk_n_0_1:f1d0",
@@ -1278,7 +1278,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "十字ボタンの[n]上でジャンプ[n]できる。",
-   "en": ""
+   "en": "Press up on[n]the +Control[n]Pad to jump."
   },
   {
    "id": "talk_n_0_1:f2b8",
@@ -1286,7 +1286,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "斜め上で[n]斜めジャンプ[n]だからねぇ。",
-   "en": ""
+   "en": "Press diagonally[n]up for a[n]diagonal jump."
   },
   {
    "id": "talk_n_0_1:f3e8",
@@ -1294,7 +1294,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "妖を見つけたら[n]タッチペンで[n]結界を張るんだ。[n]落ち着いて[n]やるんだよ。[n]",
-   "en": ""
+   "en": "When you spot[n]an ayakashi, put[n]up a kekkai with[n]the stylus. Stay[n]calm about it."
   },
   {
    "id": "talk_n_0_1:f518",
@@ -1302,7 +1302,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "妖を「結」した[n]ら、下画面の[n]「滅ボタン」を[n]タッチすると、",
-   "en": ""
+   "en": "Once you've[n]used Ketsu on[n]an ayakashi,[n]touch the Metsu[n]Button on the[n]lower screen,"
   },
   {
    "id": "talk_n_0_1:f600",
@@ -1310,7 +1310,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "「滅」できる[n]からねぇ。",
-   "en": ""
+   "en": "and you can[n]use Metsu on it."
   },
   {
    "id": "talk_n_0_1:f6e8",
@@ -1318,7 +1318,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "あまりゆっくり[n]してると、[n]結界をこわされ[n]ちまうよ！",
-   "en": ""
+   "en": "Dawdle too long,[n]and it'll break[n]your kekkai!"
   },
   {
    "id": "talk_n_0_1:f818",
@@ -1326,7 +1326,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "結界の上に乗れ[n]ば、高い場所に[n]行くこともでき[n]るからねぇ。",
-   "en": ""
+   "en": "Get on top of[n]a kekkai, and[n]you can reach[n]high places, too."
   },
   {
    "id": "talk_n_0_1:f948",
@@ -1334,7 +1334,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "結界を張る時に[n]タッチし続けて[n]いると、",
-   "en": ""
+   "en": "If you keep[n]touching the[n]screen as you[n]put up a kekkai,"
   },
   {
    "id": "talk_n_0_1:fa30",
@@ -1342,7 +1342,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "結界を[n]大きくすること[n]ができるから[n]ねぇ。",
-   "en": ""
+   "en": "you can make[n]that kekkai bigger."
   },
   {
    "id": "talk_n_0_1:fb18",
@@ -1350,7 +1350,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "妖をまとめて囲[n]むチャンスだよ！",
-   "en": ""
+   "en": "That's your[n]chance to trap[n]a bunch of[n]ayakashi at once!"
   },
   {
    "id": "talk_n_0_1:fc48",
@@ -1358,7 +1358,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "張った結界を[n]すばやくもう[n]一度「結」する[n]と多重結界にな[n]る。[n]",
-   "en": ""
+   "en": "Quickly use[n]Ketsu again on[n]a kekkai you've[n]put up, and it's a[n]Layered Kekkai."
   },
   {
    "id": "talk_n_0_1:fd30",
@@ -1366,7 +1366,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "いつもよりも大[n]きなダメージを[n]与えられるよ！",
-   "en": ""
+   "en": "It'll do more[n]damage[n]than usual!"
   },
   {
    "id": "talk_n_0_1:fe60",
@@ -1374,7 +1374,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "あぶなくなった[n]らＬボタン[n]（左利き設定[n]ならＲボタン）[n]を押すんだよ。[n]",
-   "en": ""
+   "en": "If you're in[n]trouble, press[n]the L Button (or[n]the R Button if[n]you're set to[n]left-handed)."
   },
   {
    "id": "talk_n_0_1:ff48",
@@ -1382,7 +1382,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "棒結界で妖の動[n]きを止められる[n]からねぇ！",
-   "en": ""
+   "en": "Your Pole Kekkai[n]can stop ayakashi[n]in their tracks!"
   },
   {
    "id": "talk_n_0_1:10030",
@@ -1390,7 +1390,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "ただし、[n]いつでも使える[n]わけじゃない[n]から、",
-   "en": ""
+   "en": "Only, you can't[n]use it whenever[n]you like,"
   },
   {
    "id": "talk_n_0_1:10118",
@@ -1398,7 +1398,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "使いどころには[n]注意するんだよ。",
-   "en": ""
+   "en": "so be careful[n]when you use it."
   },
   {
    "id": "talk_n_0_1:10248",
@@ -1406,7 +1406,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "こいつは普通に[n]結界を張ってた[n]んじゃ倒せない[n]ようだね。",
-   "en": ""
+   "en": "Seems you can't[n]beat this one with[n]ordinary kekkai."
   },
   {
    "id": "talk_n_0_1:10330",
@@ -1414,7 +1414,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "良守！これから、[n]あたしの言うと[n]おりにするんだ。",
-   "en": ""
+   "en": "Yoshimori! From[n]here on, you do[n]just as I say."
   },
   {
    "id": "talk_n_0_1:10418",
@@ -1422,7 +1422,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "奴が氷のかたま[n]りを飛ばしてき[n]たら、",
-   "en": ""
+   "en": "When he sends[n]chunks of ice[n]flying at you,"
   },
   {
    "id": "talk_n_0_1:10500",
@@ -1430,7 +1430,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "自分に[n]結界を張って[n]「防御結界」を[n]作りな。",
-   "en": ""
+   "en": "put up a kekkai on[n]yourself to make[n]a Defense Kekkai."
   },
   {
    "id": "talk_n_0_1:105e8",
@@ -1438,7 +1438,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "上手くやれば[n]はね返して[n]ダメージを[n]与えられるはず[n]だよ！[n]",
-   "en": ""
+   "en": "Do it right, and[n]you'll knock it[n]back and hurt him!"
   },
   {
    "id": "talk_n_0_1:10718",
@@ -1446,7 +1446,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "すぐ近くにいる[n]じゃないのさぁ。",
-   "en": ""
+   "en": "Why, it's right[n]there close by."
   },
   {
    "id": "talk_n_0_1:10848",
@@ -1454,7 +1454,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "上にいるよ！",
-   "en": ""
+   "en": "It's above you!"
   },
   {
    "id": "talk_n_0_1:10978",
@@ -1462,7 +1462,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "下にいるよ！",
-   "en": ""
+   "en": "It's below you!"
   },
   {
    "id": "talk_n_0_1:10aa8",
@@ -1470,7 +1470,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "右にいるよ！",
-   "en": ""
+   "en": "It's to your right!"
   },
   {
    "id": "talk_n_0_1:10bd8",
@@ -1478,7 +1478,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "左にいるよ！",
-   "en": ""
+   "en": "It's to your left!"
   },
   {
    "id": "talk_n_0_1:10d08",
@@ -1486,7 +1486,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "右上にいるよ！",
-   "en": ""
+   "en": "It's up and[n]to the right!"
   },
   {
    "id": "talk_n_0_1:10e38",
@@ -1494,7 +1494,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "左上にいるよ！",
-   "en": ""
+   "en": "It's up and[n]to the left!"
   },
   {
    "id": "talk_n_0_1:10f68",
@@ -1502,7 +1502,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "右下にいるよ！",
-   "en": ""
+   "en": "It's down and[n]to the right!"
   },
   {
    "id": "talk_n_0_1:11098",
@@ -1510,7 +1510,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "左下にいるよ！",
-   "en": ""
+   "en": "It's down and[n]to the left!"
   },
   {
    "id": "talk_n_0_1:111c8",
@@ -1518,7 +1518,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "ずっと上にいる[n]ねぇ…",
-   "en": ""
+   "en": "It's way[n]up above..."
   },
   {
    "id": "talk_n_0_1:112f8",
@@ -1526,7 +1526,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "ずっと下にいる[n]ねぇ…",
-   "en": ""
+   "en": "It's way[n]down below..."
   },
   {
    "id": "talk_n_0_1:11428",
@@ -1534,7 +1534,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "ずっと右だよ！",
-   "en": ""
+   "en": "Far to the right!"
   },
   {
    "id": "talk_n_0_1:11558",
@@ -1542,7 +1542,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "ずっと左だよ！",
-   "en": ""
+   "en": "Far to the left!"
   },
   {
    "id": "talk_n_0_1:11688",
@@ -1550,7 +1550,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "ずっと右上だよ。",
-   "en": ""
+   "en": "Far up and[n]to the right."
   },
   {
    "id": "talk_n_0_1:117b8",
@@ -1558,7 +1558,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "ずっと左上だよ。",
-   "en": ""
+   "en": "Far up and[n]to the left."
   },
   {
    "id": "talk_n_0_1:118e8",
@@ -1566,7 +1566,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "ずっと右下だよ。",
-   "en": ""
+   "en": "Far down and[n]to the right."
   },
   {
    "id": "talk_n_0_1:11a18",
@@ -1574,7 +1574,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "ずっと左下だよ。",
-   "en": ""
+   "en": "Far down and[n]to the left."
   },
   {
    "id": "talk_n_0_1:11b80",
@@ -1582,7 +1582,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "おぉー！[n]コーヒー牛乳[n]ゲーット！",
-   "en": ""
+   "en": "Ooooh! Coffee[n]milk! Scooore!"
   },
   {
    "id": "talk_n_0_1:11c68",
@@ -1590,7 +1590,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "アンタ、本当に[n]好きだねぇ～。",
-   "en": ""
+   "en": "My, you really do[n]love that stuff."
   },
   {
    "id": "talk_n_0_1:11dd0",
@@ -1598,7 +1598,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "おっ！お弁当[n]ゲット！",
-   "en": ""
+   "en": "Oh! Got a bento!"
   },
   {
    "id": "talk_n_0_1:11eb8",
@@ -1606,7 +1606,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "それ食べて体力[n]つけときなよ。",
-   "en": ""
+   "en": "Eat that and build[n]up your strength."
   },
   {
    "id": "talk_n_0_1:12020",
@@ -1614,7 +1614,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "サンドイッチ[n]だ！ラッキー。",
-   "en": ""
+   "en": "It's a sandwich![n]Lucky."
   },
   {
    "id": "talk_n_0_1:12108",
@@ -1622,7 +1622,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "ずいぶん[n]ボリュームが[n]あるねぇ。",
-   "en": ""
+   "en": "That's quite[n]a hefty one."
   },
   {
    "id": "talk_n_0_1:12270",
@@ -1630,7 +1630,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "うおー！[n]イチゴのショー[n]トケーキだ！",
-   "en": ""
+   "en": "Whoooa! It's[n]strawberry[n]shortcake!"
   },
   {
    "id": "talk_n_0_1:12358",
@@ -1638,7 +1638,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "あんた甘いもの[n]には目がない[n]ねぇ。",
-   "en": ""
+   "en": "You just can't[n]resist sweets,[n]can you?"
   },
   {
    "id": "talk_n_0_1:124c0",
@@ -1646,7 +1646,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "コ、コレは…！[n]お菓子の城！",
-   "en": ""
+   "en": "Th-This is...! A[n]candy castle!"
   },
   {
    "id": "talk_n_0_1:125a8",
@@ -1654,7 +1654,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "ここぞという時[n]に食べた方が[n]いいんじゃない[n]のかい？",
-   "en": ""
+   "en": "Wouldn't it be[n]better to eat[n]that when it[n]really counts?"
   },
   {
    "id": "talk_n_0_1:12710",
@@ -1662,7 +1662,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9",
    "box": "bubble",
    "jp": "あ、これ指南書[n]だ。",
-   "en": ""
+   "en": "Oh, this is[n]a manual."
   },
   {
    "id": "talk_n_0_1:127f8",
@@ -1670,7 +1670,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "結界術の力が[n]あがったみたい[n]だねぇ。",
-   "en": ""
+   "en": "Looks like your[n]kekkaijutsu[n]got stronger."
   },
   {
    "id": "talk_n_0_1:12960",
@@ -1678,7 +1678,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9",
    "box": "bubble",
    "jp": "クナイだ。[n]なんか強くなっ[n]た気がする。",
-   "en": ""
+   "en": "A kunai. I[n]kinda feel like[n]I got stronger."
   },
   {
    "id": "talk_n_0_1:12a48",
@@ -1686,7 +1686,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "滅の力が上がっ[n]たようだね。[n]良かったじゃ[n]ないか。",
-   "en": ""
+   "en": "Seems your[n]Metsu got more[n]powerful. Well,[n]good for you."
   },
   {
    "id": "talk_n_0_1:12bb0",
@@ -1694,7 +1694,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9",
    "box": "bubble",
    "jp": "錫杖か。ん？[n]なんか力がみな[n]ぎる感じだ。",
-   "en": ""
+   "en": "A monk's staff,[n]huh. Hm? I kinda[n]feel full of power."
   },
   {
    "id": "talk_n_0_1:12c98",
@@ -1702,7 +1702,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "いいものを拾っ[n]たみたいだね。",
-   "en": ""
+   "en": "Looks like[n]you picked up[n]something good."
   },
   {
    "id": "talk_n_0_1:12e00",
@@ -1710,7 +1710,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9",
    "box": "bubble",
    "jp": "エネルギンＧ…",
-   "en": ""
+   "en": "Energin G..."
   },
   {
    "id": "talk_n_0_1:12ee8",
@@ -1718,7 +1718,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "結界が少し頑丈[n]（がんじょう）[n]になったんじゃ[n]ないかい？",
-   "en": ""
+   "en": "Hasn't your[n]kekkai gotten[n]a bit sturdier?"
   },
   {
    "id": "talk_n_0_1:13050",
@@ -1726,7 +1726,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9",
    "box": "bubble",
    "jp": "うおっ…[n]ダンベル！[n]ふぬぬー！",
-   "en": ""
+   "en": "Whoa... A dumbbell![n]Hnnnngh!"
   },
   {
    "id": "talk_n_0_1:13138",
@@ -1734,7 +1734,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "アラ、[n]たくましいこと。",
-   "en": ""
+   "en": "My, how brawny."
   },
   {
    "id": "talk_n_0_1:132a0",
@@ -1742,7 +1742,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "なんだコレ！[n]急に力が溢れて[n]きたぜ！",
-   "en": ""
+   "en": "What is this!?[n]I'm suddenly[n]overflowing[n]with power!"
   },
   {
    "id": "talk_n_0_1:13388",
@@ -1750,7 +1750,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "一時的なもの[n]だから気をつけ[n]な。",
-   "en": ""
+   "en": "It's only[n]temporary,[n]so be careful."
   },
   {
    "id": "talk_n_0_1:134f0",
@@ -1758,7 +1758,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9",
    "box": "bubble",
    "jp": "奥義書？",
-   "en": ""
+   "en": "A secret scroll?"
   },
   {
    "id": "talk_n_0_1:135d8",
@@ -1766,7 +1766,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "これには棒結界[n]のことが書いて[n]あるみたい[n]だねぇ。",
-   "en": ""
+   "en": "Looks like this[n]one's about[n]the Pole Kekkai."
   },
   {
    "id": "talk_n_0_1:13828",
@@ -1774,7 +1774,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "これには[n]多重結界のこと[n]が書いてある[n]みたいだねぇ。",
-   "en": ""
+   "en": "Looks like this[n]one's about the[n]Layered Kekkai."
   },
   {
    "id": "talk_n_0_1:13958",
@@ -1782,7 +1782,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "よっしゃ！！",
-   "en": ""
+   "en": "All right!!"
   },
   {
    "id": "talk_n_0_1:13b04",
@@ -1790,7 +1790,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "このままじゃ[n]結界で攻撃が[n]できない！！",
-   "en": ""
+   "en": "At this rate,[n]I can't attack[n]with my kekkai!!"
   },
   {
    "id": "talk_n_0_1:13bec",
@@ -1798,7 +1798,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8",
    "box": "bubble",
    "jp": "お前の技術じゃ[n]やつの動き、[n]止められない[n]だろう。",
-   "en": ""
+   "en": "With your[n]skill, you can't[n]stop it moving."
   },
   {
    "id": "talk_n_0_1:13cd4",
@@ -1806,7 +1806,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "何だと？！",
-   "en": ""
+   "en": "What'd you say!?"
   },
   {
    "id": "talk_n_0_1:13dbc",
@@ -1814,7 +1814,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "良守！[n]ここは限君と[n]協力して！",
-   "en": ""
+   "en": "Yoshimori! Work[n]together with[n]Gen-kun here!"
   },
   {
    "id": "talk_n_0_1:13ea4",
@@ -1822,7 +1822,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8",
    "box": "bubble",
    "jp": "結界を空中に[n]足がかりとして[n]置いてくれ。",
-   "en": ""
+   "en": "Put kekkai in[n]midair. I'll use[n]them as footholds."
   },
   {
    "id": "talk_n_0_1:13f8c",
@@ -1830,7 +1830,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8",
    "box": "bubble",
    "jp": "そしたら俺が[n]あいつを[n]叩き落とす。",
-   "en": ""
+   "en": "Then I'll[n]knock it down."
   },
   {
    "id": "talk_n_0_1:14100",
@@ -1838,7 +1838,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 1_4 2_4",
    "box": "bubble story",
    "jp": "よっしゃあ！[n]落ちてきた！",
-   "en": ""
+   "en": "All riiight![n]Here it comes!"
   },
   {
    "id": "talk_n_0_1:141e8",
@@ -1846,7 +1846,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "今だよ！[n]顔だけ囲んで[n]攻撃！",
-   "en": ""
+   "en": "Now! Trap[n]just the face[n]and attack!"
   },
   {
    "id": "talk_n_0_1:1435c",
@@ -1854,7 +1854,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "大体君さぁ、[n]つもりになって[n]るだけで、",
-   "en": ""
+   "en": "I mean, c'mon,[n]you only thought[n]you knew[n]him, y'know?"
   },
   {
    "id": "talk_n_0_1:14444",
@@ -1862,7 +1862,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "志々尾くんのこ[n]と[n]よく知らなかっ[n]たんじゃねーの？",
-   "en": ""
+   "en": "Truth is, you[n]hardly even[n]knew Shishio-kun,[n]did you?"
   },
   {
    "id": "talk_n_0_1:1452c",
@@ -1870,7 +1870,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "お前が志々尾を[n]語るなよ。",
-   "en": ""
+   "en": "Don't you talk[n]about Shishio."
   },
   {
    "id": "talk_n_0_1:14614",
@@ -1878,7 +1878,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "感じたことある[n]だろう？[n]自分と、自分の[n]とりまく世界と[n]の[n]",
-   "en": ""
+   "en": "You've felt it[n]before, right?[n]Between you[n]and the world[n]around you..."
   },
   {
    "id": "talk_n_0_1:146e0",
@@ -1886,7 +1886,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "ズレを。",
-   "en": ""
+   "en": "that gap."
   },
   {
    "id": "talk_n_0_1:147c8",
@@ -1894,7 +1894,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble story",
    "jp": "ズレ？",
-   "en": ""
+   "en": "A gap?"
   },
   {
    "id": "talk_n_0_1:148b0",
@@ -1902,7 +1902,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "自分が全くの[n]異分子であるよ[n]うな、",
-   "en": ""
+   "en": "Like you're a total[n]foreign body,"
   },
   {
    "id": "talk_n_0_1:14998",
@@ -1910,7 +1910,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "世界が自分を受[n]け入れては[n]くれないような[n]感覚さ。",
-   "en": ""
+   "en": "like the world's[n]just never[n]gonna accept[n]you. That feeling."
   },
   {
    "id": "talk_n_0_1:14a80",
@@ -1918,7 +1918,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "彼はズバリそれ[n]で悩んでた。",
-   "en": ""
+   "en": "That's exactly[n]what was[n]eating him."
   },
   {
    "id": "talk_n_0_1:14ba0",
@@ -1926,7 +1926,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "お前なんかがあ[n]いつのこと[n]分かったような[n]口を[n]聞くんじゃねぇー[n]",
-   "en": ""
+   "en": "Don't you talk[n]about him like[n]you've got him[n]all figured out!"
   },
   {
    "id": "talk_n_0_1:14d54",
@@ -1934,7 +1934,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "分かるさ。[n]俺も元はちょっ[n]と[n]ハズれた人間だ[n]ったから。[n]",
-   "en": ""
+   "en": "Oh, I get him. I[n]used to be a bit[n]of a misfit human[n]myself, y'know."
   },
   {
    "id": "talk_n_0_1:14e3c",
@@ -1942,7 +1942,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble story",
    "jp": "人…間！？",
-   "en": ""
+   "en": "A hu... human!?"
   },
   {
    "id": "talk_n_0_1:14f24",
@@ -1950,7 +1950,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "苦しんでる君の[n]友達にも[n]自由になれる方[n]法を[n]教えてやったの[n]",
-   "en": ""
+   "en": "Your friend[n]was suffering,[n]so I told him[n]how he could[n]be free, too..."
   },
   {
    "id": "talk_n_0_1:14ff0",
@@ -1958,7 +1958,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "さ。",
-   "en": ""
+   "en": "...y'know?"
   },
   {
    "id": "talk_n_0_1:150d8",
@@ -1966,7 +1966,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "受け入れない世[n]界など[n]切り捨てて、己[n]を解き放てと…[n]俺のように。[n]",
-   "en": ""
+   "en": "Cut away the[n]world that won't[n]accept you, and[n]set yourself[n]loose... like I did."
   },
   {
    "id": "talk_n_0_1:151c0",
@@ -1974,7 +1974,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "でも彼は結局…[n]弱い人間だった[n]な。",
-   "en": ""
+   "en": "But in the end...[n]he was just a[n]weak human."
   },
   {
    "id": "talk_n_0_1:152a8",
@@ -1982,7 +1982,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "もう少しで自由[n]になれたのに、[n]何一つ捨てられ[n]なかった。",
-   "en": ""
+   "en": "He was this close[n]to being free,[n]and he couldn't[n]throw away[n]a single thing."
   },
   {
    "id": "talk_n_0_1:15390",
@@ -1990,7 +1990,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "君もさぁ、[n]選択圏内に入る[n]素質[n]あると思うよ。",
-   "en": ""
+   "en": "You know, I think[n]you've got what[n]it takes to make[n]that choice, too."
   },
   {
    "id": "talk_n_0_1:15478",
@@ -1998,7 +1998,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "どうだい？[n]不自由さは感じ[n]てるんだろ？",
-   "en": ""
+   "en": "How about it?[n]You feel it too,[n]don't you? How[n]unfree you are?"
   },
   {
    "id": "talk_n_0_1:15560",
@@ -2006,7 +2006,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "…何それ？[n]お前みたいにな[n]れ[n]とでも言う気か？",
-   "en": ""
+   "en": "...What's that?[n]You tellin' me to[n]end up like you?"
   },
   {
    "id": "talk_n_0_1:15648",
@@ -2014,7 +2014,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "ぜってーーーー[n]嫌だーーーーーー[n]！！",
-   "en": ""
+   "en": "No waaaay[n]in heeeell!!"
   },
   {
    "id": "talk_n_0_1:15730",
@@ -2022,7 +2022,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "じゃあ気合入れ[n]ろ。[n]パワーを上げよ[n]う。[n]さっきとは違う[n]",
-   "en": ""
+   "en": "Then get fired[n]up. I'm raising[n]the power.[n]This won't be..."
   },
   {
    "id": "talk_n_0_1:157fc",
@@ -2030,7 +2030,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "ぜ。",
-   "en": ""
+   "en": "...like before."
   },
   {
    "id": "talk_n_0_1:158e4",
@@ -2038,7 +2038,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "この刀に、[n]特別強い思いを[n]のせるのさ。",
-   "en": ""
+   "en": "I put an extra[n]strong wish into[n]this blade, see."
   },
   {
    "id": "talk_n_0_1:159cc",
@@ -2046,7 +2046,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "全てを断ち斬り[n]さいて、[n]何も残らなけれ[n]ばいいと。",
-   "en": ""
+   "en": "A wish to slash[n]everything[n]apart, till there's[n]nothing left at all."
   },
   {
    "id": "talk_n_0_1:15b78",
@@ -2054,7 +2054,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "カッコイイじゃ[n]ん。",
-   "en": ""
+   "en": "Lookin' pretty[n]cool there."
   },
   {
    "id": "talk_n_0_1:15c60",
@@ -2062,7 +2062,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "…ハッ。",
-   "en": ""
+   "en": "...Hah."
   },
   {
    "id": "talk_n_0_1:15d80",
@@ -2070,7 +2070,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "でもお前一人に[n]ゃ[n]やらせねえ。",
-   "en": ""
+   "en": "But I ain't[n]gonna let you[n]do it alone."
   },
   {
    "id": "talk_n_0_1:15e68",
@@ -2078,7 +2078,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "奴に攻撃入れら[n]れるのは[n]俺だけだ。",
-   "en": ""
+   "en": "I'm the only one[n]who can land[n]a hit on him."
   },
   {
    "id": "talk_n_0_1:15f50",
@@ -2086,7 +2086,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "知るか。[n]てめぇ一人にゃ[n]やらせねぇって[n]言ったろ。",
-   "en": ""
+   "en": "Who cares? I told[n]you, I ain't lettin'[n]you do it alone."
   },
   {
    "id": "talk_n_0_1:16038",
@@ -2094,7 +2094,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "良守！[n]私たちは限くん[n]のサポート！",
-   "en": ""
+   "en": "Yoshimori! You[n]and I are backing[n]up Gen-kun!"
   },
   {
    "id": "talk_n_0_1:181a0",
@@ -2102,7 +2102,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "この近くにいるよ。",
-   "en": ""
+   "en": "It's somewhere close by."
   },
   {
    "id": "talk_n_0_1:1824c",
@@ -2110,7 +2110,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "どこだー！？[n]出てこーい！！",
-   "en": ""
+   "en": "Where are ya!? Come on out!!"
   },
   {
    "id": "talk_n_0_1:18330",
@@ -2118,7 +2118,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "そんなこと言っても[n]出てきやしないよ…",
-   "en": ""
+   "en": "As if it'd come out just[n]because you said so..."
   },
   {
    "id": "talk_n_0_1:18414",
@@ -2126,7 +2126,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "…よ、良守！[n]上！！",
-   "en": ""
+   "en": "...Y-Yoshimori! Above you!!"
   },
   {
    "id": "talk_n_0_1:184c0",
@@ -2134,7 +2134,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "あんな高い校舎の壁に[n]へばりついてる…。",
-   "en": ""
+   "en": "My, my... it's clinging to the[n]school wall, all the way up there."
   },
   {
    "id": "talk_n_0_1:185a4",
@@ -2142,7 +2142,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "斑尾！[n]あそこまで行くぞ！",
-   "en": ""
+   "en": "Madarao! We're goin' up there!"
   },
   {
    "id": "talk_n_0_1:18688",
@@ -2150,7 +2150,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "待ちな、良守！[n]あいつ、何か…",
-   "en": ""
+   "en": "Hold on, Yoshimori! It's up to something..."
   },
   {
    "id": "talk_n_0_1:18734",
@@ -2158,7 +2158,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "口を開けた！[n]良守、来るよ！",
-   "en": ""
+   "en": "It opened its mouth![n]Here it comes, Yoshimori!"
   },
   {
    "id": "talk_n_0_1:187e0",
@@ -2166,7 +2166,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "さぁ、来い！",
-   "en": ""
+   "en": "All right, bring it on!"
   },
   {
    "id": "talk_n_0_1:18a7c",
@@ -2174,7 +2174,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "よく考えたら俺らの周り、[n]わかんねー事だらけだな。",
-   "en": ""
+   "en": "Come to think of it, there's a ton of[n]stuff around us that we don't get at all."
   },
   {
    "id": "talk_n_0_1:18b28",
@@ -2182,7 +2182,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "あんた、やっとそういうのに[n]興味出てきたわけ？",
-   "en": ""
+   "en": "Oh? So you've finally started taking[n]an interest in that sort of thing?"
   },
   {
    "id": "talk_n_0_1:18bd4",
@@ -2190,7 +2190,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "一番よくわかんねーのは[n]この烏森の地だな。",
-   "en": ""
+   "en": "And the thing I get the least[n]is this place, Karasumori."
   },
   {
    "id": "talk_n_0_1:18c80",
@@ -2198,7 +2198,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "進化の仕方っていうかさ…",
-   "en": ""
+   "en": "Like, the way they evolve here..."
   },
   {
    "id": "talk_n_0_1:18d2c",
@@ -2214,7 +2214,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "烏森の力の与え方に[n]差がある気がするんだけど…",
-   "en": ""
+   "en": "I kinda feel like Karasumori doesn't[n]hand out its power equally..."
   },
   {
    "id": "talk_n_0_1:18e84",
@@ -2222,7 +2222,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "あれさ…[n]妖なら無差別ってわけでも[n]ないんじゃね？[n]",
-   "en": ""
+   "en": "I mean... maybe it doesn't go to[n]just any old ayakashi, y'know?"
   },
   {
    "id": "talk_n_0_1:18f30",
@@ -2230,7 +2230,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "あんまり面白がるんじゃないよ。",
-   "en": ""
+   "en": "Don't go having too much fun with this."
   },
   {
    "id": "talk_n_0_1:19014",
@@ -2238,7 +2238,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "この土地は、アンタが[n]思ってるよりずっと[n]怖いところなんだから。[n]",
-   "en": ""
+   "en": "This land is a far scarier[n]place than you think it is."
   },
   {
    "id": "talk_n_0_1:190f8",
@@ -2246,7 +2246,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "そうかな…",
-   "en": ""
+   "en": "You think so...?"
   },
   {
    "id": "talk_n_0_1:191a4",
@@ -2254,7 +2254,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "そうよ。",
-   "en": ""
+   "en": "I know so."
   },
   {
    "id": "talk_n_0_1:19288",
@@ -2262,7 +2262,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "俺はこの場所を[n]怖いと思ったことは、[n]一度もないけどな。[n]",
-   "en": ""
+   "en": "Me, I've never once thought[n]this place was scary."
   },
   {
    "id": "talk_n_0_1:19628",
@@ -2270,7 +2270,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "見つけたぞ！[n]お前が本体だな。",
-   "en": ""
+   "en": "Found you! So you're the real one."
   },
   {
    "id": "talk_n_0_1:196d4",
@@ -2278,7 +2278,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "今すぐ倒してやる！",
-   "en": ""
+   "en": "I'm gonna take you down right now!"
   },
   {
    "id": "talk_n_0_1:19780",
@@ -2286,7 +2286,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "…フン、笑わせるぜ！[n]お前の結界術とやらじゃ[n]俺は倒せねぇよ！！[n]",
-   "en": ""
+   "en": "...Hah, don't make me laugh![n]That kekkaijutsu crap of[n]yours ain't gonna beat me!!"
   },
   {
    "id": "talk_n_0_1:1982c",
@@ -2294,7 +2294,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "確かにかなり[n]頑丈（がんじょう）そうね。",
-   "en": ""
+   "en": "It certainly does look pretty sturdy."
   },
   {
    "id": "talk_n_0_1:19910",
@@ -2302,7 +2302,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "ナマイキ言いやがって…[n]やってみりゃわかるさ！",
-   "en": ""
+   "en": "Talkin' big, huh... We'll see[n]about that once I try!"
   },
   {
    "id": "talk_n_0_1:19c3c",
@@ -2318,7 +2318,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "な、なんだこりゃあ！？",
-   "en": ""
+   "en": "Wh-What the hell is this!?"
   },
   {
    "id": "talk_n_0_1:19dcc",
@@ -2326,7 +2326,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "すごい！！[n]あんなサイズの結界を[n]一度に５つも！？[n]",
-   "en": ""
+   "en": "Amazing!! Five kekkai[n]that size, all at once!?"
   },
   {
    "id": "talk_n_0_1:19e78",
@@ -2334,7 +2334,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "ありえねぇ！[n]聞いてないぞ！[n]お前何者だ！？[n]",
-   "en": ""
+   "en": "No way! Nobody told me about[n]this! Who the hell are you!?"
   },
   {
    "id": "talk_n_0_1:19f24",
@@ -2342,7 +2342,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "おい待て！[n]や、やめろ！[n]待ってくれ！！[n]",
-   "en": ""
+   "en": "Hey, wait! S-Stop! Hold on, please!!"
   },
   {
    "id": "talk_n_0_1:19fd0",
@@ -2350,7 +2350,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "今さら何言ってんの？",
-   "en": ""
+   "en": "It's a bit late for that, don't you think?"
   },
   {
    "id": "talk_n_0_1:1a07c",
@@ -2358,7 +2358,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "滅！！",
-   "en": ""
+   "en": "Metsu!!"
   },
   {
    "id": "talk_n_0_1:1a16c",
@@ -2374,7 +2374,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "やあ時音ちゃん。",
-   "en": ""
+   "en": "Hello there, Tokine-chan."
   },
   {
    "id": "talk_n_0_1:1a364",
@@ -2382,7 +2382,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "正守（まさもり）さん！[n]いつ帰って来たんですか？",
-   "en": ""
+   "en": "Masamori-san! When did you get back?"
   },
   {
    "id": "talk_n_0_1:1a410",
@@ -2390,7 +2390,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "今さっき。",
-   "en": ""
+   "en": "Just now."
   },
   {
    "id": "talk_n_0_1:1a4bc",
@@ -2398,7 +2398,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "あ、そうだ。[n]紹介しよう。[n]俺の相棒、黒姫（くろひめ）。[n]",
-   "en": ""
+   "en": "Ah, that's right. Allow me to introduce[n]you. This is my partner, Kurohime."
   },
   {
    "id": "talk_n_0_1:1a5a0",
@@ -2414,7 +2414,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "カワイー。",
-   "en": ""
+   "en": "She's so cute!"
   },
   {
    "id": "talk_n_0_1:1a6f8",
@@ -2422,7 +2422,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "よろしく。",
-   "en": ""
+   "en": "Pleased to meet you."
   },
   {
    "id": "talk_n_0_1:1a7dc",
@@ -2430,7 +2430,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "何しにきたんだよ！",
-   "en": ""
+   "en": "What the hell are you doing here!?"
   },
   {
    "id": "talk_n_0_1:1a888",
@@ -2438,7 +2438,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "そりゃー出来の悪い弟が[n]気がかりで…",
-   "en": ""
+   "en": "Well, I was worried about[n]my hopeless little brother..."
   },
   {
    "id": "talk_n_0_1:1a934",
@@ -2446,7 +2446,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "くっ！",
-   "en": ""
+   "en": "Ngh!"
   },
   {
    "id": "talk_n_0_1:1a9e0",
@@ -2454,7 +2454,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "お前、３年前から[n]進歩してないんじゃないの？",
-   "en": ""
+   "en": "You haven't improved at all[n]in three years, have you?"
   },
   {
    "id": "talk_n_0_1:1add8",
@@ -2462,7 +2462,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "同じ妖が三体…",
-   "en": ""
+   "en": "Three of the same ayakashi..."
   },
   {
    "id": "talk_n_0_1:1ae84",
@@ -2470,7 +2470,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "違う方向から同じ臭いが[n]した理由はこいつらだね。",
-   "en": ""
+   "en": "So these guys are why I smelled the[n]same scent from different directions."
   },
   {
    "id": "talk_n_0_1:1af68",
@@ -2478,7 +2478,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "一気に倒すわよ！",
-   "en": ""
+   "en": "We'll take them all down at once!"
   },
   {
    "id": "talk_n_0_1:1b014",
@@ -2486,7 +2486,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "人間の餓鬼（がき）が[n]…ナメるな…",
-   "en": ""
+   "en": "Human brat... Do not mock us..."
   },
   {
    "id": "talk_n_0_1:1b0f8",
@@ -2494,7 +2494,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "ハニー！[n]こいつら邪気が強く[n]なってきてる！[n]",
-   "en": ""
+   "en": "Honey! The evil aura on[n]these guys is gettin' stronger!"
   },
   {
    "id": "talk_n_0_1:1b1dc",
@@ -2502,7 +2502,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "早いうちに倒さないと！",
-   "en": ""
+   "en": "We have to beat them, and quickly!"
   },
   {
    "id": "talk_n_0_1:1b288",
@@ -2510,7 +2510,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "餓鬼が！！[n]調子に乗るなよ！",
-   "en": ""
+   "en": "Brat!! Do not get cocky!"
   },
   {
    "id": "talk_n_0_1:1b36c",
@@ -2518,7 +2518,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "攻撃的なやつらが三体。[n]ハニー、気をつけろよ。",
-   "en": ""
+   "en": "That's three real aggressive[n]ones. Careful now, Honey."
   },
   {
    "id": "talk_n_0_1:1b450",
@@ -2526,7 +2526,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "うん、わかってる。",
-   "en": ""
+   "en": "Yes, I know."
   },
   {
    "id": "talk_n_0_1:1b70c",
@@ -2534,7 +2534,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "捨て駒とはいえ…",
-   "en": ""
+   "en": "They were only pawns, but still..."
   },
   {
    "id": "talk_n_0_1:1b7b8",
@@ -2542,7 +2542,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "あれだけパワーアップした[n]あいつらを、[n]あっさり倒しやがった。[n]",
-   "en": ""
+   "en": "They'd powered up that much,[n]and those two just went and[n]beat them like it was nothing."
   },
   {
    "id": "talk_n_0_1:1b864",
@@ -2550,7 +2550,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "結界師…さすがに４００年[n]この土地を守ってきた[n]だけの事はある。[n]",
-   "en": ""
+   "en": "Kekkaishi... I guess you don't guard[n]this land for 400 years for nothing."
   },
   {
    "id": "talk_n_0_1:1b910",
@@ -2558,7 +2558,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "しかし、烏森の力…[n]まさかあれほどとは…",
-   "en": ""
+   "en": "But the power of Karasumori... Who'd[n]have thought it was that strong..."
   },
   {
    "id": "talk_n_0_1:1b9bc",
@@ -2566,7 +2566,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "クク…",
-   "en": ""
+   "en": "Heh heh..."
   },
   {
    "id": "talk_n_0_1:1ba68",
@@ -2574,7 +2574,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "いずれこの地は[n]我々のものになる…",
-   "en": ""
+   "en": "Sooner or later, this land will be ours..."
   },
   {
    "id": "talk_n_0_1:1bb14",
@@ -2582,7 +2582,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "今夜はここまでのようだな。[n]早々に撤退を…",
-   "en": ""
+   "en": "Looks like that's it for tonight.[n]Time to make a quick exit..."
   },
   {
    "id": "talk_n_0_1:1bbc0",
@@ -2590,7 +2590,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "そこで何をしている。",
-   "en": ""
+   "en": "What are you doing there?"
   },
   {
    "id": "talk_n_0_1:1bc6c",
@@ -2606,7 +2606,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "あ！おい！！[n]待ちやがれ！",
-   "en": ""
+   "en": "Ah! Hey!! Get back here!"
   },
   {
    "id": "talk_n_0_1:1be34",
@@ -2614,7 +2614,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "くっそー、あんなに簡単に[n]逃げられるとは…",
-   "en": ""
+   "en": "Dammit, I can't believe[n]he got away that easy..."
   },
   {
    "id": "talk_n_0_1:1bff0",
@@ -2622,7 +2622,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "良守ー！[n]大丈夫？",
-   "en": ""
+   "en": "Yoshimori! Are you all right?"
   },
   {
    "id": "talk_n_0_1:1c09c",
@@ -2630,7 +2630,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "あいつ…人間じゃないと思う。",
-   "en": ""
+   "en": "That guy... I don't think he's human."
   },
   {
    "id": "talk_n_0_1:1c180",
@@ -2638,7 +2638,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "人の姿をしてたんでしょ？",
-   "en": ""
+   "en": "But he looked like a person, didn't he?"
   },
   {
    "id": "talk_n_0_1:1c264",
@@ -2646,7 +2646,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "うん、大体は。[n]それに…",
-   "en": ""
+   "en": "Yeah, pretty much. And also..."
   },
   {
    "id": "talk_n_0_1:1c310",
@@ -2654,7 +2654,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "白い三つ子の１人が[n]誰かに「まだか！」とか[n]しゃべってたんだ。[n]",
-   "en": ""
+   "en": "One of those white triplets was talkin' to[n]somebody. Like, \"Aren't you done yet!?\""
   },
   {
    "id": "talk_n_0_1:1c3bc",
@@ -2662,7 +2662,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "あいつとグル[n]だったんじゃねーかな。",
-   "en": ""
+   "en": "I bet they were in on it with that guy."
   },
   {
    "id": "talk_n_0_1:1c4a0",
@@ -2670,7 +2670,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "そうね…[n]白尾、どう思う？",
-   "en": ""
+   "en": "That makes sense... What[n]do you think, Hakubi?"
   },
   {
    "id": "talk_n_0_1:1c54c",
@@ -2678,7 +2678,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "最初は確かに[n]人間の臭いだった…",
-   "en": ""
+   "en": "At first, he smelled[n]human, no doubt about it..."
   },
   {
    "id": "talk_n_0_1:1c5f8",
@@ -2686,7 +2686,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "それが途中で変わって…[n]と言うよりは、",
-   "en": ""
+   "en": "Then it changed partway[n]through... or nah, more like..."
   },
   {
    "id": "talk_n_0_1:1c6a4",
@@ -2694,7 +2694,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "妖の臭いが外に漏れ出した[n]ような感じだったな…",
-   "en": ""
+   "en": "...the smell of ayakashi[n]started leakin' out of him..."
   },
   {
    "id": "talk_n_0_1:1c750",
@@ -2702,7 +2702,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "ヨッシ－の言うように[n]中身と外身は別物だろう。",
-   "en": ""
+   "en": "It's like Yosshi says. What's inside and[n]what's outside are two different things."
   },
   {
    "id": "talk_n_0_1:1c7fc",
@@ -2710,7 +2710,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "でも人間としちゃ[n]不味そうな臭いだったよねぇ。",
-   "en": ""
+   "en": "Still, for a human, he did smell[n]rather unappetizing, didn't he?"
   },
   {
    "id": "talk_n_0_1:1c8e0",
@@ -2718,7 +2718,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "お前、気付いてたんなら[n]教えろよ、俺に！",
-   "en": ""
+   "en": "If you noticed, then tell me, will ya!?"
   },
   {
    "id": "talk_n_0_1:1c98c",
@@ -2726,7 +2726,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "ただ、気になるのは[n]このやり方だ。",
-   "en": ""
+   "en": "What bugs me, though, is how they did it."
   },
   {
    "id": "talk_n_0_1:1ca38",
@@ -2734,7 +2734,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "どういうこと？",
-   "en": ""
+   "en": "What do you mean?"
   },
   {
    "id": "talk_n_0_1:1cae4",
@@ -2742,7 +2742,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "普通の妖は[n]人間に化ける場合、",
-   "en": ""
+   "en": "When your average ayakashi[n]passes itself off as a human..."
   },
   {
    "id": "talk_n_0_1:1cb90",
@@ -2750,7 +2750,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "幻影を使って人の姿に見せるか、[n]自分の体を変形させる…",
-   "en": ""
+   "en": "...it either uses an illusion to look[n]like one, or reshapes its own body..."
   },
   {
    "id": "talk_n_0_1:1cc3c",
@@ -2758,7 +2758,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "そこまでして妖の臭いを[n]絶つって事はつまり…",
-   "en": ""
+   "en": "Goin' this far to cut off the smell[n]of ayakashi, well, that means..."
   },
   {
    "id": "talk_n_0_1:1cd20",
@@ -2766,7 +2766,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "こいつら、オレらを意識して[n]やり方を選んできてる。",
-   "en": ""
+   "en": "...these guys had us in mind[n]when they picked their method."
   },
   {
    "id": "talk_n_0_1:1cdcc",
@@ -2774,7 +2774,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "ここまでやるんだ、[n]一匹じゃねえだろ。",
-   "en": ""
+   "en": "And if they're goin' to this much[n]trouble, there ain't just one of 'em."
   },
   {
    "id": "talk_n_0_1:1ce78",
@@ -2782,7 +2782,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "オレは組織的なものを感じるね。",
-   "en": ""
+   "en": "Smells like something organized to me."
   },
   {
    "id": "talk_n_0_1:1cf5c",
@@ -2790,7 +2790,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "えー！？",
-   "en": ""
+   "en": "Whaaat!?"
   },
   {
    "id": "talk_n_0_1:1d008",
@@ -2798,7 +2798,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "あんなのが[n]まだ他にもいんのかよ！！",
-   "en": ""
+   "en": "You mean there's more[n]guys like that out there!?"
   },
   {
    "id": "talk_n_0_1:1d0ec",
@@ -2806,7 +2806,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "そうね、[n]はっきりしているのは…",
-   "en": ""
+   "en": "Right. What we know for certain is this..."
   },
   {
    "id": "talk_n_0_1:1d198",
@@ -2814,7 +2814,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "あたし達をダマせるほど[n]完全に人間に化けられる妖が、",
-   "en": ""
+   "en": "There are ayakashi who can[n]pass for human so perfectly[n]that even we'd be fooled..."
   },
   {
    "id": "talk_n_0_1:1d244",
@@ -2822,7 +2822,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "いつ学校に入ってきても[n]おかしくないってこと…",
-   "en": ""
+   "en": "...and they could walk into[n]the school at any time..."
   },
   {
    "id": "talk_n_0_1:1d328",
@@ -2830,7 +2830,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "…そういや繁じぃが、",
-   "en": ""
+   "en": "...Now that I think about it, Gramps said..."
   },
   {
    "id": "talk_n_0_1:1d3d4",
@@ -2838,7 +2838,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "最近の烏森はおかしいから[n]気をつけろって言ってたけど…",
-   "en": ""
+   "en": "...Karasumori's been acting weird[n]lately, so I should watch out..."
   },
   {
    "id": "talk_n_0_1:1d480",
@@ -2846,7 +2846,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "それと関係あんのか…？",
-   "en": ""
+   "en": "Has that got something to do with this...?"
   },
   {
    "id": "talk_n_0_1:1d564",
@@ -2854,7 +2854,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "ぐあー！[n]わかんね！！",
-   "en": ""
+   "en": "Gaaah! I don't get it!!"
   },
   {
    "id": "talk_n_0_1:1d610",
@@ -2862,7 +2862,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "これ以上問題増やさねーで[n]ほしーな、もう！！",
-   "en": ""
+   "en": "I don't need any more problems, dammit!!"
   },
   {
    "id": "talk_n_0_1:1d6f4",
@@ -2870,7 +2870,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "これ以上って…[n]何か問題かかえてんの？",
-   "en": ""
+   "en": "Any more...? Do you already[n]have some kind of problem?"
   },
   {
    "id": "talk_n_0_1:1d7d8",
@@ -2878,7 +2878,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "え。",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "talk_n_0_1:1d884",
@@ -2886,7 +2886,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "な、ねーよ、[n]別に問題なんか！",
-   "en": ""
+   "en": "N-No way, I ain't got any problems!"
   },
   {
    "id": "talk_n_0_1:1d930",
@@ -2894,7 +2894,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "（あるみたいね…）",
-   "en": ""
+   "en": "(So he does have one...)"
   },
   {
    "id": "talk_n_0_1:1d9dc",
@@ -2902,7 +2902,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "前から思ってたんだけど…[n]あんた何か隠してない？",
-   "en": ""
+   "en": "I've been wondering for a while now...[n]Are you hiding something from me?"
   },
   {
    "id": "talk_n_0_1:1dac0",
@@ -2910,7 +2910,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "か、隠してねーよ！！",
-   "en": ""
+   "en": "I-I ain't hiding anything!!"
   },
   {
    "id": "talk_n_0_1:1dba4",
@@ -2918,7 +2918,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "やっぱり危ない事しようと[n]してんじゃない？",
-   "en": ""
+   "en": "You're planning to do something[n]dangerous after all, aren't you?"
   },
   {
    "id": "talk_n_0_1:1dc50",
@@ -2926,7 +2926,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "うっせー！ [n]隠してねーし、危なくねー！！",
-   "en": ""
+   "en": "Shut up! I ain't hiding anything,[n]and it ain't dangerous!!"
   },
   {
    "id": "talk_n_0_1:1dd34",
@@ -2934,7 +2934,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "ホントに？[n]ちゃんとあたしの[n]目を見て言える？[n]",
-   "en": ""
+   "en": "Really? Can you look me straight[n]in the eye and say that?"
   },
   {
    "id": "talk_n_0_1:1de18",
@@ -2942,7 +2942,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "え…",
-   "en": ""
+   "en": "Huh..."
   },
   {
    "id": "talk_n_0_1:1dec4",
@@ -2950,7 +2950,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "う、",
-   "en": ""
+   "en": "Uh..."
   },
   {
    "id": "talk_n_0_1:1df70",
@@ -2958,7 +2958,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "あ…",
-   "en": ""
+   "en": "Ah..."
   },
   {
    "id": "talk_n_0_1:1e0b4",
@@ -2966,7 +2966,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "烏森を永遠に封印する！？",
-   "en": ""
+   "en": "Seal Karasumori away forever!?"
   },
   {
    "id": "talk_n_0_1:1e198",
@@ -2974,7 +2974,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "何考えてんのよあんたは！？",
-   "en": ""
+   "en": "What on earth are you thinking!?"
   },
   {
    "id": "talk_n_0_1:1e244",
@@ -2982,7 +2982,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "だって…[n]そうしたらもう誰も…",
-   "en": ""
+   "en": "But... if I do that, then nobody..."
   },
   {
    "id": "talk_n_0_1:1e2f0",
@@ -2990,7 +2990,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "ここで、傷つかなくてすむから…",
-   "en": ""
+   "en": "Nobody has to get hurt here anymore..."
   },
   {
    "id": "talk_n_0_1:1e3d4",
@@ -2998,7 +2998,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "（ずっと…そんなこと[n]　考えてたんだ…）",
-   "en": ""
+   "en": "(All this time... that's what[n]he's been thinking about...)"
   },
   {
    "id": "talk_n_0_1:1e4b8",
@@ -3006,7 +3006,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "（あたしは最近ずっと[n]　自分の事ばっかり[n]　考えてたのに…）[n]",
-   "en": ""
+   "en": "(And here I've been thinking[n]about nothing but myself lately...)"
   },
   {
    "id": "talk_n_0_1:1e564",
@@ -3014,7 +3014,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "（そういえば良守…[n]　いつの間にか[n]　泣かなくなったな…）[n]",
-   "en": ""
+   "en": "(Come to think of it, Yoshimori... At[n]some point, he stopped crying...)"
   },
   {
    "id": "talk_n_0_1:1e648",
@@ -3022,7 +3022,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "（根が優しくて[n]　甘っちょろいのは[n]　相変わらずだけど…）[n]",
-   "en": ""
+   "en": "(He's still as kindhearted[n]and naive as ever, though...)"
   },
   {
    "id": "talk_n_0_1:1e6f4",
@@ -3030,7 +3030,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "（でも、そういうとこは[n]　あんまり…）",
-   "en": ""
+   "en": "(But that part of him...)"
   },
   {
    "id": "talk_n_0_1:1e7a0",
@@ -3038,7 +3038,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "（変わってほしくないかな…）",
-   "en": ""
+   "en": "(I don't think I want that to change...)"
   },
   {
    "id": "talk_n_0_1:1f368",
@@ -3046,7 +3046,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "一つ…おたずねしたいン[n]ですけどねイ…",
-   "en": ""
+   "en": "There's one thing... I'd like[n]to aaask ye, if I may..."
   },
   {
    "id": "talk_n_0_1:1f414",
@@ -3054,7 +3054,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "結界師てエのは…[n]あんたかイイ？",
-   "en": ""
+   "en": "This kekkaishi I hear about...[n]would that be yooou?"
   },
   {
    "id": "talk_n_0_1:1f4c0",
@@ -3062,7 +3062,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "だったら？",
-   "en": ""
+   "en": "What if it is?"
   },
   {
    "id": "talk_n_0_1:1f56c",
@@ -3070,7 +3070,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "あんたらはァ…",
-   "en": ""
+   "en": "You lot, ye seee..."
   },
   {
    "id": "talk_n_0_1:1f618",
@@ -3078,7 +3078,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "あたしらの間じゃ[n]賞金首みたいなもんさァ。",
-   "en": ""
+   "en": "Among our kind, ye've as good[n]as got a price on yer heeeads."
   },
   {
    "id": "talk_n_0_1:1f6c4",
@@ -3086,7 +3086,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "しかもこの土地…[n]奴らァ[n]いい所教えてくれたよゥ。[n]",
-   "en": ""
+   "en": "And this land, tooo... What a fine place[n]those fellows told me about, ohhh yes."
   },
   {
    "id": "talk_n_0_1:1f7a8",
@@ -3094,7 +3094,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "奴ら？",
-   "en": ""
+   "en": "Those fellows?"
   },
   {
    "id": "talk_n_0_1:1f854",
@@ -3102,7 +3102,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "キョキョキョキョキョ！",
-   "en": ""
+   "en": "Kyokyokyokyokyo!"
   },
   {
    "id": "talk_n_0_1:1f900",
@@ -3110,7 +3110,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "答えるつもりは無いようだな…",
-   "en": ""
+   "en": "Guess you ain't gonna answer me..."
   },
   {
    "id": "talk_n_0_1:1f9ac",
@@ -3118,7 +3118,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "それより良守、[n]あの車輪…何か匂う。",
-   "en": ""
+   "en": "Never mind that, Yoshimori. That[n]wheel... something about it smells off."
   },
   {
    "id": "talk_n_0_1:1fa58",
@@ -3126,7 +3126,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "やるなら最小の結界で[n]顔だけ囲むんだね。",
-   "en": ""
+   "en": "If you're going to do it, use the smallest[n]kekkai you can and box in just the face."
   },
   {
    "id": "talk_n_0_1:1fb04",
@@ -3134,7 +3134,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "顔だけに「結」か…",
-   "en": ""
+   "en": "Ketsu on just the face, huh..."
   },
   {
    "id": "talk_n_0_1:1fe9c",
@@ -3142,7 +3142,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "賞金首…[n]どういうことだろ？",
-   "en": ""
+   "en": "A price on our heads...[n]What could that mean?"
   },
   {
    "id": "talk_n_0_1:1ff48",
@@ -3150,7 +3150,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "「あたしら」って[n]妖の間でって事かな？",
-   "en": ""
+   "en": "By \"our kind,\" did it[n]mean among ayakashi?"
   },
   {
    "id": "talk_n_0_1:1fff4",
@@ -3158,7 +3158,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "妖は金なんて欲しがらねぇぞ。",
-   "en": ""
+   "en": "Ayakashi don't care about money, though."
   },
   {
    "id": "talk_n_0_1:200a0",
@@ -3166,7 +3166,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "じゃあ何を欲しがるんだよ。",
-   "en": ""
+   "en": "So what do they want, then?"
   },
   {
    "id": "talk_n_0_1:2014c",
@@ -3174,7 +3174,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "そりゃ力だな。",
-   "en": ""
+   "en": "Well, power, of course."
   },
   {
    "id": "talk_n_0_1:201f8",
@@ -3182,7 +3182,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "でも、それはここ（烏森）に[n]来るだけでいいじゃない…",
-   "en": ""
+   "en": "But they'd get that just by[n]coming here to Karasumori..."
   },
   {
    "id": "talk_n_0_1:202dc",
@@ -3190,7 +3190,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "ああ、わざわざ[n]結界師と指定するからには[n]別の価値があるんだろ。[n]",
-   "en": ""
+   "en": "Yeah. If somebody went and named[n]the kekkaishi as the target, there's[n]gotta be some other value in it."
   },
   {
    "id": "talk_n_0_1:20388",
@@ -3198,7 +3198,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "志々尾、お前、[n]裏会から何か聞いてる？",
-   "en": ""
+   "en": "Shishio, did you hear anything[n]from the Shadow Organization?"
   },
   {
    "id": "talk_n_0_1:20434",
@@ -3206,7 +3206,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "…何も。",
-   "en": ""
+   "en": "...Nothing."
   },
   {
    "id": "talk_n_0_1:204e0",
@@ -3214,7 +3214,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "名を上げるってのもあるな…",
-   "en": ""
+   "en": "Could be about makin' a[n]name for yourself, too..."
   },
   {
    "id": "talk_n_0_1:205c4",
@@ -3222,7 +3222,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "え？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "talk_n_0_1:206a8",
@@ -3230,7 +3230,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "倒した相手が強ければ強いほど[n]ハクがつくだろ？",
-   "en": ""
+   "en": "The stronger the guy you beat,[n]the better you look, right?"
   },
   {
    "id": "talk_n_0_1:2078c",
@@ -3238,7 +3238,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "でもそれには結界師が強いって[n]有名じゃないとなー…",
-   "en": ""
+   "en": "But for that, the kekkaishi would[n]have to be famous for bein' strong..."
   },
   {
    "id": "talk_n_0_1:20838",
@@ -3246,7 +3246,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "いや、それもあるかも[n]しれないが…",
-   "en": ""
+   "en": "No. That might be part of it, but..."
   },
   {
    "id": "talk_n_0_1:208e4",
@@ -3254,7 +3254,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "あのデカ頭、結界師じゃないと[n]倒しても何も出ない[n]と言っていた。[n]",
-   "en": ""
+   "en": "That giant head said you get nothing[n]unless it's a kekkaishi you beat."
   },
   {
    "id": "talk_n_0_1:20990",
@@ -3262,7 +3262,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "何か報酬（ほうしゅう）が[n]あるんだろう。",
-   "en": ""
+   "en": "Must be some kind of reward."
   },
   {
    "id": "talk_n_0_1:20a3c",
@@ -3270,7 +3270,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "（あれ？限君、[n]　意外と協力的…？）",
-   "en": ""
+   "en": "(Huh? Gen-kun's being[n]surprisingly cooperative...?)"
   },
   {
    "id": "talk_n_0_1:20ae8",
@@ -3278,7 +3278,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "そりゃ報酬出す奴が[n]いるって事だな。",
-   "en": ""
+   "en": "Which means there's somebody[n]out there payin' that reward."
   },
   {
    "id": "talk_n_0_1:20b94",
@@ -3286,7 +3286,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "コイツさー[n]ここの事「奴ら」に[n]聞いたって言ってたよな？[n]",
-   "en": ""
+   "en": "Hey, this thing said it heard about[n]this place from \"those fellows,\" right?"
   },
   {
    "id": "talk_n_0_1:20c78",
@@ -3294,7 +3294,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "それってやっぱここを[n]狙ってる奴らの事だよな…",
-   "en": ""
+   "en": "That's gotta mean the guys[n]who are after this place..."
   },
   {
    "id": "talk_n_0_1:20e08",
@@ -3302,7 +3302,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "なんか面倒な事に[n]なりそうな気がしてきた。",
-   "en": ""
+   "en": "I'm startin' to get the feeling[n]this is gonna be a real pain."
   },
   {
    "id": "talk_n_0_1:20eec",
@@ -3310,7 +3310,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "あたしも。",
-   "en": ""
+   "en": "So am I."
   },
   {
    "id": "talk_n_0_1:20fd0",
@@ -3326,7 +3326,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "あぁ、退屈。",
-   "en": ""
+   "en": "Oh, how dull."
   },
   {
    "id": "talk_n_0_1:211d0",
@@ -3334,7 +3334,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "退屈すぎて朽ちてしまいそう。",
-   "en": ""
+   "en": "I am so dreadfully bored,[n]I may just rot away."
   },
   {
    "id": "talk_n_0_1:2127c",
@@ -3342,7 +3342,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "戯（たわむ）れでも…[n]そのような事[n]おっしゃらないで下さい。[n]",
-   "en": ""
+   "en": "Even in jest... please[n]do not say such things."
   },
   {
    "id": "talk_n_0_1:21328",
@@ -3350,7 +3350,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "じゃあ白（びゃく）、[n]早く烏森を[n]手に入れてきて頂戴。[n]",
-   "en": ""
+   "en": "Then hurry along and get[n]Karasumori for me, Byaku."
   },
   {
    "id": "talk_n_0_1:213d4",
@@ -3358,7 +3358,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "また無理をおっしゃる…",
-   "en": ""
+   "en": "Again you ask the impossible..."
   },
   {
    "id": "talk_n_0_1:21480",
@@ -3366,7 +3366,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "ねえ白。[n]私は楽しいのが好きよ。",
-   "en": ""
+   "en": "You know, Byaku, I do like to be amused."
   },
   {
    "id": "talk_n_0_1:2152c",
@@ -3374,7 +3374,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "私は…[n]そうでもありません。",
-   "en": ""
+   "en": "I... do not particularly care for it."
   },
   {
    "id": "talk_n_0_1:215d8",
@@ -3382,7 +3382,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "あら、じゃあ私のためには[n]働けないって言うのかしら？",
-   "en": ""
+   "en": "Oh? Then are you saying you[n]cannot work for my sake?"
   },
   {
    "id": "talk_n_0_1:21684",
@@ -3390,7 +3390,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "いいえ。",
-   "en": ""
+   "en": "Not at all."
   },
   {
    "id": "talk_n_0_1:21730",
@@ -3398,7 +3398,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "烏森はいずれ必ず、[n]あなた様に献上（けんじょう）[n]いたします。[n]",
-   "en": ""
+   "en": "One day, without fail, I shall[n]present Karasumori to you."
   },
   {
    "id": "talk_n_0_1:21df0",
@@ -3406,7 +3406,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "大人しく負けを認めて[n]降伏することだ！",
-   "en": ""
+   "en": "Admit defeat quietly and surrender!"
   },
   {
    "id": "talk_n_0_1:21e9c",
@@ -3414,7 +3414,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "は！[n]バカ言ってろ！",
-   "en": ""
+   "en": "Hah! In your dreams!"
   },
   {
    "id": "talk_n_0_1:21f48",
@@ -3422,7 +3422,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "威勢のいいことだ。[n]だが、我々四人を相手に[n]どこまで持つかな？[n]",
-   "en": ""
+   "en": "Such spirit. But how long will[n]you last against the four of us?"
   },
   {
    "id": "talk_n_0_1:221bc",
@@ -3430,7 +3430,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "良守！",
-   "en": ""
+   "en": "Yoshimori!"
   },
   {
    "id": "talk_n_0_1:22268",
@@ -3438,7 +3438,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "時音！！[n]大丈夫か？",
-   "en": ""
+   "en": "Tokine!! You okay?"
   },
   {
    "id": "talk_n_0_1:2234c",
@@ -3446,7 +3446,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "うん…",
-   "en": ""
+   "en": "Yes..."
   },
   {
    "id": "talk_n_0_1:223f8",
@@ -3454,7 +3454,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "クク…[n]君ちょっと面白いよねぇ。",
-   "en": ""
+   "en": "Heh heh... You're kinda[n]interesting, y'know?"
   },
   {
    "id": "talk_n_0_1:224a4",
@@ -3462,7 +3462,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "点数的には５０点…",
-   "en": ""
+   "en": "As for your score, I'd say 50 points..."
   },
   {
    "id": "talk_n_0_1:22550",
@@ -3470,7 +3470,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "だが伸びしろを考慮して[n]ギリギリ合格。",
-   "en": ""
+   "en": "But considering your room to[n]grow, you juuust barely pass."
   },
   {
    "id": "talk_n_0_1:225fc",
@@ -3478,7 +3478,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "俺は火黒（かぐろ）。[n]君に免じて今宵は退散しよう。",
-   "en": ""
+   "en": "I'm Kaguro. For your[n]sake, I'll call it a night."
   },
   {
    "id": "talk_n_0_1:226a8",
@@ -3486,7 +3486,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "バァーイ。",
-   "en": ""
+   "en": "Byyye."
   },
   {
    "id": "talk_n_0_1:22a00",
@@ -3494,7 +3494,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "お待たせー！！",
-   "en": ""
+   "en": "Sorry to keep you waiting!!"
   },
   {
    "id": "talk_n_0_1:22aac",
@@ -3502,7 +3502,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "よーし、雷蔵。[n]ストップ、ストップ！",
-   "en": ""
+   "en": "Okaaay, Raizo. Stop, stop!"
   },
   {
    "id": "talk_n_0_1:22b58",
@@ -3510,7 +3510,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "この子は私の相棒の妖獣、[n]雷蔵(らいぞう）。",
-   "en": ""
+   "en": "This is my partner, Raizo.[n]He's an ayakashi beast!"
   },
   {
    "id": "talk_n_0_1:22c3c",
@@ -3518,7 +3518,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "（…クマ？）",
-   "en": ""
+   "en": "(...A bear?)"
   },
   {
    "id": "talk_n_0_1:22d20",
@@ -3526,7 +3526,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "よろしくね！",
-   "en": ""
+   "en": "Nice to meet you!"
   },
   {
    "id": "talk_n_0_1:22e04",
@@ -3534,7 +3534,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "さっそくだけど、[n]課題を説明しまーす。",
-   "en": ""
+   "en": "Now then, let me get right to[n]explaining your assignment!"
   },
   {
    "id": "talk_n_0_1:22eb0",
@@ -3542,7 +3542,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "この子、雷蔵を捕まえてね。",
-   "en": ""
+   "en": "I want you to catch Raizo here, okay?"
   },
   {
    "id": "talk_n_0_1:22f5c",
@@ -3550,7 +3550,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "捕まえる事が出来たら[n]あなた達の勝ち。[n]ＯＫ？[n]",
-   "en": ""
+   "en": "If you manage to catch[n]him, you win. Okay?"
   },
   {
    "id": "talk_n_0_1:23008",
@@ -3558,7 +3558,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "ただし、雷蔵も反撃するから[n]やられちゃわないようにね。",
-   "en": ""
+   "en": "But Raizo's going to fight back, so[n]try not to get beaten, all right?"
   },
   {
    "id": "talk_n_0_1:230b4",
@@ -3566,7 +3566,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "それでは…スタート！！",
-   "en": ""
+   "en": "And now... start!!"
   },
   {
    "id": "talk_n_0_1:233e4",
@@ -3574,7 +3574,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "うん、十分合格。",
-   "en": ""
+   "en": "Yep, that's a pass, easy!"
   },
   {
    "id": "talk_n_0_1:23490",
@@ -3582,7 +3582,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "もっと戦闘用の妖獣を[n]連れてくればよかっただろう。",
-   "en": ""
+   "en": "Could've brought an ayakashi[n]beast that's better for fighting."
   },
   {
    "id": "talk_n_0_1:2353c",
@@ -3590,7 +3590,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "私は…あんた達を傷つけに[n]来た訳じゃないもの。",
-   "en": ""
+   "en": "But I... didn't come here to[n]hurt you guys, you know."
   },
   {
    "id": "talk_n_0_1:23620",
@@ -3598,7 +3598,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "じゃあね、限…",
-   "en": ""
+   "en": "Well, see you, Gen..."
   },
   {
    "id": "talk_n_0_1:236cc",
@@ -3606,7 +3606,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "友達は大事にしなさいね。",
-   "en": ""
+   "en": "You take good care[n]of your friends, okay?"
   },
   {
    "id": "talk_n_0_1:237b0",
@@ -3614,7 +3614,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "皆、元気でねー！",
-   "en": ""
+   "en": "Take care, everybody!"
   },
   {
    "id": "talk_n_0_1:23988",
@@ -3622,7 +3622,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "…[n]城の一部が崩れはじめている。",
-   "en": ""
+   "en": "...Part of the castle has begun to crumble."
   },
   {
    "id": "talk_n_0_1:23a34",
@@ -3630,7 +3630,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "…姫の限界が近いのか…",
-   "en": ""
+   "en": "...Is the Princess near her limit...?"
   },
   {
    "id": "talk_n_0_1:23ae0",
@@ -3638,7 +3638,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "姫を一度烏森に連れて行けば[n]妖力が戻るかもしれんな…",
-   "en": ""
+   "en": "If I took the Princess to Karasumori[n]just once, her power might return..."
   },
   {
    "id": "talk_n_0_1:23b8c",
@@ -3646,7 +3646,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "…準備を急がせるか…",
-   "en": ""
+   "en": "...I had better speed[n]up the preparations..."
   },
   {
    "id": "talk_n_0_1:23e80",
@@ -3654,7 +3654,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "おい。",
-   "en": ""
+   "en": "Hey."
   },
   {
    "id": "talk_n_0_1:23fd8",
@@ -3662,7 +3662,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "お前らだけか？",
-   "en": ""
+   "en": "Just you guys?"
   },
   {
    "id": "talk_n_0_1:24084",
@@ -3678,7 +3678,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "だから…[n]お前ら二人ともう一人…",
-   "en": ""
+   "en": "I mean... you two, plus one more..."
   },
   {
    "id": "talk_n_0_1:241dc",
@@ -3686,7 +3686,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "それだけか？",
-   "en": ""
+   "en": "And that's IT?"
   },
   {
    "id": "talk_n_0_1:242c0",
@@ -3702,7 +3702,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "だから、この烏森をガキ三人で[n]守ってるってのかよ！？",
-   "en": ""
+   "en": "I mean, you're tellin' me three BRATS are[n]guardin' this whole Karasumori place!?"
   },
   {
    "id": "talk_n_0_1:24418",
@@ -3710,7 +3710,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "他に強い奴とかは！？",
-   "en": ""
+   "en": "Ain't there anybody else who's strong!?"
   },
   {
    "id": "talk_n_0_1:244fc",
@@ -3718,7 +3718,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "他？",
-   "en": ""
+   "en": "Anybody else?"
   },
   {
    "id": "talk_n_0_1:245a8",
@@ -3726,7 +3726,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "マジで！？[n]何だそりゃー！！",
-   "en": ""
+   "en": "For real!? What the hell is THAT!!"
   },
   {
    "id": "talk_n_0_1:24654",
@@ -3734,7 +3734,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "こちとら殺る気で来とんじゃ！！",
-   "en": ""
+   "en": "I came all this way[n]ready to KILL, dammit!!"
   },
   {
    "id": "talk_n_0_1:24700",
@@ -3742,7 +3742,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "手ぇ抜いてんじゃねえぞ！！[n]フザけんなー！",
-   "en": ""
+   "en": "Don't you go slackin' off[n]on me!! You kiddin' me!?"
   },
   {
    "id": "talk_n_0_1:247ac",
@@ -3750,7 +3750,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "くぅー…[n]涙で前が見えねえ…",
-   "en": ""
+   "en": "Urrrgh... I can't see through these tears..."
   },
   {
    "id": "talk_n_0_1:24858",
@@ -3758,7 +3758,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "しゃーねぇ…[n]姫には時間がねぇんだ。",
-   "en": ""
+   "en": "Ahh, can't be helped... The[n]Princess ain't got time to spare."
   },
   {
    "id": "talk_n_0_1:2493c",
@@ -3766,7 +3766,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "姫？",
-   "en": ""
+   "en": "Princess?"
   },
   {
    "id": "talk_n_0_1:249e8",
@@ -3774,7 +3774,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "さっさとやるか。",
-   "en": ""
+   "en": "Let's get this over with."
   },
   {
    "id": "talk_n_0_1:24b70",
@@ -3782,7 +3782,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "本気でぶつかってこなきゃお前ら[n]一瞬で消えるぜ。",
-   "en": ""
+   "en": "If you don't come at me with all[n]you got, you'll be gone in a flash!"
   },
   {
    "id": "talk_n_0_1:24c1c",
@@ -3790,7 +3790,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "…俺が完全変化して奴と戦う。",
-   "en": ""
+   "en": "...I'll transform fully and fight him."
   },
   {
    "id": "talk_n_0_1:24d00",
@@ -3798,7 +3798,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "何言ってんだ、[n]お前そんなことしたら…",
-   "en": ""
+   "en": "What are you talkin' about?[n]If you do that, you'll..."
   },
   {
    "id": "talk_n_0_1:24dac",
@@ -3806,7 +3806,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "………。[n]お前は甘いよ…。",
-   "en": ""
+   "en": "... You're soft..."
   },
   {
    "id": "talk_n_0_1:24e90",
@@ -3822,7 +3822,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "でもお前一人にゃやらせねえ。",
-   "en": ""
+   "en": "But I ain't gonna let you do it alone."
   },
   {
    "id": "talk_n_0_1:25020",
@@ -3830,7 +3830,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "奴に攻撃入れられるのは[n]俺だけだ。",
-   "en": ""
+   "en": "I'm the only one who[n]can land a hit on him."
   },
   {
    "id": "talk_n_0_1:250cc",
@@ -3838,7 +3838,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "知るか。[n]てめぇ一人にゃやらせねぇって[n]言ったろ。[n]",
-   "en": ""
+   "en": "Who cares? I told you, I[n]ain't lettin' you do it alone."
   },
   {
    "id": "talk_n_0_1:25178",
@@ -3846,7 +3846,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "良守！[n]私たちは限くんのサポート！",
-   "en": ""
+   "en": "Yoshimori! You and I[n]are backing up Gen-kun!"
   },
   {
    "id": "talk_n_0_1:25674",
@@ -3854,7 +3854,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "ガフッ！[n]てめぇ…",
-   "en": ""
+   "en": "Gah! You bastard..."
   },
   {
    "id": "talk_n_0_1:25720",
@@ -3862,7 +3862,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "ダメだよ。[n]簡単に後ろとられちゃ。",
-   "en": ""
+   "en": "That won't do. You can't let[n]people get behind you that easy."
   },
   {
    "id": "talk_n_0_1:257cc",
@@ -3870,7 +3870,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "もっと研ぎ澄ませなきゃ…[n]この刃のように。",
-   "en": ""
+   "en": "You've gotta be sharper,[n]y'know... like this blade here."
   },
   {
    "id": "talk_n_0_1:25878",
@@ -3878,7 +3878,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "残念だったな…",
-   "en": ""
+   "en": "Aww, too bad..."
   },
   {
    "id": "talk_n_0_1:25924",
@@ -3894,7 +3894,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "志々尾ー！！",
-   "en": ""
+   "en": "Shishioooo!!"
   },
   {
    "id": "talk_n_0_1:25b3c",
@@ -3910,7 +3910,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "姫！",
-   "en": ""
+   "en": "Princess!"
   },
   {
    "id": "talk_n_0_1:25c94",
@@ -3918,7 +3918,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "姫。[n]しっかりなさってください。",
-   "en": ""
+   "en": "Princess. Please, hold on."
   },
   {
    "id": "talk_n_0_1:25d40",
@@ -3926,7 +3926,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "白…[n]本当にここが烏森なの…？",
-   "en": ""
+   "en": "Byaku... Is this truly Karasumori...?"
   },
   {
    "id": "talk_n_0_1:25dec",
@@ -3934,7 +3934,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "なんだか気持ち悪いわ…[n]変よここ…",
-   "en": ""
+   "en": "I feel rather sick... There is[n]something wrong with this place..."
   },
   {
    "id": "talk_n_0_1:25e98",
@@ -3942,7 +3942,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "（姫の状態が悪い。[n]　時間をかけすぎた…）",
-   "en": ""
+   "en": "(The Princess is in poor[n]condition. I took too long...)"
   },
   {
    "id": "talk_n_0_1:25f44",
@@ -3950,7 +3950,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "（牙銀もあれでは…）",
-   "en": ""
+   "en": "(And with Gagin in that state...)"
   },
   {
    "id": "talk_n_0_1:25ff0",
@@ -3958,7 +3958,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "止むを得ん…撤収だ。",
-   "en": ""
+   "en": "No choice, then... We withdraw."
   },
   {
    "id": "talk_n_0_1:261cc",
@@ -3966,7 +3966,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "残念だよ。[n]彼には手を貸してもいいかなと[n]思ってたんだ。[n]",
-   "en": ""
+   "en": "What a shame. I was thinking I[n]might even lend him a hand, y'know."
   },
   {
    "id": "talk_n_0_1:26278",
@@ -3974,7 +3974,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "お前、何言ってるか[n]全然わかんねーけどな、",
-   "en": ""
+   "en": "I got no clue what[n]you're talkin' about, but..."
   },
   {
    "id": "talk_n_0_1:26324",
@@ -3982,7 +3982,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "テキトーな事[n]言ってんじゃねぇ！！",
-   "en": ""
+   "en": "Don't you spout that crap!!"
   },
   {
    "id": "talk_n_0_1:263d0",
@@ -3990,7 +3990,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "じゃあな。[n]君には…少し期待している。",
-   "en": ""
+   "en": "See ya. I'm expecting a[n]little something... from you."
   },
   {
    "id": "talk_n_0_1:264b4",
@@ -3998,7 +3998,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "あ…空が…[n]黒い雲が引いていく…",
-   "en": ""
+   "en": "Ah... The sky... The black[n]clouds are pulling back..."
   },
   {
    "id": "talk_n_0_1:265b0",
@@ -4006,7 +4006,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "志々尾！[n]しっかりしろ！",
-   "en": ""
+   "en": "Shishio! Hang in there!"
   },
   {
    "id": "talk_n_0_1:26694",
@@ -4014,7 +4014,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "限君！！",
-   "en": ""
+   "en": "Gen-kun!!"
   },
   {
    "id": "talk_n_0_1:26740",
@@ -4022,7 +4022,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "おい！[n]目ぇ開け…",
-   "en": ""
+   "en": "Hey! Open your eyes..."
   },
   {
    "id": "talk_n_0_1:267ec",
@@ -4030,7 +4030,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "（変だな…[n]　色んな事を思い出す…）",
-   "en": ""
+   "en": "(Weird... All kinds of things[n]are coming back to me...)"
   },
   {
    "id": "talk_n_0_1:26898",
@@ -4038,7 +4038,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "何だ？その顔…",
-   "en": ""
+   "en": "What's with that face...?"
   },
   {
    "id": "talk_n_0_1:2697c",
@@ -4046,7 +4046,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "（まさか、俺のために[n]　泣いてんのか？）",
-   "en": ""
+   "en": "(Don't tell me... you're crying for me?)"
   },
   {
    "id": "talk_n_0_1:26a28",
@@ -4054,7 +4054,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "このまま[n]引き下がんのかよ！！",
-   "en": ""
+   "en": "You're just gonna give up like this!?"
   },
   {
    "id": "talk_n_0_1:26ad4",
@@ -4062,7 +4062,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "まだやりたい事だって[n]あんだろ！？",
-   "en": ""
+   "en": "There's still stuff you wanna do, right!?"
   },
   {
    "id": "talk_n_0_1:26bb8",
@@ -4070,7 +4070,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "…姉ちゃんに…[n]謝りたかったけど…",
-   "en": ""
+   "en": "...Wanted to say sorry... to my sister, but..."
   },
   {
    "id": "talk_n_0_1:26c64",
@@ -4078,7 +4078,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "いい、満足だ。",
-   "en": ""
+   "en": "It's fine. I'm satisfied."
   },
   {
    "id": "talk_n_0_1:26d48",
@@ -4094,7 +4094,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "（この感じ…[n]　受け入れた途端[n]　死が加速した…）[n]",
-   "en": ""
+   "en": "(This feeling... The second he accepted[n]it, death started coming faster...)"
   },
   {
    "id": "talk_n_0_1:26ed8",
@@ -4102,7 +4102,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "ダメだ！[n]受け入れんな！！",
-   "en": ""
+   "en": "No! Don't accept it!!"
   },
   {
    "id": "talk_n_0_1:26f84",
@@ -4110,7 +4110,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "お前にゃまだ借りがあんだよ！[n]目ぇ開けろ！志々尾！",
-   "en": ""
+   "en": "I still owe you, dammit![n]Open your eyes! Shishio!"
   },
   {
    "id": "talk_n_0_1:27030",
@@ -4118,7 +4118,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "（バカだな、[n]　借りなんてもう十分…）",
-   "en": ""
+   "en": "(Idiot. You've already[n]paid me back plenty...)"
   },
   {
    "id": "talk_n_0_1:270dc",
@@ -4126,7 +4126,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "待てよ、志々尾！[n]志々尾ォ！！",
-   "en": ""
+   "en": "Wait, Shishio! Shishiooo!!"
   },
   {
    "id": "talk_n_0_1:27188",
@@ -4134,7 +4134,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "（あんまり…[n]　名前呼ぶなよ。）",
-   "en": ""
+   "en": "(Don't call my name... so much.)"
   },
   {
    "id": "talk_n_0_1:27234",
@@ -4142,7 +4142,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "眠れないじゃないか…。",
-   "en": ""
+   "en": "How am I supposed to sleep..."
   },
   {
    "id": "talk_n_0_1:278c0",
@@ -4150,7 +4150,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "火黒…だな…",
-   "en": ""
+   "en": "Kaguro... right...?"
   },
   {
    "id": "talk_n_0_1:2796c",
@@ -4158,7 +4158,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "あぁそうか…[n]この格好で会うのは初めてか。[n]少しおしゃべりしようぜ。[n]",
-   "en": ""
+   "en": "Ahh, right... First time you've[n]seen me looking like this,[n]huh? Let's have a little chat."
   },
   {
    "id": "talk_n_0_1:27a50",
@@ -4166,7 +4166,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "お前としゃべる必要は…[n]ねぇ！！",
-   "en": ""
+   "en": "I got no need... to chat with you!!"
   },
   {
    "id": "talk_n_0_1:27afc",
@@ -4174,7 +4174,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "えー、だってさぁ…[n]お友達の弔い合戦の[n]つもりなんだろ？[n]",
-   "en": ""
+   "en": "Aww, but y'know... you're here to[n]avenge your little friend, aren't you?"
   },
   {
    "id": "talk_n_0_1:27ba8",
@@ -4182,7 +4182,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "志々尾くんだっけ？[n]語ってあげたら？[n]彼のこと。[n]",
-   "en": ""
+   "en": "Shishio-kun, was it? Why[n]don't you tell me about him?"
   },
   {
    "id": "talk_n_0_1:27c54",
@@ -4190,7 +4190,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "火黒ォォ！！",
-   "en": ""
+   "en": "Kagurooo!!"
   },
   {
    "id": "talk_n_0_1:27e94",
@@ -4198,7 +4198,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "分かる。[n]今、俺はここで負ける。",
-   "en": ""
+   "en": "I can tell. I'm going to[n]lose, right here and now."
   },
   {
    "id": "talk_n_0_1:27f40",
@@ -4206,7 +4206,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "何故だ？[n]何故俺が、[n]こんな不自由な奴らに負ける？[n]",
-   "en": ""
+   "en": "Why? Why would I lose to[n]people as unfree as these?"
   },
   {
    "id": "talk_n_0_1:27fec",
@@ -4214,7 +4214,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "お前らの持ち物なんて、[n]俺がかつて否定し、[n]捨てたものばかりじゃないか。[n]",
-   "en": ""
+   "en": "Everything you people have[n]is just stuff I rejected and[n]threw away long ago, isn't it?"
   },
   {
    "id": "talk_n_0_1:28098",
@@ -4230,7 +4230,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "だからか？[n]俺には、何もないからか？",
-   "en": ""
+   "en": "Is that why? Because I've got nothing?"
   },
   {
    "id": "talk_n_0_1:281f0",
@@ -4238,7 +4238,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "分からねぇ…",
-   "en": ""
+   "en": "I don't get it..."
   },
   {
    "id": "talk_n_0_1:2829c",
@@ -4246,7 +4246,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "ただ、[n]今よみがえるこの感覚は…",
-   "en": ""
+   "en": "It's just, this feeling[n]coming back to me now..."
   },
   {
    "id": "talk_n_0_1:28348",
@@ -4254,7 +4254,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "この体が今より無駄に熱を[n]持ってたあの頃、",
-   "en": ""
+   "en": "Back when this body held so much[n]more useless heat than it does now..."
   },
   {
    "id": "talk_n_0_1:283f4",
@@ -4262,7 +4262,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "一番確かだと思っていた[n]ものに似ている。[n]刀で人を斬る刹那の感覚…[n]",
-   "en": ""
+   "en": "...it's like the thing I was surest[n]of. The feel of that instant when[n]my sword cut someone down..."
   },
   {
    "id": "talk_n_0_1:284a0",
@@ -4270,7 +4270,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "…俺は、あのヒリヒリした時間が[n]ずっと続けばいいと思っていた。",
-   "en": ""
+   "en": "...I wanted those raw, stinging[n]moments to go on forever."
   },
   {
    "id": "talk_n_0_1:2854c",
@@ -4278,7 +4278,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "なのに",
-   "en": ""
+   "en": "And yet..."
   },
   {
    "id": "talk_n_0_1:285f8",
@@ -4286,7 +4286,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "やっと手に入れた永い時間は[n]求めたものと何か違った。",
-   "en": ""
+   "en": "...when I finally got all that time, it[n]wasn't quite what I'd been after."
   },
   {
    "id": "talk_n_0_1:286a4",
@@ -4294,7 +4294,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "そうだ。[n]ようやく思い出せた。",
-   "en": ""
+   "en": "That's right. I finally remember."
   },
   {
    "id": "talk_n_0_1:28750",
@@ -4302,7 +4302,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "この感じだ。",
-   "en": ""
+   "en": "This is the feeling."
   },
   {
    "id": "talk_n_0_1:288b4",
@@ -4310,7 +4310,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "あら。",
-   "en": ""
+   "en": "Oh, my."
   },
   {
    "id": "talk_n_0_1:28960",
@@ -4318,7 +4318,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "あの坊や、私が預けた力[n]使い切っちゃったわ。",
-   "en": ""
+   "en": "That boy has gone and used[n]up all the power I left with him."
   },
   {
    "id": "talk_n_0_1:28a0c",
@@ -4326,7 +4326,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "あー、[n]寿命縮んじゃったわー…",
-   "en": ""
+   "en": "Ahh, and there goes[n]some more of my life..."
   },
   {
    "id": "talk_n_0_1:28ab8",
@@ -4334,7 +4334,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "姫…[n]あれからずっと…[n]考えてはいたんですが…[n]",
-   "en": ""
+   "en": "Princess... Ever since then...[n]I have been thinking..."
   },
   {
    "id": "talk_n_0_1:28b64",
@@ -4342,7 +4342,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "ようやく分かりました。[n]なぜ妖になりきれなかったか…",
-   "en": ""
+   "en": "At last, I understand why I could[n]never fully become an ayakashi..."
   },
   {
    "id": "talk_n_0_1:28c10",
@@ -4350,7 +4350,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "自分が何を求めていたのか…",
-   "en": ""
+   "en": "And what it was that I was seeking..."
   },
   {
    "id": "talk_n_0_1:28cbc",
@@ -4358,7 +4358,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "私は…[n]人になりたかったんですね。",
-   "en": ""
+   "en": "I... wanted to become human."
   },
   {
    "id": "talk_n_0_1:28d68",
@@ -4366,7 +4366,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "馬鹿ですね。[n]人間らしい人間を見ると[n]心がザワつくのは、[n]",
-   "en": ""
+   "en": "How foolish of me. Whenever[n]I saw a human who was truly[n]human, my heart would stir..."
   },
   {
    "id": "talk_n_0_1:28e14",
@@ -4374,7 +4374,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "不快感からくるものかと[n]思っていたんです。",
-   "en": ""
+   "en": "...and I had always believed[n]it was out of disgust."
   },
   {
    "id": "talk_n_0_1:28ec0",
@@ -4382,7 +4382,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "たぶん私には…",
-   "en": ""
+   "en": "Perhaps, to me..."
   },
   {
    "id": "talk_n_0_1:28f6c",
@@ -4390,7 +4390,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "彼らがまぶしく遠かった…[n]もしかしたらあなたよりも…",
-   "en": ""
+   "en": "...they were dazzling, and far away...[n]Perhaps even more so than you..."
   },
   {
    "id": "talk_n_0_1:29018",
@@ -4398,7 +4398,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "烏森…献上できませんでした。[n]申し訳ありません…",
-   "en": ""
+   "en": "I was unable to present Karasumori[n]to you. I am deeply sorry..."
   },
   {
    "id": "talk_n_0_1:290c4",
@@ -4406,7 +4406,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "馬鹿ね…[n]私はわがままを言うのが[n]好きなだけよ…[n]",
-   "en": ""
+   "en": "You fool... I simply like[n]making selfish demands..."
   },
   {
    "id": "talk_n_0_1:29170",
@@ -4414,7 +4414,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "人間て…[n]本当にお馬鹿さん…",
-   "en": ""
+   "en": "Humans... really are such fools..."
   },
   {
    "id": "talk_n_0_1:2921c",
@@ -4422,7 +4422,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "はい。",
-   "en": ""
+   "en": "Yes."
   },
   {
    "id": "talk_n_0_1:293f0",
@@ -4430,7 +4430,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "良守はどこじゃ…",
-   "en": ""
+   "en": "Where is that Yoshimori..."
   },
   {
    "id": "talk_n_0_1:2949c",
@@ -4438,7 +4438,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "いた！[n]２人とも一緒だ！",
-   "en": ""
+   "en": "There! They're both together!"
   },
   {
    "id": "talk_n_0_1:29548",
@@ -4446,7 +4446,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "よし！[n]２人を助け出して脱出じゃ！！",
-   "en": ""
+   "en": "Good! We rescue the pair of them,[n]and then we make our escape!!"
   },
   {
    "id": "talk_n_0_1:29614",
@@ -4454,7 +4454,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "城が消えて…辺りが…[n]黄金色に変わっていく…[n]これは…[n]",
-   "en": ""
+   "en": "The castle's vanishing... and[n]everything's... turning to gold... Is this..."
   },
   {
    "id": "talk_n_0_1:296c0",
@@ -4462,7 +4462,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "すすき野原…",
-   "en": ""
+   "en": "A field of silver grass..."
   },
   {
    "id": "talk_n_0_1:2976c",
@@ -4470,7 +4470,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "狐の最後っ屁[n]といったところじゃろ。",
-   "en": ""
+   "en": "The fox's parting fart, I'd wager."
   },
   {
    "id": "talk_n_0_1:29818",
@@ -4478,7 +4478,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "黒芒の化け狐か…[n]これでまた１つ、[n]力を持つ土地と主が消える…[n]",
-   "en": ""
+   "en": "The fox spirit of Kurosusuki,[n]hm... So one more land of power[n]vanishes, along with its master..."
   },
   {
    "id": "talk_n_0_1:298c4",
@@ -4486,7 +4486,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "いずれは烏森も…",
-   "en": ""
+   "en": "One day, Karasumori too..."
   },
   {
    "id": "talk_n_0_1:29990",
@@ -4494,7 +4494,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "全滅する前に抜け道まで[n]たどりつけるか…",
-   "en": ""
+   "en": "I wonder if we can reach the[n]passage before it all collapses..."
   },
   {
    "id": "talk_n_0_1:29a3c",
@@ -4502,7 +4502,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "他にここから[n]近い出口はないか…",
-   "en": ""
+   "en": "Is there no other exit closer to here...?"
   },
   {
    "id": "talk_n_0_1:29ae8",
@@ -4510,7 +4510,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "いや、[n]元来た所に戻るべきじゃろ。",
-   "en": ""
+   "en": "No. We ought to go[n]back the way we came."
   },
   {
    "id": "talk_n_0_1:29b94",
@@ -4518,7 +4518,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "しかし、急がないと…",
-   "en": ""
+   "en": "But if we don't hurry..."
   },
   {
    "id": "talk_n_0_1:29c40",
@@ -4526,7 +4526,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "この抜け道は[n]結界師が作ったもの。",
-   "en": ""
+   "en": "That passage was made by a kekkaishi."
   },
   {
    "id": "talk_n_0_1:29cec",
@@ -4534,7 +4534,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "つながっているだけで[n]あの異界とは別物。[n]崩壊の影響も受けづらい。[n]",
-   "en": ""
+   "en": "It is joined to that other world,[n]but it is a separate thing. The[n]collapse will hardly touch it."
   },
   {
    "id": "talk_n_0_1:29d98",
@@ -4542,7 +4542,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "しかも…強力な術者が[n]そばに待機しとる。[n]どれ、わしも手を貸そうか。[n]",
-   "en": ""
+   "en": "What's more... a powerful caster[n]stands ready beside it. Now then,[n]I suppose I'll lend a hand as well."
   },
   {
    "id": "talk_n_0_1:29e44",
@@ -4550,7 +4550,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "正守…[n]お前は破壊する術（すべ）[n]ばかりに魅入られすぎとる。[n]",
-   "en": ""
+   "en": "Masamori... You are far too[n]bewitched by the arts of destruction."
   },
   {
    "id": "talk_n_0_1:29ef0",
@@ -4558,7 +4558,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "結界術は、つなぎ創る力[n]でもあるんじゃぞ。",
-   "en": ""
+   "en": "Mark my words, kekkaijutsu is also[n]a power that joins and creates!"
   },
   {
    "id": "talk_n_0_1:2a09c",
@@ -4566,7 +4566,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "良守！[n]目を覚まさんかい！",
-   "en": ""
+   "en": "Yoshimori! Wake up, you hear me!?"
   },
   {
    "id": "talk_n_0_1:2a148",
@@ -4574,7 +4574,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "ん、うーん…",
-   "en": ""
+   "en": "Mm, nngh..."
   },
   {
    "id": "talk_n_0_1:2a1f4",
@@ -4582,7 +4582,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "うおっ繁じぃ！？[n]何でここに！？兄貴まで。[n]ていうかここどこ！？[n]",
-   "en": ""
+   "en": "Whoa, Gramps!? What are you[n]doing here!? And my brother,[n]too! Wait, where are we!?"
   },
   {
    "id": "talk_n_0_1:2a2a0",
@@ -4590,7 +4590,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "全く、心配かけおって…",
-   "en": ""
+   "en": "Good grief, making us worry like that..."
   },
   {
    "id": "talk_n_0_1:2a34c",
@@ -4598,7 +4598,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "時音は！？[n]火黒は！？",
-   "en": ""
+   "en": "Where's Tokine!? Where's Kaguro!?"
   },
   {
    "id": "talk_n_0_1:2a3f8",
@@ -4606,7 +4606,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "あたしは平気よ。[n]火黒は…消えた。[n]消しとんじゃった。[n]",
-   "en": ""
+   "en": "I'm fine. And Kaguro... is gone.[n]He was blown away to nothing."
   },
   {
    "id": "talk_n_0_1:2a4a4",
@@ -4614,7 +4614,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "そっか。",
-   "en": ""
+   "en": "Oh... Okay."
   },
   {
    "id": "talk_n_0_1:2a550",
@@ -4622,7 +4622,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "…良守、[n]なんで一人で戦おうとするの？",
-   "en": ""
+   "en": "...Yoshimori, why do you[n]always try to fight alone?"
   },
   {
    "id": "talk_n_0_1:2a5fc",
@@ -4630,7 +4630,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "俺、自分のことは[n]あきらめつくんだ。",
-   "en": ""
+   "en": "When it's just me, I can live with it."
   },
   {
    "id": "talk_n_0_1:2a6a8",
@@ -4638,7 +4638,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "でも、周りで誰かが傷ついて、[n]何もできなくて[n]後悔するのだけは…[n]",
-   "en": ""
+   "en": "But when somebody near me[n]gets hurt, and I can't do a[n]thing, and I'm left regretting it..."
   },
   {
    "id": "talk_n_0_1:2a754",
@@ -4646,7 +4646,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "もう本当に…",
-   "en": ""
+   "en": "That, I really..."
   },
   {
    "id": "talk_n_0_1:2a800",
@@ -4654,7 +4654,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "本当に嫌なんだ。",
-   "en": ""
+   "en": "I really can't stand."
   },
   {
    "id": "talk_n_0_1:2a8e4",
@@ -4670,7 +4670,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "あんた、まだ大事なことが[n]分かってない。",
-   "en": ""
+   "en": "You still don't understand[n]the most important thing."
   },
   {
    "id": "talk_n_0_1:2aaa4",
@@ -4678,7 +4678,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "限くんのことで、あんたが[n]傷ついたのと同じように…",
-   "en": ""
+   "en": "Just like you were hurt by[n]what happened to Gen-kun..."
   },
   {
    "id": "talk_n_0_1:2ab50",
@@ -4686,7 +4686,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "あんたが傷つくことで[n]傷つく人もいるのよ。",
-   "en": ""
+   "en": "...there are people who get[n]hurt when you get hurt."
   },
   {
    "id": "talk_n_0_1:2abfc",
@@ -4694,7 +4694,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "もっと…[n]自分を大事にして…！",
-   "en": ""
+   "en": "Please... take better care of yourself...!"
   },
   {
    "id": "talk_n_0_1:2aca8",
@@ -4702,7 +4702,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "ごめん…",
-   "en": ""
+   "en": "I'm sorry..."
   },
   {
    "id": "talk_n_0_1:2ad54",
@@ -4710,7 +4710,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "…でも[n]終わったわ。全部終わった。",
-   "en": ""
+   "en": "...But it's over. It's all over now."
   },
   {
    "id": "talk_n_0_1:2ae00",
@@ -4718,7 +4718,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "志々尾に借り、返せたかな？",
-   "en": ""
+   "en": "You think I paid Shishio[n]back what I owed him?"
   },
   {
    "id": "talk_n_0_1:2aee4",
@@ -4726,7 +4726,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "そうね…[n]きっと返せたんじゃないかな。",
-   "en": ""
+   "en": "Yes... I'm sure you did."
   },
   {
    "id": "talk_n_0_1:2af90",
@@ -4734,7 +4734,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "時音…",
-   "en": ""
+   "en": "Tokine..."
   },
   {
    "id": "talk_n_0_1:2b03c",
@@ -4742,7 +4742,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "ん？",
-   "en": ""
+   "en": "Hm?"
   },
   {
    "id": "talk_n_0_1:2b120",
@@ -4750,7 +4750,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "ありがとう。",
-   "en": ""
+   "en": "Thank you."
   },
   {
    "id": "talk_n_0_1:2befc",
@@ -4758,7 +4758,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "中等部には[n]どうやって[n]入るんだい？",
-   "en": ""
+   "en": "And how do[n]we get into the[n]middle school, hm?"
   },
   {
    "id": "talk_n_0_1:2bfe4",
@@ -4766,7 +4766,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "入れそうな[n]窓があるはず。",
-   "en": ""
+   "en": "There's gotta be[n]a window we can[n]get in through."
   },
   {
    "id": "talk_n_0_1:2c114",
@@ -4774,7 +4774,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "まずは[n]中等部の中に[n]進むか。",
-   "en": ""
+   "en": "First, let's[n]head into the[n]middle school."
   },
   {
    "id": "talk_n_0_1:2c2c4",
@@ -4782,7 +4782,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "１階の奥に[n]プールに行くた[n]めの入口があっ[n]たはずだ。",
-   "en": ""
+   "en": "There should be[n]a way to the pool[n]at the far end[n]of the 1st floor."
   },
   {
    "id": "talk_n_0_1:2c3f4",
@@ -4790,7 +4790,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "このまま一気に[n]屋上まで上るよ！",
-   "en": ""
+   "en": "Now we go[n]straight up[n]to the roof!"
   },
   {
    "id": "talk_n_0_1:2c5cc",
@@ -4798,7 +4798,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "どこから林に[n]行くんだい？",
-   "en": ""
+   "en": "And how do[n]we get to the[n]woods, hm?"
   },
   {
    "id": "talk_n_0_1:2c6b4",
@@ -4806,7 +4806,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "確か１階の奥か[n]ら出られたよう[n]な…",
-   "en": ""
+   "en": "Pretty sure we[n]can get out from[n]the far end of[n]the 1st floor..."
   },
   {
    "id": "talk_n_0_1:2c844",
@@ -4814,7 +4814,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "プールの手前か[n]らグラウンドに[n]行けるはずだ。",
-   "en": ""
+   "en": "We should be[n]able to reach the[n]field from just[n]before the pool."
   },
   {
    "id": "talk_n_0_1:2c974",
@@ -4822,7 +4822,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "さっさと[n]プール手前から[n]グラウンドに出[n]な！",
-   "en": ""
+   "en": "Hurry up and[n]get out to the[n]field from just[n]before the pool!"
   },
   {
    "id": "talk_n_0_1:2cb4c",
@@ -4830,7 +4830,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "どうやって[n]高等部の校舎に[n]入るんだい？",
-   "en": ""
+   "en": "And how do[n]we get into[n]the high school[n]building, hm?"
   },
   {
    "id": "talk_n_0_1:2cc34",
@@ -4838,7 +4838,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "とりあえず、[n]開いている窓を[n]探そう！",
-   "en": ""
+   "en": "For now, let's[n]look for an[n]open window!"
   },
   {
    "id": "talk_n_0_1:2cd64",
@@ -4846,7 +4846,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "まずは[n]高等部の中に[n]入ろう。",
-   "en": ""
+   "en": "First, let's get[n]ourselves inside[n]the high school."
   },
   {
    "id": "talk_n_0_1:2cf5c",
@@ -4854,7 +4854,7 @@
    "in": "0_1",
    "box": "bubble",
    "jp": "まずはどっちに[n]向かおうか？",
-   "en": ""
+   "en": "Well now,[n]which way shall[n]we go first?"
   },
   {
    "id": "talk_n_0_1:2d044",
@@ -4862,7 +4862,7 @@
    "in": "0_1",
    "box": "bubble",
    "jp": "中等部だな。",
-   "en": ""
+   "en": "The middle school."
   },
   {
    "id": "talk_n_0_1:2d12c",
@@ -4870,7 +4870,7 @@
    "in": "0_1",
    "box": "bubble",
    "jp": "入り口は[n]どっちだい？",
-   "en": ""
+   "en": "And which way[n]is the entrance?"
   },
   {
    "id": "talk_n_0_1:2d214",
@@ -4878,7 +4878,7 @@
    "in": "0_1",
    "box": "bubble",
    "jp": "つきあたりに[n]あるはずだ。",
-   "en": ""
+   "en": "Should be at[n]the very end."
   },
   {
    "id": "talk_n_0_1:2d344",
@@ -4886,7 +4886,7 @@
    "in": "0_1",
    "box": "bubble",
    "jp": "こっちは[n]逆方向だな。",
-   "en": ""
+   "en": "This is the[n]wrong way."
   },
   {
    "id": "talk_n_0_1:2d740",
@@ -4894,7 +4894,7 @@
    "in": "0_1 1_1 2_1",
    "box": "story",
    "jp": "良守。[n]まずはここから[n]準備運動といこうじゃないか。[n]",
-   "en": ""
+   "en": "Well now, Yoshimori. Let's start with[n]a little warm-up right here, shall we?"
   },
   {
    "id": "talk_n_0_1:2d7ec",
@@ -4902,7 +4902,7 @@
    "in": "0_1 1_1 2_1",
    "box": "story",
    "jp": "そうだな。",
-   "en": ""
+   "en": "Yeah, let's do it."
   },
   {
    "id": "talk_n_0_1:2d898",
@@ -4910,7 +4910,7 @@
    "in": "0_1 1_1 2_1",
    "box": "story",
    "jp": "ハニー。[n]何かアイテムが[n]落ちてるかも知れないぜ。[n]",
-   "en": ""
+   "en": "Honey, there might be[n]some items lyin' around."
   },
   {
    "id": "talk_n_0_1:2d944",
@@ -4918,7 +4918,7 @@
    "in": "0_1 1_1 2_1",
    "box": "story",
    "jp": "見逃さないようにしないとね。",
-   "en": ""
+   "en": "We'd better make sure we don't miss any."
   },
   {
    "id": "talk_n_0_1:2d9f0",
@@ -4926,7 +4926,7 @@
    "in": "0_1 1_1 2_1",
    "box": "story",
    "jp": "よし、全部取るぞ！",
-   "en": ""
+   "en": "All right, I'm gonna grab 'em all!"
   },
   {
    "id": "talk_n_0_1:2da9c",
@@ -4934,7 +4934,7 @@
    "in": "0_1 1_1 2_1",
    "box": "story",
    "jp": "能力強化アイテムを取ると、[n]上画面で名前を教えるからね。",
-   "en": ""
+   "en": "Pick up a power-up item, and I'll[n]tell you its name on the top screen."
   },
   {
    "id": "talk_n_0_1:2db48",
@@ -4942,7 +4942,7 @@
    "in": "0_1 1_1 2_1",
    "box": "story",
    "jp": "せっかちさんは気をつけてね。",
-   "en": ""
+   "en": "So no rushing ahead, Mr. Impatient."
   },
   {
    "id": "talk_n_0_1:2dbf4",
@@ -4950,7 +4950,7 @@
    "in": "0_1 1_1 2_1",
    "box": "story",
    "jp": "なんだとー？！",
-   "en": ""
+   "en": "What was that!?"
   },
   {
    "id": "talk_n_0_1:2dcd8",
@@ -4958,7 +4958,7 @@
    "in": "0_1 1_1 2_1",
    "box": "story",
    "jp": "ほらほら…[n]あまり熱くなるんじゃないよ。",
-   "en": ""
+   "en": "Now, now... Don't go getting all worked up."
   },
   {
    "id": "talk_n_0_1:2ddbc",
@@ -4966,7 +4966,7 @@
    "in": "0_1 1_1 2_1",
    "box": "story",
    "jp": "あぶなくなったらＬボタン[n]（左利き設定ならＲボタン）[n]を押すんだよ。[n]",
-   "en": ""
+   "en": "If you're in trouble, press the[n]L Button (or the R Button if[n]you're set to left-handed)."
   },
   {
    "id": "talk_n_0_1:2de68",
@@ -4974,7 +4974,7 @@
    "in": "0_1 1_1 2_1",
    "box": "story",
    "jp": "棒結界（ぼうけっかい）で[n]妖の動きを止められるからねぇ。",
-   "en": ""
+   "en": "The Pole Kekkai will stop an[n]ayakashi in its tracks, you see."
   },
   {
    "id": "talk_n_0_1:2df14",
@@ -4982,7 +4982,7 @@
    "in": "0_1 1_1 2_1",
    "box": "story",
    "jp": "ただし、[n]いつでも使えるわけじゃないから",
-   "en": ""
+   "en": "Thing is, you can't use it just any time..."
   },
   {
    "id": "talk_n_0_1:2dfc0",
@@ -4990,7 +4990,7 @@
    "in": "0_1 1_1 2_1",
    "box": "story",
    "jp": "使いどころには注意してくれよ。",
-   "en": ""
+   "en": "...so watch where you spend it, yeah?"
   },
   {
    "id": "talk_n_0_1:2e3e0",
@@ -4998,7 +4998,7 @@
    "in": "0_1 1_1 2_1",
    "box": "story",
    "jp": "よし。上空にあるアイテムを[n]取ってみな。",
-   "en": ""
+   "en": "All right. Try and get[n]that item up in the air."
   },
   {
    "id": "talk_n_0_1:2e48c",
@@ -5006,7 +5006,7 @@
    "in": "0_1 1_1 2_1",
    "box": "story",
    "jp": "よーし！望むところだ。",
-   "en": ""
+   "en": "All right! Bring it on!"
   },
   {
    "id": "talk_n_0_1:2e538",
@@ -5014,7 +5014,7 @@
    "in": "0_1 1_1 2_1",
    "box": "story",
    "jp": "結界をうまく使うんだぜ。",
-   "en": ""
+   "en": "Make good use of your kekkai, now."
   },
   {
    "id": "talk_n_0_1:2e5e4",
@@ -5022,7 +5022,7 @@
    "in": "0_1 1_1 2_1",
    "box": "story",
    "jp": "うまく使う？",
-   "en": ""
+   "en": "Good use?"
   },
   {
    "id": "talk_n_0_1:2e690",
@@ -5030,7 +5030,7 @@
    "in": "0_1 1_1 2_1",
    "box": "story",
    "jp": "とにかく空中に出してみれば？",
-   "en": ""
+   "en": "Why don't you just try[n]putting one up in midair?"
   },
   {
    "id": "talk_n_0_1:2e900",
@@ -5038,7 +5038,7 @@
    "in": "0_1 1_1 2_1",
    "box": "story",
    "jp": "今から来るやつらを[n]うまくやっつけな。",
-   "en": ""
+   "en": "There's a bunch coming. Give[n]them a proper beating, will you?"
   },
   {
    "id": "talk_n_0_1:2e9ac",
@@ -5046,7 +5046,7 @@
    "in": "0_1 1_1 2_1",
    "box": "story",
    "jp": "ずいぶん簡単だな。[n]一発でやってやる。",
-   "en": ""
+   "en": "That's way too easy.[n]I'll get 'em in one shot."
   },
   {
    "id": "talk_n_0_1:2ea58",
@@ -5054,7 +5054,7 @@
    "in": "0_1 1_1 2_1",
    "box": "story",
    "jp": "タッチペンで[n]長くタッチするんだぜ。",
-   "en": ""
+   "en": "Touch and hold with the stylus, got it?"
   },
   {
    "id": "talk_n_0_1:2eb04",
@@ -5062,7 +5062,7 @@
    "in": "0_1 1_1 2_1",
    "box": "story",
    "jp": "タイミングが大事ね。",
-   "en": ""
+   "en": "Timing is what matters."
   },
   {
    "id": "talk_n_0_1:2ed90",
@@ -5070,7 +5070,7 @@
    "in": "0_1 1_1 2_1",
    "box": "story",
    "jp": "どうやら囲まれたようだよ！[n]うまく切り抜けな。",
-   "en": ""
+   "en": "Looks like they've got you surrounded![n]Find a way out of it, will you?"
   },
   {
    "id": "talk_n_0_1:2ee3c",
@@ -5078,7 +5078,7 @@
    "in": "0_1 1_1 2_1",
    "box": "story",
    "jp": "大丈夫だ。[n]あれがあるからな。",
-   "en": ""
+   "en": "No problem. I've got that move."
   },
   {
    "id": "talk_n_0_1:2eee8",
@@ -5086,7 +5086,7 @@
    "in": "0_1 1_1 2_1",
    "box": "story",
    "jp": "ヨッシー。できるのかい？",
-   "en": ""
+   "en": "Can you pull it off, Yosshi?"
   },
   {
    "id": "talk_n_0_1:2ef94",
@@ -5094,7 +5094,7 @@
    "in": "0_1 1_1 2_1",
    "box": "story",
    "jp": "できるんじゃない？[n]自分にタッチするだけだから。",
-   "en": ""
+   "en": "I should think so. All he has to[n]do is tap his own character."
   },
   {
    "id": "talk_n_0_1:2f210",
@@ -5102,7 +5102,7 @@
    "in": "0_1 1_1 2_1",
    "box": "story",
    "jp": "ずいぶんうるさいねぇ。[n]向こうのアイテムは取れるかい？",
-   "en": ""
+   "en": "My, what a racket. Can you[n]get to that item over there?"
   },
   {
    "id": "talk_n_0_1:2f2bc",
@@ -5110,7 +5110,7 @@
    "in": "0_1 1_1 2_1",
    "box": "story",
    "jp": "突っ走るんだろ？",
-   "en": ""
+   "en": "I just charge right through, right?"
   },
   {
    "id": "talk_n_0_1:2f368",
@@ -5118,7 +5118,7 @@
    "in": "0_1 1_1 2_1",
    "box": "story",
    "jp": "バカ！結界よ！[n]あれぐらいは結界で[n]止められるでしょ！？[n]",
-   "en": ""
+   "en": "Idiot! Use a kekkai! You can[n]stop something like that[n]with a kekkai, can't you!?"
   },
   {
    "id": "talk_n_0_1:2f414",
@@ -5126,7 +5126,7 @@
    "in": "0_1 1_1 2_1",
    "box": "story",
    "jp": "ヨッシー…",
-   "en": ""
+   "en": "Yosshi..."
   },
   {
    "id": "talk_n_0_1:2f630",
@@ -5134,7 +5134,7 @@
    "in": "0_1 1_1 2_1",
    "box": "story",
    "jp": "良守、校舎から出たよ！[n]校舎前へ向かってるみたいだね。",
-   "en": ""
+   "en": "Yoshimori, it's left the building! Seems to[n]be heading for the front of the school."
   },
   {
    "id": "talk_n_0_1:2f6dc",
@@ -5142,7 +5142,7 @@
    "in": "0_1 1_1 2_1",
    "box": "story",
    "jp": "確か２階の突き当たりから[n]校舎前に出られたはずだ！",
-   "en": ""
+   "en": "I'm pretty sure we can get[n]to the front of the school[n]from the end of the 2nd floor!"
   },
   {
    "id": "talk_n_0_1:2f930",
@@ -5150,7 +5150,7 @@
    "in": "0_1 1_1 2_1",
    "box": "story",
    "jp": "おや、イベントアイコンだよ。[n]そいつを取るとイベントが[n]発生するからね。[n]",
-   "en": ""
+   "en": "Oh my, an Event Icon. Pick that[n]up, and an event will start."
   },
   {
    "id": "talk_n_0_1:2f9dc",
@@ -5158,7 +5158,7 @@
    "in": "0_1 1_1 2_1",
    "box": "story",
    "jp": "そうなのか。",
-   "en": ""
+   "en": "Oh, is that how it works?"
   },
   {
    "id": "talk_n_0_1:2fa88",
@@ -5166,7 +5166,7 @@
    "in": "0_1 1_1 2_1",
    "box": "story",
    "jp": "重要な情報だから[n]見つけたらちゃんと[n]すぐに取るんだぜ。[n]",
-   "en": ""
+   "en": "It's important info, so when you find[n]one, be sure to grab it right away."
   },
   {
    "id": "talk_n_0_1:2fb34",
@@ -5174,7 +5174,7 @@
    "in": "0_1 1_1 2_1",
    "box": "story",
    "jp": "なるほどね。[n]わかった。",
-   "en": ""
+   "en": "That makes sense. Understood."
   },
   {
    "id": "talk_n_0_1:2fdd0",
@@ -5182,7 +5182,7 @@
    "in": "0_1 1_1 2_1",
    "box": "story",
    "jp": "なんだこりゃ！？[n]通れないじゃないか！",
-   "en": ""
+   "en": "What the heck is this!?[n]We can't get through!"
   },
   {
    "id": "talk_n_0_1:2feb4",
@@ -5190,7 +5190,7 @@
    "in": "0_1 1_1 2_1",
    "box": "story",
    "jp": "妖の仕業(しわざ）[n]みたいだねぇ。",
-   "en": ""
+   "en": "Looks like the work of[n]an ayakashi, I'd say."
   },
   {
    "id": "talk_n_0_1:2ff98",
@@ -5198,7 +5198,7 @@
    "in": "0_1 1_1 2_1",
    "box": "story",
    "jp": "４階の突き当たりの教室から、[n]強い妖の匂いがするよ。",
-   "en": ""
+   "en": "I smell a strong ayakashi from the[n]classroom at the end of the 4th floor."
   },
   {
    "id": "talk_n_0_1:3007c",
@@ -5206,7 +5206,7 @@
    "in": "0_1 1_1 2_1",
    "box": "story",
    "jp": "さっそく行きましょ！",
-   "en": ""
+   "en": "Let's get going, then!"
   },
   {
    "id": "talk_n_0_1:30160",
@@ -5214,7 +5214,7 @@
    "in": "0_1 1_1 2_1",
    "box": "story",
    "jp": "おおっと。その前に。[n]少なくともこの校舎の[n]廊下にいるやつら…[n]",
-   "en": ""
+   "en": "Whoa there. Before that, at the very[n]least, the ones in this building's hallways..."
   },
   {
    "id": "talk_n_0_1:30244",
@@ -5222,7 +5222,7 @@
    "in": "0_1 1_1 2_1",
    "box": "story",
    "jp": "邪魔だねぇ。[n]きっと上のやつと戦っている時に[n]なだれ込んでくるよ…。[n]",
-   "en": ""
+   "en": "They're in the way, all right.[n]They'll come pouring in while[n]you're fighting the one upstairs..."
   },
   {
    "id": "talk_n_0_1:30328",
@@ -5230,7 +5230,7 @@
    "in": "0_1 1_1 2_1",
    "box": "story",
    "jp": "じゃあ廊下のやつらは[n]片付けておくか。",
-   "en": ""
+   "en": "Then let's clean up the[n]ones in the hallways first."
   },
   {
    "id": "talk_n_0_1:30648",
@@ -5238,7 +5238,7 @@
    "in": "0_1 1_1 2_1",
    "box": "story",
    "jp": "よし。で、次は…と。",
-   "en": ""
+   "en": "All right. So, next up is... uh..."
   },
   {
    "id": "talk_n_0_1:306f4",
@@ -5246,7 +5246,7 @@
    "in": "0_1 1_1 2_1",
    "box": "story",
    "jp": "校舎から出てったやつを[n]追いかけるんだろ？",
-   "en": ""
+   "en": "We're chasing the one that[n]left the building, aren't we?"
   },
   {
    "id": "talk_n_0_1:307d8",
@@ -5254,7 +5254,7 @@
    "in": "0_1 1_1 2_1",
    "box": "story",
    "jp": "そうだった。[n]行くぞ斑尾（まだらお）！",
-   "en": ""
+   "en": "Oh, right. Let's go, Madarao!"
   },
   {
    "id": "talk_n_0_1:30884",
@@ -5262,7 +5262,7 @@
    "in": "0_1 1_1 2_1",
    "box": "story",
    "jp": "２階の突き当たりから校舎前へ。[n]行くわよ白尾！",
-   "en": ""
+   "en": "From the end of the 2nd floor to the[n]front of the school. Let's go, Hakubi!"
   },
   {
    "id": "talk_n_0_1:30930",
@@ -5270,7 +5270,7 @@
    "in": "0_1 1_1 2_1",
    "box": "story",
    "jp": "ＯＫ。ハニー。",
-   "en": ""
+   "en": "Okay, Honey."
   },
   {
    "id": "talk_n_0_1:30bc0",
@@ -5278,7 +5278,7 @@
    "in": "0_1 1_1 2_1",
    "box": "story",
    "jp": "滅！滅！！[n]あれ？[n]壊れない。[n]",
-   "en": ""
+   "en": "Metsu! Metsu!! Huh? It won't break."
   },
   {
    "id": "talk_n_0_1:30c6c",
@@ -5286,7 +5286,7 @@
    "in": "0_1 1_1 2_1",
    "box": "story",
    "jp": "すごく硬い…。",
-   "en": ""
+   "en": "It's incredibly hard..."
   },
   {
    "id": "talk_n_0_1:30d18",
@@ -5294,7 +5294,7 @@
    "in": "0_1 1_1 2_1",
    "box": "story",
    "jp": "ハニー、そいつはちょっと[n]ハニーじゃ無理なようだ…。",
-   "en": ""
+   "en": "Honey, I'm afraid that[n]one's a bit much for you..."
   },
   {
    "id": "talk_n_0_1:30dc4",
@@ -5302,7 +5302,7 @@
    "in": "0_1 1_1 2_1",
    "box": "story",
    "jp": "俺の出番だな？！",
-   "en": ""
+   "en": "So it's my turn, huh!?"
   },
   {
    "id": "talk_n_0_1:30e70",
@@ -5310,7 +5310,7 @@
    "in": "0_1 1_1 2_1",
    "box": "story",
    "jp": "ずいぶん嬉しそうだねぇ。",
-   "en": ""
+   "en": "My, don't you sound happy."
   },
   {
    "id": "talk_n_0_1:30f1c",
@@ -5318,7 +5318,7 @@
    "in": "0_1 1_1 2_1",
    "box": "story",
    "jp": "ああ。こういうのは俺の[n]得意分野だからな！",
-   "en": ""
+   "en": "Yeah. This kinda thing's my specialty!"
   },
   {
    "id": "talk_n_0_1:31208",
@@ -5326,7 +5326,7 @@
    "in": "0_1 1_1 2_1",
    "box": "story",
    "jp": "やったなヨッシー！",
-   "en": ""
+   "en": "You did it, Yosshi!"
   },
   {
    "id": "talk_n_0_1:312ec",
@@ -5334,7 +5334,7 @@
    "in": "0_1 1_1 2_1",
    "box": "story",
    "jp": "おう！",
-   "en": ""
+   "en": "Yeah!"
   },
   {
    "id": "talk_n_0_1:313d0",
@@ -5342,7 +5342,7 @@
    "in": "0_1 1_1 2_1",
    "box": "story",
    "jp": "あんたもたまには[n]いいとこあるじゃないか。",
-   "en": ""
+   "en": "Well now, even you have your[n]good points once in a while."
   },
   {
    "id": "talk_n_0_1:314b4",
@@ -5350,7 +5350,7 @@
    "in": "0_1 1_1 2_1",
    "box": "story",
    "jp": "たまには、は余計だ！",
-   "en": ""
+   "en": "You could've left out[n]the \"once in a while\"!"
   },
   {
    "id": "talk_n_0_1:31598",
@@ -5366,7 +5366,7 @@
    "in": "0_1 1_1 2_1",
    "box": "story",
    "jp": "で、でもパワー以外じゃ、[n]ハニーも負けてないぜ。",
-   "en": ""
+   "en": "B-But when it comes to anything but[n]power, Honey's every bit as good."
   },
   {
    "id": "talk_n_0_1:31760",
@@ -5374,7 +5374,7 @@
    "in": "0_1 1_1 2_1",
    "box": "story",
    "jp": "これから「青い玉」は[n]俺の獲物だ！",
-   "en": ""
+   "en": "From now on, the \"blue[n]orbs\" are all mine!"
   },
   {
    "id": "talk_n_0_1:3180c",
@@ -5382,7 +5382,7 @@
    "in": "0_1 1_1 2_1",
    "box": "story",
    "jp": "いいな、時音。",
-   "en": ""
+   "en": "Got that, Tokine?"
   },
   {
    "id": "talk_n_0_1:318f0",
@@ -5390,7 +5390,7 @@
    "in": "0_1 1_1 2_1",
    "box": "story",
    "jp": "…好きにしなさい。",
-   "en": ""
+   "en": "...Suit yourself."
   }
  ]
 }

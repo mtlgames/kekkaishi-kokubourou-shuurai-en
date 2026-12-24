@@ -6,7 +6,7 @@
    "in": "0_8 1_8 2_8",
    "box": "story",
    "jp": "報告によれば黒芒楼の実行部隊[n]の大半が向かってきている…。",
-   "en": ""
+   "en": "According to the reports, most of[n]Kokuboro's field unit is headed this way..."
   },
   {
    "id": "talk_n_0_8:2d15c",
@@ -14,7 +14,7 @@
    "in": "0_8 1_8 2_8",
    "box": "story",
    "jp": "前回あれだけ用意周到だった[n]連中だが、動きに焦りがある。",
-   "en": ""
+   "en": "They were so thoroughly prepared last[n]time, but now they're moving in haste."
   },
   {
    "id": "talk_n_0_8:2d208",
@@ -22,7 +22,7 @@
    "in": "0_8 1_8 2_8",
    "box": "story",
    "jp": "手加減はいらない。[n]存分に暴れろ。",
-   "en": ""
+   "en": "No need to hold back.[n]Go as wild as you like."
   },
   {
    "id": "talk_n_0_8:2d2b4",
@@ -30,7 +30,7 @@
    "in": "0_8 1_8 2_8",
    "box": "story",
    "jp": "ただし条件が一つ。",
-   "en": ""
+   "en": "There's just one condition."
   },
   {
    "id": "talk_n_0_8:2d360",
@@ -38,7 +38,7 @@
    "in": "0_8 1_8 2_8",
    "box": "story",
    "jp": "犠牲は出すな。",
-   "en": ""
+   "en": "No casualties."
   },
   {
    "id": "talk_n_0_8:2d40c",
@@ -46,7 +46,7 @@
    "in": "0_8 1_8 2_8",
    "box": "story",
    "jp": "良守、余計なことは考えるな。",
-   "en": ""
+   "en": "Yoshimori, don't let your mind[n]wander where it needn't."
   },
   {
    "id": "talk_n_0_8:2d4b8",
@@ -54,7 +54,7 @@
    "in": "0_8 1_8 2_8",
    "box": "story",
    "jp": "死ぬ気でやれ。[n]でも死ぬなよ。",
-   "en": ""
+   "en": "Fight like you're ready[n]to die. But don't die."
   },
   {
    "id": "talk_n_0_8:2d564",
@@ -62,7 +62,7 @@
    "in": "0_8 1_8 2_8",
    "box": "story",
    "jp": "俺たちを敵に回したこと、[n]後悔させてやるぞ！！",
-   "en": ""
+   "en": "Let's make them regret[n]turning us into their enemies!!"
   },
   {
    "id": "talk_n_0_8:2d6d8",
@@ -70,7 +70,7 @@
    "in": "0_8 1_8 2_8",
    "box": "story",
    "jp": "臭うねぇ。[n]嫌な臭いがプンプンする…",
-   "en": ""
+   "en": "Oh, it reeks. There's a nasty[n]stench all over the place..."
   },
   {
    "id": "talk_n_0_8:2d7bc",
@@ -78,7 +78,7 @@
    "in": "0_8 1_8 2_8",
    "box": "story",
    "jp": "火黒か！？",
-   "en": ""
+   "en": "Is it Kaguro!?"
   },
   {
    "id": "talk_n_0_8:2d8a0",
@@ -86,7 +86,7 @@
    "in": "0_8 1_8 2_8",
    "box": "story",
    "jp": "違う…でも、大物だよ。[n]この先にいるね。",
-   "en": ""
+   "en": "No... But it's a big one. It's up ahead."
   },
   {
    "id": "talk_n_0_8:2d94c",
@@ -94,7 +94,7 @@
    "in": "0_8 1_8 2_8",
    "box": "story",
    "jp": "まずはこの辺にいる雑魚を[n]倒すのが先決だよ！",
-   "en": ""
+   "en": "First things first, you beat[n]the small fry around here!"
   },
   {
    "id": "talk_n_0_8:2d9f8",
@@ -102,7 +102,7 @@
    "in": "0_8 1_8 2_8",
    "box": "story",
    "jp": "背後を取られたら[n]やっかいだ。",
-   "en": ""
+   "en": "It'd be a nuisance if they got behind us."
   },
   {
    "id": "talk_n_0_8:2dd38",
@@ -110,7 +110,7 @@
    "in": "0_8 1_8 2_8",
    "box": "story",
    "jp": "また…来たぜ！[n]さぁ…この前の借り何倍にして[n]返してやろう。[n]",
-   "en": ""
+   "en": "I'm... BACK! Now then... I'm[n]gonna pay you back for last[n]time, a whole lotta times over!"
   },
   {
    "id": "talk_n_0_8:2e428",
@@ -118,7 +118,7 @@
    "in": "0_8 1_8 2_8",
    "box": "story",
    "jp": "良守！[n]臭いがする！[n]雲の中にいるよ！！[n]",
-   "en": ""
+   "en": "Yoshimori! I smell something![n]It's inside the cloud!!"
   },
   {
    "id": "talk_n_0_8:2e50c",
@@ -126,7 +126,7 @@
    "in": "0_8 1_8 2_8",
    "box": "story",
    "jp": "前に来た、[n]人の皮を被った妖の臭い…。[n]それも…。[n]",
-   "en": ""
+   "en": "The stench of an ayakashi in[n]human skin, like the ones that[n]came before... And what's more..."
   },
   {
    "id": "talk_n_0_8:2e5b8",
@@ -134,7 +134,7 @@
    "in": "0_8 1_8 2_8",
    "box": "story",
    "jp": "黒髪の奴だ！",
-   "en": ""
+   "en": "it's the dark-haired one!"
   },
   {
    "id": "talk_n_0_8:2e7d8",
@@ -142,7 +142,7 @@
    "in": "0_8 1_8 2_8",
    "box": "story",
    "jp": "探したぜ、火黒。",
-   "en": ""
+   "en": "Been looking for you, Kaguro."
   },
   {
    "id": "talk_n_0_8:2e884",
@@ -150,7 +150,7 @@
    "in": "0_8 1_8 2_8",
    "box": "story",
    "jp": "犬を連れた結界師２人。[n]見ーつけた。",
-   "en": ""
+   "en": "Two kekkaishi with dogs. Fooound you."
   },
   {
    "id": "talk_n_0_8:2e968",
@@ -158,7 +158,7 @@
    "in": "0_8 1_8 2_8",
    "box": "story",
    "jp": "火黒…じゃない？[n]お前誰だ？[n]火黒はどこだよ。[n]",
-   "en": ""
+   "en": "You're not... Kaguro? Who[n]are you? Where's Kaguro?"
   },
   {
    "id": "talk_n_0_8:2ea14",
@@ -174,7 +174,7 @@
    "in": "0_8 1_8 2_8",
    "box": "story",
    "jp": "いいや。[n]そっちの城にいるんだろ？[n]俺をそこへ連れていけ。[n]",
-   "en": ""
+   "en": "Never mind. He's in that castle[n]of yours, right? Take me there."
   },
   {
    "id": "talk_n_0_8:2eba4",
@@ -182,7 +182,7 @@
    "in": "0_8 1_8 2_8",
    "box": "story",
    "jp": "なんかよくわかんねえけど、[n]連れてってやるよ。",
-   "en": ""
+   "en": "I don't really get it,[n]but sure, I'll take you."
   },
   {
    "id": "talk_n_0_8:2ec88",
@@ -190,7 +190,7 @@
    "in": "0_8 1_8 2_8",
    "box": "story",
    "jp": "うわっ！",
-   "en": ""
+   "en": "Whoa!"
   },
   {
    "id": "talk_n_0_8:2eea0",
@@ -198,7 +198,7 @@
    "in": "0_8 1_8 2_8",
    "box": "story",
    "jp": "どうすんだよ、ハニー。",
-   "en": ""
+   "en": "What're we gonna do, Honey?"
   },
   {
    "id": "talk_n_0_8:2ef4c",
@@ -206,7 +206,7 @@
    "in": "0_8 1_8 2_8",
    "box": "story",
    "jp": "なんとか、あのバカ助けなきゃ。",
-   "en": ""
+   "en": "Somehow, I have to save that idiot."
   },
   {
    "id": "talk_n_0_8:2eff8",
@@ -214,7 +214,7 @@
    "in": "0_8 1_8 2_8",
    "box": "story",
    "jp": "ハニー。[n]おれたちは烏森からこれ以上[n]離れられないんだ。[n]",
-   "en": ""
+   "en": "Honey. Us two can't go any[n]farther from Karasumori than this."
   },
   {
    "id": "talk_n_0_8:2f0a4",
@@ -222,7 +222,7 @@
    "in": "0_8 1_8 2_8",
    "box": "story",
    "jp": "良守を頼んだわよ。",
-   "en": ""
+   "en": "Take care of Yoshimori for me."
   },
   {
    "id": "talk_n_0_8:2f150",
@@ -230,7 +230,7 @@
    "in": "0_8 1_8 2_8",
    "box": "story",
    "jp": "なんとかする。",
-   "en": ""
+   "en": "I'll find a way."
   }
  ]
 }

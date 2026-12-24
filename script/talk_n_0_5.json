@@ -6,7 +6,7 @@
    "in": "0_5 1_5 2_5",
    "box": "story",
    "jp": "時音ー！！",
-   "en": ""
+   "en": "Tokineee!!"
   },
   {
    "id": "talk_n_0_5:2d1cc",
@@ -14,7 +14,7 @@
    "in": "0_5 1_5 2_5",
    "box": "story",
    "jp": "遅えよ。",
-   "en": ""
+   "en": "Too slow."
   },
   {
    "id": "talk_n_0_5:2d2b0",
@@ -22,7 +22,7 @@
    "in": "0_5 1_5 2_5",
    "box": "story",
    "jp": "んな！？",
-   "en": ""
+   "en": "Whaa!?"
   },
   {
    "id": "talk_n_0_5:2d35c",
@@ -30,7 +30,7 @@
    "in": "0_5 1_5 2_5",
    "box": "story",
    "jp": "（ん？もしかして…志々尾、[n]　俺のこと待っててくれたのか？）",
-   "en": ""
+   "en": "(Huh? Wait... Shishio, were[n]you waiting for me?)"
   },
   {
    "id": "talk_n_0_5:2d408",
@@ -38,7 +38,7 @@
    "in": "0_5 1_5 2_5",
    "box": "story",
    "jp": "良守、限君！[n]行くよ。",
-   "en": ""
+   "en": "Yoshimori, Gen-kun! Let's go."
   },
   {
    "id": "talk_n_0_5:2d4b4",
@@ -46,7 +46,7 @@
    "in": "0_5 1_5 2_5",
    "box": "story",
    "jp": "ちょっと待て。",
-   "en": ""
+   "en": "Hold on."
   },
   {
    "id": "talk_n_0_5:2d560",
@@ -54,7 +54,7 @@
    "in": "0_5 1_5 2_5",
    "box": "story",
    "jp": "ん？",
-   "en": ""
+   "en": "Hm?"
   },
   {
    "id": "talk_n_0_5:2d60c",
@@ -62,7 +62,7 @@
    "in": "0_5 1_5 2_5",
    "box": "story",
    "jp": "あぶなくなったらＬボタン[n]（左利き設定ならＲボタン）[n]を押せ。[n]",
-   "en": ""
+   "en": "If you're in danger, press[n]the L Button (the R Button[n]if you're set to left-handed)."
   },
   {
    "id": "talk_n_0_5:2d6b8",
@@ -70,7 +70,7 @@
    "in": "0_5 1_5 2_5",
    "box": "story",
    "jp": "俺がお前のサポートに入ってやる。",
-   "en": ""
+   "en": "I'll jump in and back you up."
   },
   {
    "id": "talk_n_0_5:2d810",
@@ -78,7 +78,7 @@
    "in": "0_5 1_5 2_5",
    "box": "story",
    "jp": "でもいつもって訳にはいかないか[n]らな…使いどころには注意しろ。",
-   "en": ""
+   "en": "Can't do it every time, though...[n]so watch when you use it."
   },
   {
    "id": "talk_n_0_5:2d8f4",
@@ -86,7 +86,7 @@
    "in": "0_5 1_5 2_5",
    "box": "story",
    "jp": "分かった、サンキュー志々尾！",
-   "en": ""
+   "en": "Got it. Thanks, Shishio!"
   },
   {
    "id": "talk_n_0_5:2dc28",
@@ -94,7 +94,7 @@
    "in": "0_5 1_5 2_5",
    "box": "story",
    "jp": "あららーまいったなー。[n]もう来ちゃったのかー。",
-   "en": ""
+   "en": "Uh-ohhh, what a pain.[n]You're here alreadyyy?"
   },
   {
    "id": "talk_n_0_5:2dcd4",
@@ -102,7 +102,7 @@
    "in": "0_5 1_5 2_5",
    "box": "story",
    "jp": "何だ、お前？",
-   "en": ""
+   "en": "Who the hell are you?"
   },
   {
    "id": "talk_n_0_5:2ddb8",
@@ -110,7 +110,7 @@
    "in": "0_5 1_5 2_5",
    "box": "story",
    "jp": "準備はイマイチだが…",
-   "en": ""
+   "en": "We're not quite ready, but..."
   },
   {
    "id": "talk_n_0_5:2de9c",
@@ -118,7 +118,7 @@
    "in": "0_5 1_5 2_5",
    "box": "story",
    "jp": "見つかったんなら[n]しょうがないなー。",
-   "en": ""
+   "en": "if you've found us, oh wellll."
   },
   {
    "id": "talk_n_0_5:2dff4",
@@ -126,7 +126,7 @@
    "in": "0_5 1_5 2_5",
    "box": "story",
    "jp": "茶南（さなん）、説明よろしく。",
-   "en": ""
+   "en": "Sanan, explain it to them, would you?"
   },
   {
    "id": "talk_n_0_5:2e0a0",
@@ -134,7 +134,7 @@
    "in": "0_5 1_5 2_5",
    "box": "story",
    "jp": "我々黒芒楼（こくぼうろう）の[n]要求はただ一つ。",
-   "en": ""
+   "en": "We of Kokuboro have but one demand."
   },
   {
    "id": "talk_n_0_5:2e184",
@@ -142,7 +142,7 @@
    "in": "0_5 1_5 2_5",
    "box": "story",
    "jp": "黒芒楼！？",
-   "en": ""
+   "en": "Kokuboro!?"
   },
   {
    "id": "talk_n_0_5:2e230",
@@ -150,7 +150,7 @@
    "in": "0_5 1_5 2_5",
    "box": "story",
    "jp": "烏森をおとなしく[n]明渡すこと[n]そうすれば、[n]",
-   "en": ""
+   "en": "Surrender Karasumori[n]without a struggle. Do so,"
   },
   {
    "id": "talk_n_0_5:2e2dc",
@@ -158,7 +158,7 @@
    "in": "0_5 1_5 2_5",
    "box": "story",
    "jp": "君達にもここの学校の[n]人間にも危害を加えない。",
-   "en": ""
+   "en": "and we will harm neither you[n]nor the people of this school."
   },
   {
    "id": "talk_n_0_5:2e4a4",
@@ -166,7 +166,7 @@
    "in": "0_5 1_5 2_5",
    "box": "story",
    "jp": "…考えてみてくれ。",
-   "en": ""
+   "en": "...Just think about it."
   },
   {
    "id": "talk_n_0_5:2e550",
@@ -174,7 +174,7 @@
    "in": "0_5 1_5 2_5",
    "box": "story",
    "jp": "烏森を守ってなんの[n]メリットがあるんだ？",
-   "en": ""
+   "en": "What's in it for you,[n]protecting Karasumori?"
   },
   {
    "id": "talk_n_0_5:2e5fc",
@@ -182,7 +182,7 @@
    "in": "0_5 1_5 2_5",
    "box": "story",
    "jp": "この土地が君達人間に[n]何かもたらすというのかな？",
-   "en": ""
+   "en": "Does this land do anything[n]for you humans, I wonder?"
   },
   {
    "id": "talk_n_0_5:2e6a8",
@@ -190,7 +190,7 @@
    "in": "0_5 1_5 2_5",
    "box": "story",
    "jp": "お前らみたいな危ねー奴に[n]渡せるかっての！！",
-   "en": ""
+   "en": "Like hell we'd hand it over to[n]dangerous freaks like you!!"
   },
   {
    "id": "talk_n_0_5:2e78c",
@@ -198,7 +198,7 @@
    "in": "0_5 1_5 2_5",
    "box": "story",
    "jp": "…ふーん、あっそ。",
-   "en": ""
+   "en": "...Hmmm. Oh well, suit yourself."
   },
   {
    "id": "talk_n_0_5:2e870",
@@ -206,7 +206,7 @@
    "in": "0_5 1_5 2_5",
    "box": "story",
    "jp": "じゃ、俺は見学させて[n]もらうんで。",
-   "en": ""
+   "en": "Well, I'll just sit back and watch, y'know?"
   },
   {
    "id": "talk_n_0_5:2e91c",
@@ -214,7 +214,7 @@
    "in": "0_5 1_5 2_5",
    "box": "story",
    "jp": "あとはお前ら頑張れよ。",
-   "en": ""
+   "en": "The rest is all you guys. Good luuuck."
   },
   {
    "id": "talk_n_0_5:2e9d4",
@@ -222,7 +222,7 @@
    "in": "0_5 1_5 2_5",
    "box": "story",
    "jp": "待ちやがれ！！",
-   "en": ""
+   "en": "Get back here!!"
   },
   {
    "id": "talk_n_0_5:2eda8",
@@ -230,7 +230,7 @@
    "in": "0_5 1_5 2_5",
    "box": "story",
    "jp": "黒髪のやつは４階から[n]屋上に向かったよ！",
-   "en": ""
+   "en": "The dark-haired one went from[n]the fourth floor up to the roof!"
   },
   {
    "id": "talk_n_0_5:2efe8",
@@ -238,7 +238,7 @@
    "in": "0_5 1_5 2_5",
    "box": "story",
    "jp": "…ハニー。[n]これは例のあれだぜ。",
-   "en": ""
+   "en": "...Honey. This is one of those things again."
   },
   {
    "id": "talk_n_0_5:2f0cc",
@@ -246,7 +246,7 @@
    "in": "0_5 1_5 2_5",
    "box": "story",
    "jp": "時間が経つとふさがる扉ね。",
-   "en": ""
+   "en": "A door that seals itself after a while."
   },
   {
    "id": "talk_n_0_5:2f1b0",
@@ -254,7 +254,7 @@
    "in": "0_5 1_5 2_5",
    "box": "story",
    "jp": "さすがハニー！[n]のみこみが早いぜ。",
-   "en": ""
+   "en": "That's my Honey! Quick on the uptake."
   },
   {
    "id": "talk_n_0_5:2f294",
@@ -262,7 +262,7 @@
    "in": "0_5 1_5 2_5",
    "box": "story",
    "jp": "でもなんでわかるんだよ？",
-   "en": ""
+   "en": "But how can you tell?"
   },
   {
    "id": "talk_n_0_5:2f378",
@@ -270,7 +270,7 @@
    "in": "0_5 1_5 2_5",
    "box": "story",
    "jp": "他の場所とはにおいが[n]ちがうのさ。",
-   "en": ""
+   "en": "It smells different from[n]everywhere else, you see."
   },
   {
    "id": "talk_n_0_5:2f424",
@@ -278,7 +278,7 @@
    "in": "0_5 1_5 2_5",
    "box": "story",
    "jp": "せわしなく動いたあとも[n]残ってるしね。",
-   "en": ""
+   "en": "And there are traces of[n]something scurrying about, too."
   },
   {
    "id": "talk_n_0_5:2f508",
@@ -286,7 +286,7 @@
    "in": "0_5 1_5 2_5",
    "box": "story",
    "jp": "その通り。どうやら、[n]この校舎に入ることで",
-   "en": ""
+   "en": "Right you are. Looks like[n]going into this school building"
   },
   {
    "id": "talk_n_0_5:2f5b4",
@@ -294,7 +294,7 @@
    "in": "0_5 1_5 2_5",
    "box": "story",
    "jp": "こいつのカウントダウンが[n]始まるみたいだな。",
-   "en": ""
+   "en": "is what kicks off this thing's countdown."
   },
   {
    "id": "talk_n_0_5:2f8e0",
@@ -302,7 +302,7 @@
    "in": "0_5 1_5 2_5",
    "box": "story",
    "jp": "あいつはどこだ…？",
-   "en": ""
+   "en": "Where'd he go...?"
   },
   {
    "id": "talk_n_0_5:2f9c4",
@@ -310,7 +310,7 @@
    "in": "0_5 1_5 2_5",
    "box": "story",
    "jp": "見失っちゃったよ。",
-   "en": ""
+   "en": "I've gone and lost him."
   },
   {
    "id": "talk_n_0_5:2faa8",
@@ -318,7 +318,7 @@
    "in": "0_5 1_5 2_5",
    "box": "story",
    "jp": "下にいるやつらの気配が[n]強いからなあ。",
-   "en": ""
+   "en": "Well, those guys down below are[n]giving off one strong presence."
   },
   {
    "id": "talk_n_0_5:2fb8c",
@@ -326,7 +326,7 @@
    "in": "0_5 1_5 2_5",
    "box": "story",
    "jp": "仕方ないわ。[n]まずは高等部に戻って[n]グラウンドに向かいましょ。[n]",
-   "en": ""
+   "en": "It can't be helped. Let's go[n]back to the high school first,[n]then head for the sports field."
   }
  ]
 }

@@ -6,7 +6,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "裏会（うらかい）実行部隊[n]夜行（やぎょう）[n]所属構成員[n]",
-   "en": ""
+   "en": "Member of the Night Troops, field[n]unit of the Shadow Organization."
   },
   {
    "id": "talk_n_0_4:2d1b4",
@@ -14,7 +14,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "志々尾限（ししおげん）。",
-   "en": ""
+   "en": "Gen Shishio."
   },
   {
    "id": "talk_n_0_4:2d260",
@@ -22,7 +22,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "烏森の地の警護[n]及び",
-   "en": ""
+   "en": "Sent here to guard[n]the land of Karasumori,"
   },
   {
    "id": "talk_n_0_4:2d30c",
@@ -30,7 +30,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "結界師補佐役[n]（けっかいしほさやく）[n]として派遣された。[n]",
-   "en": ""
+   "en": "and to serve as the kekkaishi's assistant."
   },
   {
    "id": "talk_n_0_4:2d3b8",
@@ -38,7 +38,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "んな…！？[n]裏会の派遣…？",
-   "en": ""
+   "en": "Wha...!? The Shadow[n]Organization sent you...?"
   },
   {
    "id": "talk_n_0_4:2d49c",
@@ -46,7 +46,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "お前が？[n]どういうことだ、説明しろ。",
-   "en": ""
+   "en": "You? What's going on? Explain."
   },
   {
    "id": "talk_n_0_4:2d548",
@@ -54,7 +54,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "俺も詳しくは[n]聞かされてないが…[n]敵の規模が大きくなった。[n]",
-   "en": ""
+   "en": "Wasn't told much myself...[n]The enemy's gotten bigger."
   },
   {
    "id": "talk_n_0_4:2d62c",
@@ -62,7 +62,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "ある妖の集団が[n]この地を狙っている。",
-   "en": ""
+   "en": "There's a group of[n]ayakashi after this land."
   },
   {
    "id": "talk_n_0_4:2d6d8",
@@ -70,7 +70,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "そのうちお前らでは[n]対処しきれなくなる。",
-   "en": ""
+   "en": "Before long, you two[n]won't be able to handle it."
   },
   {
    "id": "talk_n_0_4:2d784",
@@ -78,7 +78,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "だから俺が派遣された。",
-   "en": ""
+   "en": "So they sent me."
   },
   {
    "id": "talk_n_0_4:2d868",
@@ -86,7 +86,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "ちょっと待て！！[n]その妖の集団ってなんだ！？",
-   "en": ""
+   "en": "Hold on a sec!! What's[n]this group of ayakashi!?"
   },
   {
    "id": "talk_n_0_4:2d94c",
@@ -94,7 +94,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "さぁな、調査中だ。",
-   "en": ""
+   "en": "Who knows. Still looking into it."
   },
   {
    "id": "talk_n_0_4:2d9f8",
@@ -102,7 +102,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "いきなり大挙して[n]現れる事はないだろうが…",
-   "en": ""
+   "en": "Doubt they'll show up[n]in force right away..."
   },
   {
    "id": "talk_n_0_4:2daa4",
@@ -110,7 +110,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "正統継承者がこのザマじゃ[n]その日は近いかもな。",
-   "en": ""
+   "en": "But with the legitimate heir in this[n]sorry state, that day might be close."
   },
   {
    "id": "talk_n_0_4:2db88",
@@ -118,7 +118,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "一つ言っておく…",
-   "en": ""
+   "en": "Let me tell you one thing..."
   },
   {
    "id": "talk_n_0_4:2dc34",
@@ -126,7 +126,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "確かに俺はまだまだ[n]力不足だが…",
-   "en": ""
+   "en": "Yeah, I'm still nowhere[n]near strong enough, but..."
   },
   {
    "id": "talk_n_0_4:2dd18",
@@ -134,7 +134,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "あんたら。[n]何考えてんの？",
-   "en": ""
+   "en": "You two. What do you think you're doing?"
   },
   {
    "id": "talk_n_0_4:2ddc4",
@@ -142,7 +142,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "んだよ時音！[n]男同士の話に[n]水差すんじゃねーよ！[n]",
-   "en": ""
+   "en": "What, Tokine!? Don't go butting[n]in when men are talking!"
   },
   {
    "id": "talk_n_0_4:2de70",
@@ -150,7 +150,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "黙りな。",
-   "en": ""
+   "en": "Be quiet."
   },
   {
    "id": "talk_n_0_4:2df1c",
@@ -158,7 +158,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "志々尾くん、あんたもよ。",
-   "en": ""
+   "en": "That goes for you too, Shishio-kun."
   },
   {
    "id": "talk_n_0_4:2e000",
@@ -166,7 +166,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "裏会の人間なら力を使う[n]時と場所は選びなさい。",
-   "en": ""
+   "en": "If you're with the Shadow[n]Organization, choose the time[n]and place to use your power."
   },
   {
    "id": "talk_n_0_4:2e0ac",
@@ -174,7 +174,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "人知れず動くから[n]夜行なんでしょう？",
-   "en": ""
+   "en": "You work without anyone knowing.[n]Isn't that why you're the Night Troops?"
   },
   {
    "id": "talk_n_0_4:2e190",
@@ -182,7 +182,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "でも、敵じゃないようだから[n]自己紹介しとくわね。",
-   "en": ""
+   "en": "But you don't seem to be an[n]enemy, so I'll introduce myself."
   },
   {
    "id": "talk_n_0_4:2e23c",
@@ -190,7 +190,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "あたしは雪村…",
-   "en": ""
+   "en": "I'm Yukimura..."
   },
   {
    "id": "talk_n_0_4:2e32c",
@@ -198,7 +198,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "あ！[n]ちょっと待ちなさいよ！",
-   "en": ""
+   "en": "Ah! Hey, wait a minute!"
   },
   {
    "id": "talk_n_0_4:2e410",
@@ -206,7 +206,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "ちょっと！なんなの！？[n]あのガキ…！！",
-   "en": ""
+   "en": "Excuse me! What is with[n]him!? That little brat...!!"
   },
   {
    "id": "talk_n_0_4:2e4f4",
@@ -214,7 +214,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "とりあえず追うぞ！",
-   "en": ""
+   "en": "Anyway, let's go after him!"
   },
   {
    "id": "talk_n_0_4:2ea78",
@@ -222,7 +222,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "あいつは大物を狙って[n]３階からグラウンドの地下に[n]向かってるみたいだね…[n]",
-   "en": ""
+   "en": "Looks like he's after something[n]big, heading from the third floor[n]to underneath the sports field..."
   },
   {
    "id": "talk_n_0_4:2ec68",
@@ -230,7 +230,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "よし。あいつより先に[n]大物をやっつけたぜ！",
-   "en": ""
+   "en": "All right! We beat the[n]big one before he could!"
   },
   {
    "id": "talk_n_0_4:2ed14",
@@ -238,7 +238,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "うーん。[n]あいつはさらに強い獲物を[n]やっつけに行ったみたいだねぇ。[n]",
-   "en": ""
+   "en": "Hmm. Well now, it looks like he's gone[n]off to take down even stronger prey."
   },
   {
    "id": "talk_n_0_4:2edf8",
@@ -246,7 +246,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "何！？",
-   "en": ""
+   "en": "What!?"
   },
   {
    "id": "talk_n_0_4:2eea4",
@@ -254,7 +254,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "高等部の４階から[n]屋上に向かってるな。",
-   "en": ""
+   "en": "He's headin' from the high school's[n]fourth floor up to the roof."
   },
   {
    "id": "talk_n_0_4:2f0d0",
@@ -262,7 +262,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "遅ぇよ。",
-   "en": ""
+   "en": "Too slow."
   },
   {
    "id": "talk_n_0_4:2f17c",
@@ -270,7 +270,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "おい。お前…",
-   "en": ""
+   "en": "Hey. You..."
   },
   {
    "id": "talk_n_0_4:2f228",
@@ -278,7 +278,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "結界師の補佐役で来たんだよな？",
-   "en": ""
+   "en": "You came here to be the[n]kekkaishi's assistant, right?"
   },
   {
    "id": "talk_n_0_4:2f30c",
@@ -286,7 +286,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "だったら、[n]俺らに無断で勝手なこと[n]しないでもらおうか。[n]",
-   "en": ""
+   "en": "Then quit doing whatever you[n]want without asking us first."
   },
   {
    "id": "talk_n_0_4:2f3b8",
@@ -294,7 +294,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "…フン。",
-   "en": ""
+   "en": "...Hmph."
   },
   {
    "id": "talk_n_0_4:2f49c",
@@ -302,7 +302,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "あ、待てよ！",
-   "en": ""
+   "en": "Hey, wait up!"
   },
   {
    "id": "talk_n_0_4:2f6c8",
@@ -310,7 +310,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "妖混じり？",
-   "en": ""
+   "en": "Ayakashi-majiri?"
   },
   {
    "id": "talk_n_0_4:2f774",
@@ -318,7 +318,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "限君が？それって[n]普通の異能者（いのうしゃ）[n]とは違うの？[n]",
-   "en": ""
+   "en": "Gen-kun is? Is that different[n]from a normal ability user?"
   },
   {
    "id": "talk_n_0_4:2f820",
@@ -326,7 +326,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "異能者に普通なんてねえが、[n]まあ少しな。",
-   "en": ""
+   "en": "Ain't no such thing as a normal[n]ability user, but yeah, a little."
   },
   {
    "id": "talk_n_0_4:2f904",
@@ -334,7 +334,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "妖混じりってのは…",
-   "en": ""
+   "en": "An ayakashi-majiri is..."
   },
   {
    "id": "talk_n_0_4:2f9b0",
@@ -342,7 +342,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "自らの肉体に妖の力を[n]宿している人間の事だ。",
-   "en": ""
+   "en": "a human who carries an ayakashi's[n]power in their own flesh."
   },
   {
    "id": "talk_n_0_4:2fa5c",
@@ -350,7 +350,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "だから奴らは[n]その肉体にこそ力を持つ。",
-   "en": ""
+   "en": "So that body of theirs is[n]right where their power lies."
   },
   {
    "id": "talk_n_0_4:2fb08",
@@ -358,7 +358,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "妖混じりの特徴は二つ。",
-   "en": ""
+   "en": "Two things make an[n]ayakashi-majiri stand out."
   },
   {
    "id": "talk_n_0_4:2fbb4",
@@ -366,7 +366,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "驚異的な身体能力…[n]そして驚異的な回復能力…",
-   "en": ""
+   "en": "Incredible physical ability... and[n]incredible powers of recovery..."
   },
   {
    "id": "talk_n_0_4:2fc60",
@@ -374,7 +374,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "つまりは恐ろしくタフって事だ。",
-   "en": ""
+   "en": "In other words, they're scary tough."
   },
   {
    "id": "talk_n_0_4:2fd0c",
@@ -382,7 +382,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "まあ人間にしちゃ、だけどな。",
-   "en": ""
+   "en": "Well, for a human, anyway."
   },
   {
    "id": "talk_n_0_4:2fdb8",
@@ -390,7 +390,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "それでもこの土地は[n]味方してくれるハズだ。",
-   "en": ""
+   "en": "Even so, this land oughta be on his side."
   },
   {
    "id": "talk_n_0_4:2fe9c",
@@ -398,7 +398,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "え！？[n]それって…マズイんじゃない！？",
-   "en": ""
+   "en": "What!? Isn't that... a problem!?"
   },
   {
    "id": "talk_n_0_4:2ff48",
@@ -406,7 +406,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "いや…",
-   "en": ""
+   "en": "Nah..."
   },
   {
    "id": "talk_n_0_4:2fff4",
@@ -414,7 +414,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "無闇に変化しなければ[n]そこまで影響は[n]受けないだろうが…[n]",
-   "en": ""
+   "en": "Long as he doesn't go transforming[n]for no good reason, it shouldn't[n]affect him all that much..."
   },
   {
    "id": "talk_n_0_4:300d8",
@@ -422,7 +422,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "でもあいつ、ちょっとスゴイぜ。",
-   "en": ""
+   "en": "But y'know, that guy's really something."
   },
   {
    "id": "talk_n_0_4:30184",
@@ -430,7 +430,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "大概の奴はさ、",
-   "en": ""
+   "en": "Most of 'em, see,"
   },
   {
    "id": "talk_n_0_4:30230",
@@ -438,7 +438,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "力に飲み込まれて人間の感覚を[n]完全に失ったり",
-   "en": ""
+   "en": "either get swallowed up by the power[n]and lose their human senses completely,"
   },
   {
    "id": "talk_n_0_4:302dc",
@@ -446,7 +446,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "あるいは、力を恐れて[n]それを使わない事に[n]一生を費やしたりする。[n]",
-   "en": ""
+   "en": "or they're so scared of it, they spend[n]their whole lives tryin' not to use it."
   },
   {
    "id": "talk_n_0_4:30388",
@@ -454,7 +454,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "でもあいつは、その力を[n]完全に支配下に置いている。",
-   "en": ""
+   "en": "But him, he's got that power[n]completely under his control."
   },
   {
    "id": "talk_n_0_4:3046c",
@@ -462,7 +462,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "あそこまでなるには…",
-   "en": ""
+   "en": "To get that far..."
   },
   {
    "id": "talk_n_0_4:30518",
@@ -470,7 +470,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "血のにじむような訓練を[n]重ねた上に、",
-   "en": ""
+   "en": "you've gotta train till you[n]sweat blood, over and over,"
   },
   {
    "id": "talk_n_0_4:305c4",
@@ -478,7 +478,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "強い精神力が必要だ。",
-   "en": ""
+   "en": "and have a strong will on top of it."
   },
   {
    "id": "talk_n_0_4:30670",
@@ -486,7 +486,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "相当苦労したろうな、あいつ。",
-   "en": ""
+   "en": "Must've been one rough road for him."
   },
   {
    "id": "talk_n_0_4:30b80",
@@ -494,7 +494,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "あんたさぁ…",
-   "en": ""
+   "en": "Listen, you..."
   },
   {
    "id": "talk_n_0_4:30c2c",
@@ -502,7 +502,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "少し頭冷やしな。[n]あんたのすべき仕事は何だい？",
-   "en": ""
+   "en": "Go cool that head of yours a little. What[n]is it you're supposed to be doing here?"
   },
   {
    "id": "talk_n_0_4:30cd8",
@@ -510,7 +510,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "敵を倒すこと！[n]すなわちあいつだー！！",
-   "en": ""
+   "en": "Taking down the enemy![n]And that means HIM!!"
   },
   {
    "id": "talk_n_0_4:30dbc",
@@ -518,7 +518,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "（このガキ…）",
-   "en": ""
+   "en": "(This brat...)"
   },
   {
    "id": "talk_n_0_4:30e68",
@@ -526,7 +526,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "無駄に熱くなりすぎだよ。[n]あの小僧が気に入らないのは[n]わかるけどさ。[n]",
-   "en": ""
+   "en": "You're getting all worked up[n]for nothing. I do see why you[n]don't like the boy, but still."
   },
   {
    "id": "talk_n_0_4:30f4c",
@@ -534,7 +534,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "だって…",
-   "en": ""
+   "en": "But..."
   },
   {
    "id": "talk_n_0_4:31030",
@@ -542,7 +542,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "要は奴にあんたの力を[n]認めさせりゃいいのさ。",
-   "en": ""
+   "en": "All you need to do is make him[n]admit how strong you are."
   },
   {
    "id": "talk_n_0_4:310dc",
@@ -550,7 +550,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "あたしが先に[n]妖を見つけ出してやるから[n]奴の目の前で倒してやりな。[n]",
-   "en": ""
+   "en": "I'll sniff out the ayakashi first, so you[n]go and beat it right before his eyes."
   },
   {
    "id": "talk_n_0_4:313a0",
@@ -558,7 +558,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "校舎内にいるね。",
-   "en": ""
+   "en": "It's inside the school building."
   },
   {
    "id": "talk_n_0_4:3144c",
@@ -566,7 +566,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "校舎内か…[n]ちょっと勘弁してほしいな。",
-   "en": ""
+   "en": "In the building, huh... Man, gimme a break."
   },
   {
    "id": "talk_n_0_4:31530",
@@ -574,7 +574,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "グズグズしてると[n]またあいつに[n]獲物持ってかれるよ。[n]",
-   "en": ""
+   "en": "Dawdle, and he'll walk[n]off with your prey again."
   },
   {
    "id": "talk_n_0_4:31720",
@@ -582,7 +582,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "良守！",
-   "en": ""
+   "en": "Yoshimori!"
   },
   {
    "id": "talk_n_0_4:317cc",
@@ -590,7 +590,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "ほら！[n]上に何かあるよ！",
-   "en": ""
+   "en": "Look! There's something up there!"
   },
   {
    "id": "talk_n_0_4:31878",
@@ -598,7 +598,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "上の階につながってる[n]入り口みたいだな。",
-   "en": ""
+   "en": "Looks like a way in to the floor above."
   },
   {
    "id": "talk_n_0_4:31aec",
@@ -606,7 +606,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "この教室から臭うよ！",
-   "en": ""
+   "en": "The smell's coming from this classroom!"
   },
   {
    "id": "talk_n_0_4:31b98",
@@ -614,7 +614,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "教室か！",
-   "en": ""
+   "en": "The classroom, huh!"
   },
   {
    "id": "talk_n_0_4:31d78",
@@ -622,7 +622,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "このままじゃ結界で[n]攻撃ができない！！",
-   "en": ""
+   "en": "At this rate, we can't[n]attack it with our kekkai!!"
   },
   {
    "id": "talk_n_0_4:31e24",
@@ -630,7 +630,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "お前らの技術じゃやつの動き、[n]止められないだろう。",
-   "en": ""
+   "en": "With your skills, you can't stop it moving."
   },
   {
    "id": "talk_n_0_4:31f7c",
@@ -638,7 +638,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "おい！[n]お前ならできんのか？！",
-   "en": ""
+   "en": "Hey! You sayin' you can do it!?"
   },
   {
    "id": "talk_n_0_4:32028",
@@ -646,7 +646,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "結界を足がかりとして[n]空中に置いてくれさえすれば[n]俺があいつを叩き落としてやる。[n]",
-   "en": ""
+   "en": "Just put some kekkai in the air for[n]footholds, and I'll knock it down."
   },
   {
    "id": "talk_n_0_4:32364",
@@ -654,7 +654,7 @@
    "in": "0_4 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 2_4",
    "box": "bubble story",
    "jp": "やったわ！[n]さすが！",
-   "en": ""
+   "en": "We did it![n]Nice work!"
   },
   {
    "id": "talk_n_0_4:32410",
@@ -662,7 +662,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "ハニー！[n]すぐに顔だけ攻撃だぜ！",
-   "en": ""
+   "en": "Honey! Quick, go for the[n]face and nothin' else!"
   }
  ]
 }

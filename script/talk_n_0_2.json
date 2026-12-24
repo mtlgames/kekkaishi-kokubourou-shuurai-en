@@ -6,7 +6,7 @@
    "in": "0_2 1_2 2_2",
    "box": "story",
    "jp": "さっさと退治しちまうか！",
-   "en": ""
+   "en": "Let's hurry up and take 'em out!"
   },
   {
    "id": "talk_n_0_2:2d17c",
@@ -14,7 +14,7 @@
    "in": "0_2 1_2 2_2",
    "box": "story",
    "jp": "良守、真面目にやりなさいよ。",
-   "en": ""
+   "en": "Yoshimori, take this seriously."
   },
   {
    "id": "talk_n_0_2:2d320",
@@ -22,7 +22,7 @@
    "in": "0_2 1_2 2_2",
    "box": "story",
    "jp": "着いたな。寒桜だ。",
-   "en": ""
+   "en": "Here we are. The winter cherry."
   },
   {
    "id": "talk_n_0_2:2d3cc",
@@ -30,7 +30,7 @@
    "in": "0_2 1_2 2_2",
    "box": "story",
    "jp": "！[n]来るわよ。",
-   "en": ""
+   "en": "! Here they come."
   },
   {
    "id": "talk_n_0_2:2d478",
@@ -38,7 +38,7 @@
    "in": "0_2 1_2 2_2",
    "box": "story",
    "jp": "片っ端からやっつけてやるぜ！",
-   "en": ""
+   "en": "I'm gonna take down[n]every last one of 'em!"
   },
   {
    "id": "talk_n_0_2:2d6a0",
@@ -46,7 +46,7 @@
    "in": "0_2 1_2 2_2",
    "box": "story",
    "jp": "よし！[n]片付いたな！",
-   "en": ""
+   "en": "All right! That's all of 'em!"
   },
   {
    "id": "talk_n_0_2:2d74c",
@@ -54,7 +54,7 @@
    "in": "0_2 1_2 2_2",
    "box": "story",
    "jp": "よ、良守ぃぃぃぃ！！",
-   "en": ""
+   "en": "Y-Yoshimoriiiii!!"
   },
   {
    "id": "talk_n_0_2:2d830",
@@ -62,7 +62,7 @@
    "in": "0_2 1_2 2_2",
    "box": "story",
    "jp": "ど、どうした斑尾！？[n]なんでぶっ倒れてるんだ？",
-   "en": ""
+   "en": "Wh-What's wrong, Madarao!?[n]Why are you flat on the ground?"
   },
   {
    "id": "talk_n_0_2:2d8dc",
@@ -78,7 +78,7 @@
    "in": "0_2 1_2 2_2",
    "box": "story",
    "jp": "白尾まで…！",
-   "en": ""
+   "en": "Hakubi, you too...!"
   },
   {
    "id": "talk_n_0_2:2da34",
@@ -86,7 +86,7 @@
    "in": "0_2 1_2 2_2",
    "box": "story",
    "jp": "す、すごいのが来た…",
-   "en": ""
+   "en": "S-Something awful has come..."
   },
   {
    "id": "talk_n_0_2:2db18",
@@ -94,7 +94,7 @@
    "in": "0_2 1_2 2_2",
    "box": "story",
    "jp": "そんなにすごい奴が来たのか！?",
-   "en": ""
+   "en": "Is it really that awful!?"
   },
   {
    "id": "talk_n_0_2:2dbc4",
@@ -102,7 +102,7 @@
    "in": "0_2 1_2 2_2",
    "box": "story",
    "jp": "鼻が曲がりそうに臭い…[n]今日は休ませとくれ…",
-   "en": ""
+   "en": "The stench could twist my nose right[n]off... Let me take today off, will you..."
   },
   {
    "id": "talk_n_0_2:2dca8",
@@ -110,7 +110,7 @@
    "in": "0_2 1_2 2_2",
    "box": "story",
    "jp": "なんじゃ、そりゃー！[n]俺が退治してやるから早く探せ！",
-   "en": ""
+   "en": "What the heck!? I'll take care[n]of it, so hurry up and find it!"
   },
   {
    "id": "talk_n_0_2:2dd54",
@@ -118,7 +118,7 @@
    "in": "0_2 1_2 2_2",
    "box": "story",
    "jp": "とりあえず…[n]校舎の中から臭うよ…",
-   "en": ""
+   "en": "Well, for a start... the stink's[n]coming from inside the school..."
   },
   {
    "id": "talk_n_0_2:2dff8",
@@ -126,7 +126,7 @@
    "in": "0_2 1_2 2_2",
    "box": "story",
    "jp": "良守！[n]あいつだ！[n]あいつから臭うよ！[n]",
-   "en": ""
+   "en": "Yoshimori! That's the one! That's[n]where the stink is coming from!"
   },
   {
    "id": "talk_n_0_2:2e200",
@@ -134,7 +134,7 @@
    "in": "0_2 1_2 2_2",
    "box": "story",
    "jp": "良守…[n]これ、幼虫みたいよ。",
-   "en": ""
+   "en": "Yoshimori... This looks like a larva."
   },
   {
    "id": "talk_n_0_2:2e2e4",
@@ -142,7 +142,7 @@
    "in": "0_2 1_2 2_2",
    "box": "story",
    "jp": "校舎内のあちこちから[n]こいつの臭いがする…。",
-   "en": ""
+   "en": "I can smell these things[n]all over the building..."
   },
   {
    "id": "talk_n_0_2:2e390",
@@ -150,7 +150,7 @@
    "in": "0_2 1_2 2_2",
    "box": "story",
    "jp": "本体がどこかにいるのか！[n]斑尾！しらみつぶしに探すぞ！",
-   "en": ""
+   "en": "So the real one's around here[n]somewhere! Madarao! We're[n]gonna search every inch!"
   },
   {
    "id": "talk_n_0_2:2e43c",
@@ -158,7 +158,7 @@
    "in": "0_2 1_2 2_2",
    "box": "story",
    "jp": "いやーーーー！！",
-   "en": ""
+   "en": "Nooooooo!!"
   },
   {
    "id": "talk_n_0_2:2e6c0",
@@ -166,7 +166,7 @@
    "in": "0_2 1_2 2_2",
    "box": "story",
    "jp": "校舎内の幼虫は[n]全滅したみたいね。",
-   "en": ""
+   "en": "It looks like the larvae in the[n]building have all been wiped out."
   },
   {
    "id": "talk_n_0_2:2e76c",
@@ -174,7 +174,7 @@
    "in": "0_2 1_2 2_2",
    "box": "story",
    "jp": "そこの壊れた窓から[n]プール付近に行ける[n]ようになったな。[n]",
-   "en": ""
+   "en": "Looks like we can get over by the[n]pool through that broken window now."
   },
   {
    "id": "talk_n_0_2:2e818",
@@ -182,7 +182,7 @@
    "in": "0_2 1_2 2_2",
    "box": "story",
    "jp": "よし！[n]外を探すぞ！",
-   "en": ""
+   "en": "All right! Let's search outside!"
   },
   {
    "id": "talk_n_0_2:2e8c4",
@@ -190,7 +190,7 @@
    "in": "0_2 1_2 2_2",
    "box": "story",
    "jp": "はいはい…",
-   "en": ""
+   "en": "Yes, yes..."
   },
   {
    "id": "talk_n_0_2:2ead0",
@@ -198,7 +198,7 @@
    "in": "0_2 1_2 2_2",
    "box": "story",
    "jp": "良守、臭いが…[n]グラウンドに向かってる…",
-   "en": ""
+   "en": "Yoshimori, the stink... It's[n]heading for the sports field..."
   },
   {
    "id": "talk_n_0_2:2eb7c",
@@ -206,7 +206,7 @@
    "in": "0_2 1_2 2_2",
    "box": "story",
    "jp": "よし！[n]グラウンドだな！",
-   "en": ""
+   "en": "All right! The sports field, huh!"
   },
   {
    "id": "talk_n_0_2:2edd8",
@@ -214,7 +214,7 @@
    "in": "0_2 1_2 2_2",
    "box": "story",
    "jp": "これは！？",
-   "en": ""
+   "en": "What's this!?"
   },
   {
    "id": "talk_n_0_2:2eebc",
@@ -222,7 +222,7 @@
    "in": "0_2 1_2 2_2",
    "box": "story",
    "jp": "何かの巻物みたいだぜ。",
-   "en": ""
+   "en": "Looks like some kinda scroll."
   },
   {
    "id": "talk_n_0_2:2efa0",
@@ -230,7 +230,7 @@
    "in": "0_2 1_2 2_2",
    "box": "story",
    "jp": "不思議…[n]結界術のイメージが[n]自然にわいてくる。[n]",
-   "en": ""
+   "en": "How strange... Images of kekkaijutsu[n]are just coming to me naturally."
   },
   {
    "id": "talk_n_0_2:2f084",
@@ -238,7 +238,7 @@
    "in": "0_2 1_2 2_2",
    "box": "story",
    "jp": "ハニー、あれをやってみなよ！",
-   "en": ""
+   "en": "Honey, go on, try doin' that!"
   },
   {
    "id": "talk_n_0_2:2f168",
@@ -246,7 +246,7 @@
    "in": "0_2 1_2 2_2",
    "box": "story",
    "jp": "何だよ、時音。[n]あれって？",
-   "en": ""
+   "en": "What is it, Tokine? What's \"that\"?"
   },
   {
    "id": "talk_n_0_2:2f214",
@@ -254,7 +254,7 @@
    "in": "0_2 1_2 2_2",
    "box": "story",
    "jp": "多重結界のことさ！",
-   "en": ""
+   "en": "The Layered Kekkai, of course!"
   },
   {
    "id": "talk_n_0_2:2f2f8",
@@ -262,7 +262,7 @@
    "in": "0_2 1_2 2_2",
    "box": "story",
    "jp": "結した相手に結界を重ねて[n]ダメージを上げる技よ。",
-   "en": ""
+   "en": "It's a technique that layers more[n]kekkai over a target you've used[n]Ketsu on, to raise the damage."
   },
   {
    "id": "talk_n_0_2:2f3dc",
@@ -270,7 +270,7 @@
    "in": "0_2 1_2 2_2",
    "box": "story",
    "jp": "へぇ。",
-   "en": ""
+   "en": "Huh."
   },
   {
    "id": "talk_n_0_2:2f488",
@@ -278,7 +278,7 @@
    "in": "0_2 1_2 2_2",
    "box": "story",
    "jp": "良守、あんたは[n]何ともないのかい？",
-   "en": ""
+   "en": "Yoshimori, don't you feel anything at all?"
   },
   {
    "id": "talk_n_0_2:2f56c",
@@ -286,7 +286,7 @@
    "in": "0_2 1_2 2_2",
    "box": "story",
    "jp": "ん…何かが…[n]変わったような、[n]変わってないような…[n]",
-   "en": ""
+   "en": "Hmm... Feels like something's...[n]kinda changed, and kinda hasn't..."
   },
   {
    "id": "talk_n_0_2:2f650",
@@ -294,7 +294,7 @@
    "in": "0_2 1_2 2_2",
    "box": "story",
    "jp": "なんだいそりゃ。[n]しっかりおしよ！！",
-   "en": ""
+   "en": "What's that supposed to mean?[n]Get it together, will you!!"
   },
   {
    "id": "talk_n_0_2:2f734",
@@ -302,7 +302,7 @@
    "in": "0_2 1_2 2_2",
    "box": "story",
    "jp": "ヨッシー。[n]多重結界をつくるなら[n]結をした相手に、[n]",
-   "en": ""
+   "en": "Yosshi. If you wanna make[n]a Layered Kekkai, take a[n]target you've used Ketsu on,"
   },
   {
    "id": "talk_n_0_2:2f7e0",
@@ -310,7 +310,7 @@
    "in": "0_2 1_2 2_2",
    "box": "story",
    "jp": "また結を繰り返して[n]いけばいいのさ。",
-   "en": ""
+   "en": "and just keep on using[n]Ketsu again and again."
   },
   {
    "id": "talk_n_0_2:2f8c4",
@@ -318,7 +318,7 @@
    "in": "0_2 1_2 2_2",
    "box": "story",
    "jp": "ヨッシーもためしてみなよ。",
-   "en": ""
+   "en": "Give it a try yourself, Yosshi."
   },
   {
    "id": "talk_n_0_2:2f9a8",
@@ -326,7 +326,7 @@
    "in": "0_2 1_2 2_2",
    "box": "story",
    "jp": "そうね。[n]覚えておいて損はないわ。",
-   "en": ""
+   "en": "That's right. It won't hurt[n]to remember this one."
   },
   {
    "id": "talk_n_0_2:2fa8c",
@@ -334,7 +334,7 @@
    "in": "0_2 1_2 2_2",
    "box": "story",
    "jp": "お、おう！",
-   "en": ""
+   "en": "Y-yeah!"
   },
   {
    "id": "talk_n_0_2:2fe60",
@@ -342,7 +342,7 @@
    "in": "0_2 1_2 2_2",
    "box": "story",
    "jp": "良守、ちょっと！[n]グラウンドは逆方向だよ！",
-   "en": ""
+   "en": "Yoshimori, hold it! The sports[n]field is the other way!"
   },
   {
    "id": "talk_n_0_2:2ff0c",
@@ -350,7 +350,7 @@
    "in": "0_2 1_2 2_2",
    "box": "story",
    "jp": "あ、ああ。[n]ちょっと行きすぎたな。",
-   "en": ""
+   "en": "Oh, y-yeah. Went a little too far."
   }
  ]
 }

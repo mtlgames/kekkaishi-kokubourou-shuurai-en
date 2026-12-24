@@ -27,14 +27,14 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 正守 | Masamori | | Yoshimori's older brother, chief of the Night Troops | |
 | 墨村正守 | Masamori Sumimura | | | |
 | 繁守 | Shigemori | | Yoshimori's grandfather | |
-| 繁じぃ | Gramps | | Yoshimori's name for him | |
+| 繁じぃ | Gramps / Graaamps | | Yoshimori's name for him | |
 | おじいさん | Grandfather | | Masamori's polite word for him | |
 | 時子 | Tokiko | | Tokine's grandmother | |
 | 斑尾 | Madarao | | dog spirit, speaks like a worldly woman (male, "Onee" speech in the anime): no pronoun if avoidable | |
 | 白尾 | Hakubi | | dog spirit, laid-back, calls Tokine "Honey" | |
 | 志々尾 | Shishio | | Yoshimori calls Gen by his family name | |
 | 志々尾限 | Gen Shishio | | | |
-| 限 | Gen | | | |
+| 限 | Gen / Geeen | | | |
 | ゲンゲン | Gen-Gen | | Hakubi's nickname for Gen | |
 | ヨッシー / ヨッシ－ | Yosshi | | Hakubi's nickname for Yoshimori | Yoshi, Yossie |
 | ハニー / ハーニー | Honey | | Hakubi's word for Tokine | |
@@ -90,7 +90,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 間流結界術 | Hazama-style kekkaijutsu / Hazama-style | | | |
 | 結 | Ketsu | | puts the box up | |
 | 滅 | Metsu / destroy / wipe | | crushes what is inside | |
-| 解 | Kai | | dissolves the box | |
+| 解 | Kai / loose / free | | dissolves the box; 解き放つ (Kaguro) = set loose, no jutsu | |
 | 方位 | Hoi | | picks the place | |
 | 定礎 | Joso | | sets the base | Jouso |
 | 天穴 | Tenketsu | | cleans up the remains | |
@@ -131,6 +131,19 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 右利き設定 | right-handed | | option setting | |
 | 左利き設定 | left-handed | | option setting | |
 | カウントダウン | countdown | | | |
+| 能力強化アイテム | power-up item | | | |
+| イベントアイコン | Event Icon | | | |
+| 青い玉 | blue orb | | | |
+| 巻物 | scroll | | | |
+| 化け狐 | fox spirit | | the Princess, in Masamori's words | |
+| 養分 | nourishment | | | |
+| 溝 | rift | | the feud of the two families | |
+| 鎌 | sickle / sickles | | Sasorigama's | |
+| ハサミ | pincers | | boss weapon that cuts kekkai | scissors |
+| 竜巻 | tornado / tornadoes | | | |
+| 羽 | feather / feathers / wing / wings | | | |
+| 飛行パターン | flight pattern / pattern | | | |
+| 実行部隊 | field unit | | | |
 
 ## Modes and mini-games
 | JP | EN | max | notes | Avoid |

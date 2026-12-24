@@ -7,7 +7,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "あと$d秒ね！",
-   "en": ""
+   "en": "Seconds left: $d!"
   },
   {
    "id": "talk_n_1_9:1994",
@@ -16,7 +16,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "　[n]あと$d匹ね！",
-   "en": ""
+   "en": " [n]$d more to go!"
   },
   {
    "id": "talk_n_1_9:1bbc",
@@ -25,7 +25,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "　[n]あと$d匹[n]ね！",
-   "en": ""
+   "en": " [n]$d more to go!"
   },
   {
    "id": "talk_n_1_9:5afc",
@@ -34,7 +34,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "さっさと片付け[n]なくちゃね。",
-   "en": ""
+   "en": "I'd better clean[n]this up quickly."
   },
   {
    "id": "talk_n_1_9:5c2c",
@@ -43,7 +43,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "何かあるわね。",
-   "en": ""
+   "en": "There's[n]something here."
   },
   {
    "id": "talk_n_1_9:5d5c",
@@ -52,7 +52,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "ちょっと強い邪[n]気がいるわね。",
-   "en": ""
+   "en": "I sense a rather[n]strong evil aura."
   },
   {
    "id": "talk_n_1_9:5e8c",
@@ -61,7 +61,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "強い邪気を感じ[n]る！[n]気をつけないと。",
-   "en": ""
+   "en": "I sense a strong[n]evil aura! I have[n]to be careful."
   },
   {
    "id": "talk_n_1_9:5fbc",
@@ -70,7 +70,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "何かするつもり！[n]？",
-   "en": ""
+   "en": "Is it planning[n]something!?"
   },
   {
    "id": "talk_n_1_9:60ec",
@@ -79,7 +79,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "弱ってきてるわ[n]ね。",
-   "en": ""
+   "en": "It's getting[n]weaker."
   },
   {
    "id": "talk_n_1_9:621c",
@@ -88,7 +88,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "ちょっと油断し[n]た…。",
-   "en": ""
+   "en": "I let my guard[n]down a little..."
   },
   {
    "id": "talk_n_1_9:634c",
@@ -97,7 +97,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "後がない…わね",
-   "en": ""
+   "en": "My back's...[n]to the wall."
   },
   {
    "id": "talk_n_1_9:647c",
@@ -106,7 +106,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "あと～匹ね。",
-   "en": ""
+   "en": "A few left."
   },
   {
    "id": "talk_n_1_9:65ac",
@@ -115,7 +115,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "最後の１匹まで[n]気を抜けないわ。",
-   "en": ""
+   "en": "I can't relax[n]until I get the[n]very last one."
   },
   {
    "id": "talk_n_1_9:66ec",
@@ -124,7 +124,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "コイツ他の[n]やつらとは、[n]ちがう！",
-   "en": ""
+   "en": "This one's[n]different from[n]the others!"
   },
   {
    "id": "talk_n_1_9:67d4",
@@ -133,7 +133,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "油断禁物ね",
-   "en": ""
+   "en": "I mustn't let my[n]guard down."
   },
   {
    "id": "talk_n_1_9:6904",
@@ -142,7 +142,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "うわぁ！結界が[n]こわされた！",
-   "en": ""
+   "en": "Aaah! It broke[n]my kekkai!"
   },
   {
    "id": "talk_n_1_9:69ec",
@@ -151,7 +151,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "コイツ、[n]囲めない！",
-   "en": ""
+   "en": "I can't trap[n]this one!"
   },
   {
    "id": "talk_n_1_9:6b8c",
@@ -160,7 +160,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "動きが速い！",
-   "en": ""
+   "en": "It moves so fast!"
   },
   {
    "id": "talk_n_1_9:6c74",
@@ -169,7 +169,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "囲むのが大変[n]だ！",
-   "en": ""
+   "en": "Trapping it[n]is hard work!"
   },
   {
    "id": "talk_n_1_9:6da4",
@@ -178,7 +178,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "動きを読みな！",
-   "en": ""
+   "en": "Read its moves!"
   },
   {
    "id": "talk_n_1_9:6e8c",
@@ -187,7 +187,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "慌てるんじゃな[n]いよ！",
-   "en": ""
+   "en": "Don't you[n]go panicking!"
   },
   {
    "id": "talk_n_1_9:6fbc",
@@ -195,7 +195,7 @@
    "in": "1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "もうちょっと[n]じゃないかぁ。",
-   "en": ""
+   "en": "Why, you're[n]almost there,[n]aren't you?"
   },
   {
    "id": "talk_n_1_9:70a4",
@@ -203,7 +203,7 @@
    "in": "1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "しっかりしな！",
-   "en": ""
+   "en": "Get it together!"
   },
   {
    "id": "talk_n_1_9:731c",
@@ -211,7 +211,7 @@
    "in": "1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "くさ～い！[n]くさい！",
-   "en": ""
+   "en": "It stiiinks! It stinks!"
   },
   {
    "id": "talk_n_1_9:7404",
@@ -220,7 +220,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "おい！[n]大丈夫か！？",
-   "en": ""
+   "en": "Hey! Are you[n]all right!?"
   },
   {
    "id": "talk_n_1_9:7524",
@@ -229,7 +229,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "コイツはでかい[n]くせに動きが[n]速そうだぞ！",
-   "en": ""
+   "en": "This one[n]looks fast,[n]for all its size!"
   },
   {
    "id": "talk_n_1_9:768c",
@@ -238,7 +238,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "ちくしょう！[n]片っ端から滅し[n]てやるぜ！[n]力勝負なら負け[n]ねぇぞ！！[n]",
-   "en": ""
+   "en": "Damn it! I'll use[n]Metsu on every[n]last one! I won't[n]lose a contest[n]of strength!!"
   },
   {
    "id": "talk_n_1_9:7774",
@@ -246,7 +246,7 @@
    "in": "1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "くさ～い！",
-   "en": ""
+   "en": "It stiiinks!"
   },
   {
    "id": "talk_n_1_9:78dc",
@@ -255,7 +255,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "なんか弱ってき[n]てるんじゃねぇ[n]か！",
-   "en": ""
+   "en": "Hey, isn't it[n]getting kind[n]of weak!?"
   },
   {
    "id": "talk_n_1_9:79c4",
@@ -263,7 +263,7 @@
    "in": "1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "早くやっつけて[n]おくれ！[n]くさ～い！",
-   "en": ""
+   "en": "Hurry up and[n]beat it, will[n]you!? It stiiinks!"
   },
   {
    "id": "talk_n_1_9:7d44",
@@ -272,7 +272,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "うわぁ[n]高けぇ～！",
-   "en": ""
+   "en": "Whoa, this is hiiigh!"
   },
   {
    "id": "talk_n_1_9:7e2c",
@@ -280,7 +280,7 @@
    "in": "1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "落ちないように[n]注意しなよ！[n]ヤツらの体当り[n]にもねぇ。",
-   "en": ""
+   "en": "Mind you don't[n]fall! And watch[n]out for them[n]ramming you, too."
   },
   {
    "id": "talk_n_1_9:7f94",
@@ -289,7 +289,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "動きが速くて[n]捕まえ辛いぞ！",
-   "en": ""
+   "en": "They're so[n]fast, it's hard[n]to catch them!"
   },
   {
    "id": "talk_n_1_9:807c",
@@ -297,7 +297,7 @@
    "in": "1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "しっかりおし！[n]飛行パターンを[n]読むんだよ！",
-   "en": ""
+   "en": "Get it together,[n]will you?[n]Read their[n]flight pattern!"
   },
   {
    "id": "talk_n_1_9:81e4",
@@ -306,7 +306,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "何か合体しや[n]がった！？[n]しかも上空へ[n]逃げたか！？",
-   "en": ""
+   "en": "They went and[n]merged!? And fled[n]up into the sky!?"
   },
   {
    "id": "talk_n_1_9:82cc",
@@ -314,7 +314,7 @@
    "in": "1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "いや、逃げたん[n]じゃない。離れ[n]た位置から攻撃[n]してくるよ！[n]気をつけな！[n]",
-   "en": ""
+   "en": "No, it didn't[n]flee. It'll attack[n]from a distance![n]Do be careful!"
   },
   {
    "id": "talk_n_1_9:8434",
@@ -323,7 +323,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "くっそお！[n]きりがないぜ。[n]どうにかしない[n]と、やられちま[n]う！[n]",
-   "en": ""
+   "en": "Damn it! There's[n]no end to this.[n]If I don't do[n]something,[n]I'm finished!"
   },
   {
    "id": "talk_n_1_9:851c",
@@ -331,7 +331,7 @@
    "in": "1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "ヤツに近づかな[n]いと、正確に[n]攻撃できない[n]よ！さぁ！上空[n]へ追いかけな！[n]",
-   "en": ""
+   "en": "You can't hit it[n]right unless you[n]get close! Come[n]on! Chase it up[n]into the sky!"
   },
   {
    "id": "talk_n_1_9:8684",
@@ -340,7 +340,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "よし！何とか[n]近づけたぜ！",
-   "en": ""
+   "en": "Good! I managed[n]to get close!"
   },
   {
    "id": "talk_n_1_9:876c",
@@ -348,7 +348,7 @@
    "in": "1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "いっしゅんの[n]スキをつくんだ[n]よ！",
-   "en": ""
+   "en": "Strike in that[n]split-second[n]opening,[n]you hear!?"
   },
   {
    "id": "talk_n_1_9:8854",
@@ -357,7 +357,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "でかい結界で[n]一気に追い込ん[n]でやるぜ！",
-   "en": ""
+   "en": "I'll corner it in[n]one go with a[n]huge kekkai!"
   },
   {
    "id": "talk_n_1_9:8c0c",
@@ -366,7 +366,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "戦い方は覚えて[n]いるかい？右利[n]き設定の場合、[n]十字ボタンの左[n]右で移動だよ。[n]",
-   "en": ""
+   "en": "Remember how[n]to fight? If set[n]to right-handed,[n]left and right[n]on the +Control[n]Pad move you."
   },
   {
    "id": "talk_n_1_9:8cf4",
@@ -375,7 +375,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "十字ボタンの上[n]でジャンプでき[n]る。斜め上で斜[n]めジャンプだか[n]らねぇ。[n]",
-   "en": ""
+   "en": "Up on the[n]+Control Pad is[n]jump. Press up at[n]an angle to jump[n]at an angle, dear."
   },
   {
    "id": "talk_n_1_9:8e5c",
@@ -384,7 +384,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "妖を見つけたら[n]タッチペンで[n]結界を張るんだ。[n]落ち着いて[n]やるんだよ。[n]",
-   "en": ""
+   "en": "When you find[n]an ayakashi,[n]put up a kekkai[n]with the stylus.[n]And stay calm."
   },
   {
    "id": "talk_n_1_9:8fc4",
@@ -393,7 +393,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "妖を「結」した[n]ら、下画面の[n]「滅ボタン」を[n]タッチすると、",
-   "en": ""
+   "en": "Once you've[n]used Ketsu on[n]an ayakashi,[n]touch the Metsu[n]Button on the[n]lower screen..."
   },
   {
    "id": "talk_n_1_9:90ac",
@@ -402,7 +402,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "「滅」できる[n]からねぇ。",
-   "en": ""
+   "en": "...and you can[n]use Metsu, see?"
   },
   {
    "id": "talk_n_1_9:9194",
@@ -411,7 +411,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "あまりゆっくり[n]してると、[n]結界をこわされ[n]ちまうよ！",
-   "en": ""
+   "en": "Dawdle too long,[n]and it'll break[n]your kekkai!"
   },
   {
    "id": "talk_n_1_9:92fc",
@@ -420,7 +420,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "結界の上に乗れ[n]ば、高い場所に[n]行くこともでき[n]るからねぇ。",
-   "en": ""
+   "en": "Climb on top of[n]a kekkai, and[n]you can get[n]to high places[n]too, you know."
   },
   {
    "id": "talk_n_1_9:9464",
@@ -429,7 +429,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "結界を張る時に[n]タッチし続けて[n]いると、",
-   "en": ""
+   "en": "Keep touching the[n]screen while you[n]put up a kekkai..."
   },
   {
    "id": "talk_n_1_9:954c",
@@ -438,7 +438,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "結界を[n]大きくすること[n]ができるから[n]ねぇ。",
-   "en": ""
+   "en": "...and you can[n]make that kekkai[n]bigger, you know."
   },
   {
    "id": "talk_n_1_9:9634",
@@ -447,7 +447,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "妖をまとめて囲[n]むチャンスだよ！",
-   "en": ""
+   "en": "That's your[n]chance to trap[n]a whole bunch[n]of ayakashi!"
   },
   {
    "id": "talk_n_1_9:979c",
@@ -456,7 +456,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "張った結界を[n]すばやくもう[n]一度「結」する[n]と多重結界にな[n]る。[n]",
-   "en": ""
+   "en": "Quickly use Ketsu[n]again on a kekkai[n]you've put up,[n]and it becomes a[n]Layered Kekkai."
   },
   {
    "id": "talk_n_1_9:9884",
@@ -465,7 +465,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "いつもよりも大[n]きなダメージを[n]与えられるよ！",
-   "en": ""
+   "en": "You'll do[n]more damage[n]than usual!"
   },
   {
    "id": "talk_n_1_9:99ec",
@@ -474,7 +474,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "あぶなくなった[n]らＬボタン[n]（左利き設定[n]ならＲボタン）[n]だな。[n]",
-   "en": ""
+   "en": "If you're in[n]danger, it's the[n]L Button (R[n]Button if set to[n]left-handed)."
   },
   {
    "id": "talk_n_1_9:9ad4",
@@ -483,7 +483,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "俺の絶界ならど[n]んな攻撃も効か[n]ない",
-   "en": ""
+   "en": "No attack can[n]get through[n]my Zekkai."
   },
   {
    "id": "talk_n_1_9:9bbc",
@@ -500,7 +500,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "あぁ、分かって[n]るよ。",
-   "en": ""
+   "en": "Yes, I know."
   },
   {
    "id": "talk_n_1_9:9d8c",
@@ -509,7 +509,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "いつでも使える[n]わけじゃない",
-   "en": ""
+   "en": "It can't be used[n]at just any time."
   },
   {
    "id": "talk_n_1_9:9e74",
@@ -518,7 +518,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "使いどころには[n]注意しないとな",
-   "en": ""
+   "en": "I'd better[n]be careful[n]where I use it."
   },
   {
    "id": "talk_n_1_9:9fdc",
@@ -527,7 +527,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "こいつは普通に[n]結界を張ってた[n]んじゃ倒せない[n]な。",
-   "en": ""
+   "en": "Just putting[n]up kekkai the[n]normal way won't[n]beat this one."
   },
   {
    "id": "talk_n_1_9:a0c4",
@@ -544,7 +544,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "大丈夫、心配な[n]いよ。",
-   "en": ""
+   "en": "It's all right,[n]don't worry."
   },
   {
    "id": "talk_n_1_9:a294",
@@ -553,7 +553,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "奴が氷のかたま[n]りを飛ばしてき[n]たら、",
-   "en": ""
+   "en": "When he sends[n]a chunk of ice[n]flying at me..."
   },
   {
    "id": "talk_n_1_9:a37c",
@@ -562,7 +562,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "自分に結界を張[n]って[n]「防御結界」を[n]作ればいい。",
-   "en": ""
+   "en": "...I just put up[n]a kekkai on[n]myself to make a[n]Defense Kekkai."
   },
   {
    "id": "talk_n_1_9:a464",
@@ -571,7 +571,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "上手くやればは[n]ね返して[n]ダメージを与え[n]られるはずさ。",
-   "en": ""
+   "en": "If I do it right,[n]I should knock it[n]back and hurt him."
   },
   {
    "id": "talk_n_1_9:a594",
@@ -580,7 +580,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "すぐ近くにいる[n]わね",
-   "en": ""
+   "en": "It's very close by."
   },
   {
    "id": "talk_n_1_9:a6c4",
@@ -589,7 +589,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "上にいるわね！",
-   "en": ""
+   "en": "It's above me!"
   },
   {
    "id": "talk_n_1_9:a7f4",
@@ -598,7 +598,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "下にいるわね！",
-   "en": ""
+   "en": "It's below me!"
   },
   {
    "id": "talk_n_1_9:a924",
@@ -607,7 +607,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "右にいるわね！",
-   "en": ""
+   "en": "It's to the right!"
   },
   {
    "id": "talk_n_1_9:aa54",
@@ -616,7 +616,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "左にいるわね！",
-   "en": ""
+   "en": "It's to the left!"
   },
   {
    "id": "talk_n_1_9:ab84",
@@ -625,7 +625,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "右上にいるわね！",
-   "en": ""
+   "en": "It's to the[n]upper right!"
   },
   {
    "id": "talk_n_1_9:acb4",
@@ -634,7 +634,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "左上にいるわね！",
-   "en": ""
+   "en": "It's to the[n]upper left!"
   },
   {
    "id": "talk_n_1_9:ade4",
@@ -643,7 +643,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "右下にいるわね！",
-   "en": ""
+   "en": "It's to the[n]lower right!"
   },
   {
    "id": "talk_n_1_9:af14",
@@ -652,7 +652,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "左下にいるわね！",
-   "en": ""
+   "en": "It's to the[n]lower left!"
   },
   {
    "id": "talk_n_1_9:b044",
@@ -661,7 +661,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "ずっと上の方に[n]いるわね。",
-   "en": ""
+   "en": "It's far above me."
   },
   {
    "id": "talk_n_1_9:b174",
@@ -670,7 +670,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "ずっと下の方に[n]いるわね。",
-   "en": ""
+   "en": "It's far below me."
   },
   {
    "id": "talk_n_1_9:b2a4",
@@ -679,7 +679,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "ずっと右の方に[n]いるわね。",
-   "en": ""
+   "en": "It's far to[n]the right."
   },
   {
    "id": "talk_n_1_9:b3d4",
@@ -688,7 +688,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "ずっと左の方に[n]いるわね。",
-   "en": ""
+   "en": "It's far to the left."
   },
   {
    "id": "talk_n_1_9:b504",
@@ -697,7 +697,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "ずっと右上の方[n]にいるわね。",
-   "en": ""
+   "en": "It's far to the[n]upper right."
   },
   {
    "id": "talk_n_1_9:b634",
@@ -706,7 +706,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "ずっと左上の方[n]にいるわね。",
-   "en": ""
+   "en": "It's far to the[n]upper left."
   },
   {
    "id": "talk_n_1_9:b764",
@@ -715,7 +715,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "ずっと右下の方[n]にいるわね。",
-   "en": ""
+   "en": "It's far to the[n]lower right."
   },
   {
    "id": "talk_n_1_9:b894",
@@ -724,7 +724,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "ずっと左下の方[n]にいるわね。",
-   "en": ""
+   "en": "It's far to the[n]lower left."
   },
   {
    "id": "talk_n_1_9:b9fc",
@@ -733,7 +733,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "こんな所にコー[n]ヒー牛乳？",
-   "en": ""
+   "en": "Coffee milk, in a[n]place like this?"
   },
   {
    "id": "talk_n_1_9:bbcc",
@@ -741,7 +741,7 @@
    "in": "1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "良守がよく飲ん[n]でるって？[n]へぇ。",
-   "en": ""
+   "en": "Yoshimori drinks[n]it a lot, you[n]say? Well, well."
   },
   {
    "id": "talk_n_1_9:bd34",
@@ -750,7 +750,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "弁当だ",
-   "en": ""
+   "en": "It's a bento."
   },
   {
    "id": "talk_n_1_9:bf04",
@@ -759,7 +759,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "そうだね、これ[n]食べて体力つけ[n]とくよ。",
-   "en": ""
+   "en": "You're right, I'll[n]eat this and build[n]up my strength."
   },
   {
    "id": "talk_n_1_9:c06c",
@@ -768,7 +768,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "サンドイッチ、[n]か",
-   "en": ""
+   "en": "A sandwich, hm?"
   },
   {
    "id": "talk_n_1_9:c23c",
@@ -777,7 +777,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "あぁ、ずいぶん[n]ボリュームがあ[n]るね。",
-   "en": ""
+   "en": "Yes, it's certainly[n]a hefty one."
   },
   {
    "id": "talk_n_1_9:c3a4",
@@ -786,7 +786,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "イチゴのショー[n]トケーキか。",
-   "en": ""
+   "en": "Strawberry[n]shortcake, hm?"
   },
   {
    "id": "talk_n_1_9:c574",
@@ -795,7 +795,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "良守は甘いもの[n]に目がなかった[n]なぁ。",
-   "en": ""
+   "en": "Yoshimori[n]always did have[n]a weakness[n]for sweets."
   },
   {
    "id": "talk_n_1_9:c6dc",
@@ -804,7 +804,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "城？…お菓子か、[n]これ",
-   "en": ""
+   "en": "A castle? ...Is[n]this candy?"
   },
   {
    "id": "talk_n_1_9:c8ac",
@@ -813,7 +813,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "そうだね、ピン[n]チになったら食[n]べるよ。",
-   "en": ""
+   "en": "You're right,[n]I'll eat it when[n]I'm in a pinch."
   },
   {
    "id": "talk_n_1_9:cac4",
@@ -822,7 +822,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "結界術の力が[n]あがったみたい。",
-   "en": ""
+   "en": "My kekkaijutsu[n]seems to have[n]gotten stronger."
   },
   {
    "id": "talk_n_1_9:cbf4",
@@ -831,7 +831,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "クナイね。[n]滅の力が上がっ[n]たみたい。",
-   "en": ""
+   "en": "A kunai. My Metsu[n]seems to have[n]gotten stronger."
   },
   {
    "id": "talk_n_1_9:cf3c",
@@ -840,7 +840,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "少し結界が頑丈[n]になったかしら。",
-   "en": ""
+   "en": "Did my kekkai get[n]a little tougher,[n]I wonder?"
   },
   {
    "id": "talk_n_1_9:d3ec",
@@ -857,7 +857,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "ふむ、棒結界の[n]奥義書か。",
-   "en": ""
+   "en": "Hm, a secret[n]scroll on the[n]Pole Kekkai."
   },
   {
    "id": "talk_n_1_9:d80c",
@@ -866,7 +866,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "ふむ、多重結界[n]の奥義書か。",
-   "en": ""
+   "en": "Hm, a secret[n]scroll on the[n]Layered Kekkai."
   },
   {
    "id": "talk_n_1_9:d93c",
@@ -875,7 +875,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "よし。",
-   "en": ""
+   "en": "Good."
   },
   {
    "id": "talk_n_1_9:da78",
@@ -884,7 +884,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "実験時音。",
-   "en": ""
+   "en": "Test Tokine."
   },
   {
    "id": "talk_n_1_9:dbb4",
@@ -893,7 +893,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "実験時音２。",
-   "en": ""
+   "en": "Test Tokine 2."
   }
  ]
 }

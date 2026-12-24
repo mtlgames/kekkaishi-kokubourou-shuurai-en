@@ -6,7 +6,7 @@
    "in": "0_7 1_7 2_7",
    "box": "story",
    "jp": "この…[n]うじゃうじゃ来やがって…",
-   "en": ""
+   "en": "Damn... They just keep swarming in..."
   },
   {
    "id": "talk_n_0_7:2d218",
@@ -14,7 +14,7 @@
    "in": "0_7 1_7 2_7",
    "box": "story",
    "jp": "とばすんじゃないよ。",
-   "en": ""
+   "en": "Don't go all out yet."
   },
   {
    "id": "talk_n_0_7:2d2fc",
@@ -22,7 +22,7 @@
    "in": "0_7 0_9 1_7 1_9 2_7 2_8",
    "box": "story",
    "jp": "え？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "talk_n_0_7:2d3a8",
@@ -30,7 +30,7 @@
    "in": "0_7 0_9 1_7 1_9 2_7 2_8",
    "box": "story",
    "jp": "こんなザコばっかりな[n]ハズはない。",
-   "en": ""
+   "en": "They can't all be small fry like these."
   },
   {
    "id": "talk_n_0_7:2d454",
@@ -38,7 +38,7 @@
    "in": "0_7 1_7 2_7",
    "box": "story",
    "jp": "ここで消耗したら[n]敵の思うツボだ。",
-   "en": ""
+   "en": "If we wear ourselves out here, we'll[n]be playing right into their hands."
   },
   {
    "id": "talk_n_0_7:2d538",
@@ -46,7 +46,7 @@
    "in": "0_7 1_7 2_7",
    "box": "story",
    "jp": "あぁ！",
-   "en": ""
+   "en": "Right!"
   },
   {
    "id": "talk_n_0_7:2d818",
@@ -62,7 +62,7 @@
    "in": "0_7 1_7 2_7",
    "box": "story",
    "jp": "どうした時音？",
-   "en": ""
+   "en": "What's wrong, Tokine?"
   },
   {
    "id": "talk_n_0_7:2d9a8",
@@ -70,7 +70,7 @@
    "in": "0_7 1_7 2_7",
    "box": "story",
    "jp": "この場所も時間で[n]ふさがってるみたいね。",
-   "en": ""
+   "en": "It looks like this spot gets[n]sealed off after a while, too."
   },
   {
    "id": "talk_n_0_7:2da8c",
@@ -78,7 +78,7 @@
    "in": "0_7 1_7 2_7",
    "box": "story",
    "jp": "ホントか？[n]斑尾！",
-   "en": ""
+   "en": "For real? Madarao!"
   },
   {
    "id": "talk_n_0_7:2db38",
@@ -86,7 +86,7 @@
    "in": "0_7 1_7 2_7",
    "box": "story",
    "jp": "こいつがどこから反応して[n]いるかわかるか？",
-   "en": ""
+   "en": "Can you tell where[n]this thing gets set off?"
   },
   {
    "id": "talk_n_0_7:2dc1c",
@@ -94,7 +94,7 @@
    "in": "0_7 1_7 2_7",
    "box": "story",
    "jp": "さっき校舎に入る時に[n]変な感じがしたね。",
-   "en": ""
+   "en": "I did get an odd feeling when we[n]went into the school building just now."
   },
   {
    "id": "talk_n_0_7:2dd00",
@@ -102,7 +102,7 @@
    "in": "0_7 1_7 2_7",
    "box": "story",
    "jp": "わかった！[n]校舎への侵入がカウント[n]ダウンの始まりだな！[n]",
-   "en": ""
+   "en": "Got it! The countdown starts[n]when we enter the building!"
   },
   {
    "id": "talk_n_0_7:2dfe0",
@@ -110,7 +110,7 @@
    "in": "0_7 1_7 2_7",
    "box": "story",
    "jp": "閉じ込められたか。",
-   "en": ""
+   "en": "They locked us in, huh."
   },
   {
    "id": "talk_n_0_7:2e08c",
@@ -118,7 +118,7 @@
    "in": "0_7 1_7 2_7",
    "box": "story",
    "jp": "冷静だね。[n]この霧は今までのと[n]違うみたいだけど。[n]",
-   "en": ""
+   "en": "How calm you are. This mist doesn't[n]seem to be like the others, though."
   },
   {
    "id": "talk_n_0_7:2e138",
@@ -126,7 +126,7 @@
    "in": "0_7 1_7 2_7",
    "box": "story",
    "jp": "力がうまく出ない…[n]大きい結界が出せない。",
-   "en": ""
+   "en": "My power won't come out right...[n]I can't make a large kekkai."
   },
   {
    "id": "talk_n_0_7:2e1e4",
@@ -134,7 +134,7 @@
    "in": "0_7 1_7 2_7",
    "box": "story",
    "jp": "ヨッシ－。[n]大きいやつ出してみなよ。",
-   "en": ""
+   "en": "Yosshi. Try making a big one."
   },
   {
    "id": "talk_n_0_7:2e2c8",
@@ -142,7 +142,7 @@
    "in": "0_7 1_7 2_7",
    "box": "story",
    "jp": "ふぬぬ…ぬ…。くっそー！[n]俺もダメだ。",
-   "en": ""
+   "en": "Hnnngh... ngh... Dammit! I can't do it either."
   },
   {
    "id": "talk_n_0_7:2e3ac",
@@ -150,7 +150,7 @@
    "in": "0_7 1_7 2_7",
    "box": "story",
    "jp": "でも解決策はあれなんだろ？",
-   "en": ""
+   "en": "But we fix it the same way, right?"
   },
   {
    "id": "talk_n_0_7:2e458",
@@ -158,7 +158,7 @@
    "in": "0_7 1_7 2_7",
    "box": "story",
    "jp": "そう。[n]この霧を吐いてるやつを[n]倒せばいいのさ。[n]",
-   "en": ""
+   "en": "That's right. Just beat whatever's[n]breathing out this mist."
   },
   {
    "id": "talk_n_0_7:2e700",
@@ -166,7 +166,7 @@
    "in": "0_7 1_7 2_7",
    "box": "story",
    "jp": "よし！[n]霧のやつは全滅したな。",
-   "en": ""
+   "en": "All right! That's all the[n]mist ones wiped out."
   },
   {
    "id": "talk_n_0_7:2e7ac",
@@ -174,7 +174,7 @@
    "in": "0_7 1_7 2_7",
    "box": "story",
    "jp": "お？[n]どこかで扉が開いたみたいだね。",
-   "en": ""
+   "en": "Oh? Sounds like a door's[n]opened somewhere."
   },
   {
    "id": "talk_n_0_7:2e9d0",
@@ -182,7 +182,7 @@
    "in": "0_7 1_7 2_7",
    "box": "story",
    "jp": "ちょっと待った！",
-   "en": ""
+   "en": "Hold up a sec!"
   },
   {
    "id": "talk_n_0_7:2ea7c",
@@ -190,7 +190,7 @@
    "in": "0_7 1_7 2_7",
    "box": "story",
    "jp": "どうしたの？",
-   "en": ""
+   "en": "What is it?"
   },
   {
    "id": "talk_n_0_7:2eb60",
@@ -198,7 +198,7 @@
    "in": "0_7 1_7 2_7",
    "box": "story",
    "jp": "裏庭に急ぎたいところだが、[n]屋上にやっかいな妖がいる。",
-   "en": ""
+   "en": "I know we wanna hurry to the[n]back courtyard, but there's[n]a nasty ayakashi on the roof."
   },
   {
    "id": "talk_n_0_7:2ec0c",
@@ -206,7 +206,7 @@
    "in": "0_7 1_7 2_7",
    "box": "story",
    "jp": "放っておいたら[n]後々が大変そうだねぇ。",
-   "en": ""
+   "en": "Leave it be, and we'll have[n]quite the headache later on."
   },
   {
    "id": "talk_n_0_7:2ecb8",
@@ -214,7 +214,7 @@
    "in": "0_7 1_7 2_7",
    "box": "story",
    "jp": "じゃあ、さっさと屋上のやつを[n]やっつけに行くか。",
-   "en": ""
+   "en": "Then let's hurry up and go[n]beat the one on the roof."
   },
   {
    "id": "talk_n_0_7:2ef60",
@@ -222,7 +222,7 @@
    "in": "0_7 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_7",
    "box": "bubble story",
    "jp": "よし！",
-   "en": ""
+   "en": "All right!"
   },
   {
    "id": "talk_n_0_7:2f00c",
@@ -230,7 +230,7 @@
    "in": "0_7 1_7 2_7",
    "box": "story",
    "jp": "高等部にもどって[n]裏庭に行くぞ！",
-   "en": ""
+   "en": "Back to the high school, then[n]on to the back courtyard!"
   },
   {
    "id": "talk_n_0_7:2f1a0",
@@ -238,7 +238,7 @@
    "in": "0_7 1_7 2_7",
    "box": "story",
    "jp": "とびぬけて強いやつがいる…。[n]まずはここらへんのやつらを[n]片付けようか。[n]",
-   "en": ""
+   "en": "There's one here far stronger[n]than the rest... Let's clean up the[n]ones around here first, shall we?"
   },
   {
    "id": "talk_n_0_7:2f24c",
@@ -246,7 +246,7 @@
    "in": "0_7 1_7 2_7",
    "box": "story",
    "jp": "おう！[n]そのつもりだ。",
-   "en": ""
+   "en": "Yeah! That's the plan."
   }
  ]
 }

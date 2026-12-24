@@ -6,7 +6,7 @@
    "in": "0_6 1_6 2_6",
    "box": "story",
    "jp": "特訓ねぇ…いーんじゃない？[n]好きにしなよ。",
-   "en": ""
+   "en": "Special training, hm... Well,[n]why not? Do as you like."
   },
   {
    "id": "talk_n_0_6:2d214",
@@ -14,7 +14,7 @@
    "in": "0_6 1_6 2_6",
    "box": "story",
    "jp": "いや、お前も手伝えよ。",
-   "en": ""
+   "en": "Uh, no, you're helping too."
   },
   {
    "id": "talk_n_0_6:2d2c0",
@@ -22,7 +22,7 @@
    "in": "0_6 1_6 2_6",
    "box": "story",
    "jp": "で、ヨッシ－、亜十羅ちゃんて[n]どんな子よ？",
-   "en": ""
+   "en": "So, Yosshi, what's this Atora-chan like?"
   },
   {
    "id": "talk_n_0_6:2d3a4",
@@ -30,7 +30,7 @@
    "in": "0_6 1_6 2_6",
    "box": "story",
    "jp": "んー。なんか…こう…。[n]元気な…。",
-   "en": ""
+   "en": "Hmm. She's kinda...[n]y'know... full of energy..."
   },
   {
    "id": "talk_n_0_6:2d450",
@@ -38,7 +38,7 @@
    "in": "0_6 1_6 2_6",
    "box": "story",
    "jp": "白尾…なんで良守に聞くの？",
-   "en": ""
+   "en": "Hakubi... Why are you asking Yoshimori?"
   },
   {
    "id": "talk_n_0_6:2d534",
@@ -46,7 +46,7 @@
    "in": "0_6 1_6 2_6",
    "box": "story",
    "jp": "え、いやっ…",
-   "en": ""
+   "en": "Eh? Uh, well..."
   },
   {
    "id": "talk_n_0_6:2d5e0",
@@ -54,7 +54,7 @@
    "in": "0_6 1_6 2_6",
    "box": "story",
    "jp": "あ！ホラホラ[n]ゲンゲン来たぜ！！",
-   "en": ""
+   "en": "Oh! Look, look, Gen-Gen's here!!"
   },
   {
    "id": "talk_n_0_6:2d7a8",
@@ -62,7 +62,7 @@
    "in": "0_6 1_6 2_6",
    "box": "story",
    "jp": "（オイオイ、のっけから[n]　とぼとぼしてるぞ…）",
-   "en": ""
+   "en": "(Whoa, whoa, he's dragging[n]his feet right from the start...)"
   },
   {
    "id": "talk_n_0_6:2d854",
@@ -70,7 +70,7 @@
    "in": "0_6 1_6 2_6",
    "box": "story",
    "jp": "（こってりしぼられたの[n]　かしら…？）",
-   "en": ""
+   "en": "(Did he get a thorough[n]scolding, I wonder...?)"
   },
   {
    "id": "talk_n_0_6:2d938",
@@ -78,7 +78,7 @@
    "in": "0_6 1_6 2_6",
    "box": "story",
    "jp": "お、おう志々尾。",
-   "en": ""
+   "en": "H-hey, Shishio."
   },
   {
    "id": "talk_n_0_6:2d9e4",
@@ -86,7 +86,7 @@
    "in": "0_6 1_6 2_6",
    "box": "story",
    "jp": "お前、精神統一してたんだろ？",
-   "en": ""
+   "en": "You were focusing your mind, right?"
   },
   {
    "id": "talk_n_0_6:2da90",
@@ -94,7 +94,7 @@
    "in": "0_6 1_6 2_6",
    "box": "story",
    "jp": "今日も気合入れてこーぜ！[n]な！",
-   "en": ""
+   "en": "Let's get fired up again today! Yeah?"
   },
   {
    "id": "talk_n_0_6:2db74",
@@ -102,7 +102,7 @@
    "in": "0_6 1_6 2_6",
    "box": "story",
    "jp": "（ああ…良守がフツーに[n]　フォローに行ってる…）",
-   "en": ""
+   "en": "(Oh... Yoshimori's going over to cheer[n]him up, like it's the most normal thing...)"
   },
   {
    "id": "talk_n_0_6:2dc20",
@@ -110,7 +110,7 @@
    "in": "0_6 1_6 2_6",
    "box": "story",
    "jp": "精神統一…[n]ね…",
-   "en": ""
+   "en": "Focusing my mind... huh..."
   },
   {
    "id": "talk_n_0_6:2dccc",
@@ -118,7 +118,7 @@
    "in": "0_6 1_6 2_6",
    "box": "story",
    "jp": "無駄に…[n]なったな…",
-   "en": ""
+   "en": "All that... for nothing..."
   },
   {
    "id": "talk_n_0_6:2ddb0",
@@ -126,7 +126,7 @@
    "in": "0_6 1_6 2_6",
    "box": "story",
    "jp": "（俺、こんなのと新しい戦い方[n]　できんの…！？）",
-   "en": ""
+   "en": "(Can I really pull off a new way[n]of fighting with this guy...!?)"
   },
   {
    "id": "talk_n_0_6:2de94",
@@ -134,7 +134,7 @@
    "in": "0_6 1_6 2_6",
    "box": "story",
    "jp": "限君、亜土羅さんは？",
-   "en": ""
+   "en": "Gen-kun, where's Atora-san?"
   },
   {
    "id": "talk_n_0_6:2df40",
@@ -142,7 +142,7 @@
    "in": "0_6 1_6 2_6",
    "box": "story",
    "jp": "校舎前にいると思う。",
-   "en": ""
+   "en": "In front of the school, I think."
   },
   {
    "id": "talk_n_0_6:2e3e8",
@@ -150,7 +150,7 @@
    "in": "0_6 1_6 2_6",
    "box": "story",
    "jp": "うーん。[n]さっそく校舎の入り口が[n]閉まってるぜ。[n]",
-   "en": ""
+   "en": "Hmm. The school entrance is shut already."
   },
   {
    "id": "talk_n_0_6:2e494",
@@ -158,7 +158,7 @@
    "in": "0_6 1_6 2_6",
    "box": "story",
    "jp": "あの女の仕業だな…",
-   "en": ""
+   "en": "That woman's doing..."
   },
   {
    "id": "talk_n_0_6:2e540",
@@ -166,7 +166,7 @@
    "in": "0_6 1_6 2_6",
    "box": "story",
    "jp": "ずいぶん気合が入ってるねぇ…。",
-   "en": ""
+   "en": "My, my, she's really going all out..."
   },
   {
    "id": "talk_n_0_6:2e5ec",
@@ -174,7 +174,7 @@
    "in": "0_6 1_6 2_6",
    "box": "story",
    "jp": "亜十羅ちゃん…",
-   "en": ""
+   "en": "Atora-chan..."
   },
   {
    "id": "talk_n_0_6:2e698",
@@ -182,7 +182,7 @@
    "in": "0_6 1_6 2_6",
    "box": "story",
    "jp": "妖の気配が増えてきてる。",
-   "en": ""
+   "en": "I'm sensing more and more ayakashi."
   },
   {
    "id": "talk_n_0_6:2e744",
@@ -190,7 +190,7 @@
    "in": "0_6 1_6 2_6",
    "box": "story",
    "jp": "まずはここの妖を[n]全てやっつけろってことか…。",
-   "en": ""
+   "en": "So first we gotta beat every[n]last ayakashi here, huh..."
   },
   {
    "id": "talk_n_0_6:2e980",
@@ -198,7 +198,7 @@
    "in": "0_6 1_6 2_6",
    "box": "story",
    "jp": "なんか匂うんだよねぇ。",
-   "en": ""
+   "en": "Something smells around here, you know."
   },
   {
    "id": "talk_n_0_6:2ea64",
@@ -206,7 +206,7 @@
    "in": "0_6 1_6 2_6",
    "box": "story",
    "jp": "良守！上見て！",
-   "en": ""
+   "en": "Yoshimori! Look up!"
   },
   {
    "id": "talk_n_0_6:2eb10",
@@ -214,7 +214,7 @@
    "in": "0_6 1_6 2_6",
    "box": "story",
    "jp": "あれは上に抜ける[n]抜け穴じゃないかい？",
-   "en": ""
+   "en": "Isn't that a hole leading[n]up to the next floor?"
   },
   {
    "id": "talk_n_0_6:2ebf4",
@@ -222,7 +222,7 @@
    "in": "0_6 1_6 2_6",
    "box": "story",
    "jp": "んんっ…っ、あれか！",
-   "en": ""
+   "en": "Nnngh... Oh, that!"
   },
   {
    "id": "talk_n_0_6:2ede0",
@@ -230,7 +230,7 @@
    "in": "0_6 1_6 2_6",
    "box": "story",
    "jp": "ゴホゴホッ、なんだこりゃ！？",
-   "en": ""
+   "en": "Koff, koff! What the heck is this!?"
   },
   {
    "id": "talk_n_0_6:2ee8c",
@@ -238,7 +238,7 @@
    "in": "0_6 1_6 2_6",
    "box": "story",
    "jp": "これも妖の仕業だね…",
-   "en": ""
+   "en": "This is an ayakashi's work, too..."
   },
   {
    "id": "talk_n_0_6:2ef38",
@@ -246,7 +246,7 @@
    "in": "0_6 1_6 2_6",
    "box": "story",
    "jp": "動きを阻害(そがい）する煙を[n]吐くものもいるんだね。",
-   "en": ""
+   "en": "So some of them breathe out[n]smoke that slows you down, hm."
   },
   {
    "id": "talk_n_0_6:2efe4",
@@ -254,7 +254,7 @@
    "in": "0_6 1_6 2_6",
    "box": "story",
    "jp": "やりづれぇな、どうすりゃいい？",
-   "en": ""
+   "en": "This is a real pain. What do I do?"
   },
   {
    "id": "talk_n_0_6:2f0c8",
@@ -262,7 +262,7 @@
    "in": "0_6 1_6 2_6",
    "box": "story",
    "jp": "脚力はあてにしない[n]ほうがいいね。",
-   "en": ""
+   "en": "You'd better not count on your speed."
   },
   {
    "id": "talk_n_0_6:2f174",
@@ -270,7 +270,7 @@
    "in": "0_6 1_6 2_6",
    "box": "story",
    "jp": "結界をうまく使って最優先で[n]煙を吐く妖を探しな。",
-   "en": ""
+   "en": "Make good use of your kekkai,[n]and find the ayakashi breathing[n]smoke before anything else."
   },
   {
    "id": "talk_n_0_6:2f3e0",
@@ -278,7 +278,7 @@
    "in": "0_6 1_6 2_6",
    "box": "story",
    "jp": "よっしゃ、仕留めたぞ！",
-   "en": ""
+   "en": "Hell yeah, got it!"
   },
   {
    "id": "talk_n_0_6:2f48c",
@@ -286,7 +286,7 @@
    "in": "0_6 1_6 2_6",
    "box": "story",
    "jp": "煙が薄れていくね。",
-   "en": ""
+   "en": "The smoke's thinning out."
   },
   {
    "id": "talk_n_0_6:2f570",
@@ -294,7 +294,7 @@
    "in": "0_6 1_6 2_6",
    "box": "story",
    "jp": "あ、見てよ良守！[n]天井に抜け穴が隠れてたよ！",
-   "en": ""
+   "en": "Oh, look, Yoshimori! There was[n]a hole hidden in the ceiling!"
   },
   {
    "id": "talk_n_0_6:2f61c",
@@ -302,7 +302,7 @@
    "in": "0_6 1_6 2_6",
    "box": "story",
    "jp": "行っくぜー！",
-   "en": ""
+   "en": "Here I gooo!"
   },
   {
    "id": "talk_n_0_6:2f800",
@@ -310,7 +310,7 @@
    "in": "0_6 1_6 2_6",
    "box": "story",
    "jp": "ゲホッ、何だか体がだるい…",
-   "en": ""
+   "en": "Koff... My body feels all heavy..."
   },
   {
    "id": "talk_n_0_6:2f8ac",
@@ -318,7 +318,7 @@
    "in": "0_6 1_6 2_6",
    "box": "story",
    "jp": "これは…！[n]良守！こりゃあヤバいよ！",
-   "en": ""
+   "en": "This is...! Yoshimori! We're in trouble here!"
   },
   {
    "id": "talk_n_0_6:2f958",
@@ -326,7 +326,7 @@
    "in": "0_6 1_6 2_6",
    "box": "story",
    "jp": "この霧に体力が[n]奪われていってるんだ！",
-   "en": ""
+   "en": "This mist is sucking away your strength!"
   },
   {
    "id": "talk_n_0_6:2fa04",
@@ -334,7 +334,7 @@
    "in": "0_6 1_6 2_6",
    "box": "story",
    "jp": "こりゃ寝不足とか風邪より[n]キツいな…。",
-   "en": ""
+   "en": "This is way worse than[n]no sleep or a cold..."
   },
   {
    "id": "talk_n_0_6:2fae8",
@@ -342,7 +342,7 @@
    "in": "0_6 1_6 2_6",
    "box": "story",
    "jp": "当たり前だろ！[n]霧を吐いてるやつを[n]早くやっつけなきゃ！[n]",
-   "en": ""
+   "en": "Well, of course it is! You've got[n]to beat whatever's breathing[n]out that mist, and fast!"
   }
  ]
 }

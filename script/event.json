@@ -6,7 +6,7 @@
    "group": "event",
    "box": "story",
    "jp": "その様子じゃ、[n]まだ妖（あやかし）は[n]見つけてねぇようだな。[n]",
-   "en": ""
+   "en": "From the look of you, you haven't[n]found the ayakashi yet either."
   },
   {
    "id": "event:8d8",
@@ -14,7 +14,7 @@
    "group": "event",
    "box": "story",
    "jp": "もうすぐ見つけてくるわよ。[n]うちの白尾（はくび）が。",
-   "en": ""
+   "en": "We'll find it any minute[n]now. My Hakubi will, that is."
   },
   {
    "id": "event:984",
@@ -22,7 +22,7 @@
    "group": "event",
    "box": "story",
    "jp": "でも…",
-   "en": ""
+   "en": "But..."
   },
   {
    "id": "event:a68",
@@ -30,7 +30,7 @@
    "group": "event",
    "box": "story",
    "jp": "でも？",
-   "en": ""
+   "en": "But?"
   },
   {
    "id": "event:b14",
@@ -38,7 +38,7 @@
    "group": "event",
    "box": "story",
    "jp": "先に見つけたら、[n]私がまた仕留めちゃうわね。",
-   "en": ""
+   "en": "If we find it first, I'll just[n]end up finishing it off again."
   },
   {
    "id": "event:bc0",
@@ -46,7 +46,7 @@
    "group": "event",
    "box": "story",
    "jp": "少しハンデあげましょうか？",
-   "en": ""
+   "en": "Shall I give you a little handicap?"
   },
   {
    "id": "event:ca4",
@@ -54,7 +54,7 @@
    "group": "event",
    "box": "story",
    "jp": "ハンデなんているか！[n]大体、俺はお前と勝負なんて…",
-   "en": ""
+   "en": "Like I need a handicap! Anyway, I'm[n]not trying to compete with you..."
   },
   {
    "id": "event:d50",
@@ -62,7 +62,7 @@
    "group": "event",
    "box": "story",
    "jp": "いたよ良守！",
-   "en": ""
+   "en": "There it is, Yoshimori!"
   },
   {
    "id": "event:e34",
@@ -70,7 +70,7 @@
    "group": "event",
    "box": "story",
    "jp": "よっしゃ！",
-   "en": ""
+   "en": "All right!"
   },
   {
    "id": "event:f18",
@@ -78,7 +78,7 @@
    "group": "event",
    "box": "story",
    "jp": "結！",
-   "en": ""
+   "en": "Ketsu!"
   },
   {
    "id": "event:ffc",
@@ -86,7 +86,7 @@
    "group": "event",
    "box": "story",
    "jp": "何すんだ時音！！",
-   "en": ""
+   "en": "What the hell, Tokine!!"
   },
   {
    "id": "event:10a8",
@@ -94,7 +94,7 @@
    "group": "event",
    "box": "story",
    "jp": "ちょっと遅かったな、ヨッシー。",
-   "en": ""
+   "en": "Just a little too slow, Yosshi."
   },
   {
    "id": "event:1154",
@@ -102,7 +102,7 @@
    "group": "event",
    "box": "story",
    "jp": "じゃあね。",
-   "en": ""
+   "en": "See you."
   },
   {
    "id": "event:1200",
@@ -110,7 +110,7 @@
    "group": "event",
    "box": "story",
    "jp": "くっ！",
-   "en": ""
+   "en": "Ngh!"
   },
   {
    "id": "event:12ac",
@@ -118,7 +118,7 @@
    "group": "event",
    "box": "story",
    "jp": "こんなのすぐ挽回（ばんかい）[n]出来るさ。ついといで！",
-   "en": ""
+   "en": "We'll make up for this[n]in no time. Follow me!"
   },
   {
    "id": "event:1390",
@@ -126,7 +126,7 @@
    "group": "event",
    "box": "story",
    "jp": "方向あってんだろうな！",
-   "en": ""
+   "en": "You sure this is the right way!?"
   },
   {
    "id": "event:143c",
@@ -134,7 +134,7 @@
    "group": "event",
    "box": "story",
    "jp": "あたしの鼻をなめんじゃないよ！",
-   "en": ""
+   "en": "Don't you dare doubt this nose!"
   },
   {
    "id": "event:1520",
@@ -142,7 +142,7 @@
    "group": "event",
    "box": "story",
    "jp": "！[n]とらえた！",
-   "en": ""
+   "en": "! Got it!"
   },
   {
    "id": "event:15cc",
@@ -150,7 +150,7 @@
    "group": "event",
    "box": "story",
    "jp": "逃がすんじゃないよ！",
-   "en": ""
+   "en": "Don't you let it get away!"
   },
   {
    "id": "event:1678",
@@ -158,7 +158,7 @@
    "group": "event",
    "box": "story",
    "jp": "待てコラー！！",
-   "en": ""
+   "en": "Get back here, you!!"
   },
   {
    "id": "event:1a7c",
@@ -166,7 +166,7 @@
    "group": "event",
    "box": "story",
    "jp": "良守、[n]烏森では季節はずれの桜が[n]咲く事は知っておろう。[n]",
-   "en": ""
+   "en": "Yoshimori, you know of the cherry[n]tree that blooms out of season[n]at Karasumori, do you not?"
   },
   {
    "id": "event:1b28",
@@ -174,7 +174,7 @@
    "group": "event",
    "box": "story",
    "jp": "ああ、[n]寒桜（かんざくら）だろ。[n]学校でも有名になってる。[n]",
-   "en": ""
+   "en": "Yeah, the winter cherry, right?[n]It's famous at school, too."
   },
   {
    "id": "event:1bd4",
@@ -182,7 +182,7 @@
    "group": "event",
    "box": "story",
    "jp": "その寒桜に、[n]妖が寄って来るのだ。",
-   "en": ""
+   "en": "That winter cherry is[n]drawing ayakashi to it."
   },
   {
    "id": "event:1c80",
@@ -190,7 +190,7 @@
    "group": "event",
    "box": "story",
    "jp": "雪村を打ちのめし、[n]妖を退治するのじゃ。[n]よいな？[n]",
-   "en": ""
+   "en": "Thrash the Yukimuras and exterminate[n]those ayakashi. Is that clear?"
   },
   {
    "id": "event:1d2c",
@@ -198,7 +198,7 @@
    "group": "event",
    "box": "story",
    "jp": "ま、勝ち負けはいいんじゃね？",
-   "en": ""
+   "en": "Eh, who cares who wins or loses?"
   },
   {
    "id": "event:1e10",
@@ -206,7 +206,7 @@
    "group": "event",
    "box": "story",
    "jp": "な！",
-   "en": ""
+   "en": "Wha--!"
   },
   {
    "id": "event:1ebc",
@@ -214,7 +214,7 @@
    "group": "event",
    "box": "story",
    "jp": "仕事は、こなしてんだし。",
-   "en": ""
+   "en": "I mean, I'm getting the job done."
   },
   {
    "id": "event:1fa0",
@@ -222,7 +222,7 @@
    "group": "event",
    "box": "story",
    "jp": "ぬわー！！[n]このふぬけが！！！",
-   "en": ""
+   "en": "Gwaaah!! You spineless whelp!!!"
   },
   {
    "id": "event:204c",
@@ -230,7 +230,7 @@
    "group": "event",
    "box": "story",
    "jp": "正統継承者[n]（せいとうけいしょうしゃ）[n]としての自覚が足らんわー！！[n]",
-   "en": ""
+   "en": "You haven't the faintest sense of what[n]it means to be the legitimate heir!!"
   },
   {
    "id": "event:2130",
@@ -238,7 +238,7 @@
    "group": "event",
    "box": "story",
    "jp": "うるせー！！[n]継がねーぞこんな家ー！！",
-   "en": ""
+   "en": "Shut up!! Like I'd ever take[n]over this lousy house!!"
   },
   {
    "id": "event:248c",
@@ -246,7 +246,7 @@
    "group": "event",
    "box": "story",
    "jp": "良守。",
-   "en": ""
+   "en": "Yoshimori."
   },
   {
    "id": "event:2538",
@@ -254,7 +254,7 @@
    "group": "event",
    "box": "story",
    "jp": "なんだよ？",
-   "en": ""
+   "en": "What do you want?"
   },
   {
    "id": "event:25e4",
@@ -262,7 +262,7 @@
    "group": "event",
    "box": "story",
    "jp": "色々聞いたよ。",
-   "en": ""
+   "en": "I've been hearing all sorts of things."
   },
   {
    "id": "event:2690",
@@ -270,7 +270,7 @@
    "group": "event",
    "box": "story",
    "jp": "おじいさん、お前の[n]ヤンチャぶりを嘆いていたぞ。",
-   "en": ""
+   "en": "Grandfather was lamenting[n]what a little hellion you are."
   },
   {
    "id": "event:273c",
@@ -278,7 +278,7 @@
    "group": "event",
    "box": "story",
    "jp": "お前はもう少し[n]良く考えて行動すべきだよ。",
-   "en": ""
+   "en": "You really ought to think[n]a bit more before you act."
   },
   {
    "id": "event:27e8",
@@ -286,7 +286,7 @@
    "group": "event",
    "box": "story",
    "jp": "今みたいな術の使い方じゃ[n]時音ちゃんにも勝ててないよ。",
-   "en": ""
+   "en": "The way you use your jutsu now,[n]you can't even beat Tokine-chan."
   },
   {
    "id": "event:2894",
@@ -294,7 +294,7 @@
    "group": "event",
    "box": "story",
    "jp": "俺は別に…",
-   "en": ""
+   "en": "It's not like I..."
   },
   {
    "id": "event:2940",
@@ -302,7 +302,7 @@
    "group": "event",
    "box": "story",
    "jp": "勝ち負けはいいよ。[n]難しい事もわかんねーし…",
-   "en": ""
+   "en": "I don't care about winning or losing. And[n]I don't get all that complicated stuff..."
   },
   {
    "id": "event:29ec",
@@ -310,7 +310,7 @@
    "group": "event",
    "box": "story",
    "jp": "ただ…誰かが傷ついたり[n]しなければそれで…",
-   "en": ""
+   "en": "Just... as long as nobody[n]gets hurt, then I'm..."
   },
   {
    "id": "event:2a98",
@@ -318,7 +318,7 @@
    "group": "event",
    "box": "story",
    "jp": "お前は優しいね。",
-   "en": ""
+   "en": "You're kind."
   },
   {
    "id": "event:2b7c",
@@ -326,7 +326,7 @@
    "group": "event",
    "box": "story",
    "jp": "だが、ぬるいな。",
-   "en": ""
+   "en": "But you're soft."
   },
   {
    "id": "event:2c60",
@@ -334,7 +334,7 @@
    "group": "event",
    "box": "story",
    "jp": "いいかげん自覚持てよ。",
-   "en": ""
+   "en": "It's about time you[n]understood your position."
   },
   {
    "id": "event:2d0c",
@@ -342,7 +342,7 @@
    "group": "event",
    "box": "story",
    "jp": "学校の近辺だけじゃない。[n]この町全体、それ以上の…",
-   "en": ""
+   "en": "It's not just the area around[n]the school. This whole town,[n]and even more than that..."
   },
   {
    "id": "event:2db8",
@@ -350,7 +350,7 @@
    "group": "event",
    "box": "story",
    "jp": "人間の命を、[n]お前は背負っている。",
-   "en": ""
+   "en": "You carry people's[n]lives on your shoulders."
   },
   {
    "id": "event:2e64",
@@ -358,7 +358,7 @@
    "group": "event",
    "box": "story",
    "jp": "お前は正統継承者なんだ。",
-   "en": ""
+   "en": "You are the legitimate heir, after all."
   },
   {
    "id": "event:2f48",
@@ -366,7 +366,7 @@
    "group": "event",
    "box": "story",
    "jp": "正統継承者？そんな[n]大義名分（たいぎめいぶん）[n]知るか！[n]",
-   "en": ""
+   "en": "Legitimate heir? Like I give a[n]damn about some noble cause!"
   },
   {
    "id": "event:2ff4",
@@ -374,7 +374,7 @@
    "group": "event",
    "box": "story",
    "jp": "俺は時音を二度と[n]傷つけないために戦う。[n]それで十分だ！！[n]",
-   "en": ""
+   "en": "I fight so that Tokine never gets hurt[n]again. That's all the reason I need!!"
   },
   {
    "id": "event:30a0",
@@ -382,7 +382,7 @@
    "group": "event",
    "box": "story",
    "jp": "けど…別にお前に[n]言われたからじゃねーけど、",
-   "en": ""
+   "en": "But... and it's not 'cause[n]you said so or anything,"
   },
   {
    "id": "event:314c",
@@ -390,7 +390,7 @@
    "group": "event",
    "box": "story",
    "jp": "俺もこのままで[n]いいとは思わないし、",
-   "en": ""
+   "en": "I don't think I can just[n]stay like this either,"
   },
   {
    "id": "event:31f8",
@@ -398,7 +398,7 @@
    "group": "event",
    "box": "story",
    "jp": "最悪の事態なんて[n]考えたくもない。[n]だから…[n]",
-   "en": ""
+   "en": "and I don't even wanna think about[n]the worst that could happen. So..."
   },
   {
    "id": "event:32a4",
@@ -406,7 +406,7 @@
    "group": "event",
    "box": "story",
    "jp": "すべての元凶、[n]この烏森の力。俺が…[n]永遠に封印しようと思う。[n]",
-   "en": ""
+   "en": "The root of it all, the[n]power of Karasumori... I'm[n]gonna seal it away forever."
   },
   {
    "id": "event:3350",
@@ -414,7 +414,7 @@
    "group": "event",
    "box": "story",
    "jp": "なんだって？[n]烏森を永遠に封印する…？",
-   "en": ""
+   "en": "What was that? Seal[n]Karasumori away forever...?"
   },
   {
    "id": "event:33fc",
@@ -422,7 +422,7 @@
    "group": "event",
    "box": "story",
    "jp": "お前が？[n]どうやって？",
-   "en": ""
+   "en": "You will? And how?"
   },
   {
    "id": "event:34e0",
@@ -430,7 +430,7 @@
    "group": "event",
    "box": "story",
    "jp": "それは…[n]これから考えんだよ。",
-   "en": ""
+   "en": "That's... what I'm gonna figure out now."
   },
   {
    "id": "event:35c4",
@@ -438,7 +438,7 @@
    "group": "event",
    "box": "story",
    "jp": "俺がもっともっと強くなって[n]この烏森の力も、",
-   "en": ""
+   "en": "I'm gonna get way, way stronger,[n]and then this power of Karasumori,"
   },
   {
    "id": "event:3670",
@@ -446,7 +446,7 @@
    "group": "event",
    "box": "story",
    "jp": "くだらねーしがらみも[n]全部俺がねじふせる…",
-   "en": ""
+   "en": "and all the stupid baggage that comes[n]with it, I'll beat it all down myself..."
   },
   {
    "id": "event:3754",
@@ -454,7 +454,7 @@
    "group": "event",
    "box": "story",
    "jp": "いつか、必ず。",
-   "en": ""
+   "en": "Someday. I swear it."
   },
   {
    "id": "event:3838",
@@ -462,7 +462,7 @@
    "group": "event",
    "box": "story",
    "jp": "…[n]いいんじゃないか？[n]やってみろよ。[n]",
-   "en": ""
+   "en": "...Why not? Go ahead and try."
   },
   {
    "id": "event:391c",
@@ -470,7 +470,7 @@
    "group": "event",
    "box": "story",
    "jp": "え？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "event:39c8",
@@ -478,7 +478,7 @@
    "group": "event",
    "box": "story",
    "jp": "なんだよその顔。[n]俺はそれほど…[n]頭が固い訳じゃないさ。[n]",
-   "en": ""
+   "en": "What's with that face? I'm not[n]quite... that hard-headed, you know."
   },
   {
    "id": "event:3a74",
@@ -486,7 +486,7 @@
    "group": "event",
    "box": "story",
    "jp": "まあ、おじいさんなら[n]怒るだろうけどな。",
-   "en": ""
+   "en": "Well, I expect Grandfather[n]would be furious."
   },
   {
    "id": "event:3b58",
@@ -494,7 +494,7 @@
    "group": "event",
    "box": "story",
    "jp": "だが、烏森の謎に触れる事は、",
-   "en": ""
+   "en": "But touching the mystery of Karasumori"
   },
   {
    "id": "event:3c04",
@@ -502,7 +502,7 @@
    "group": "event",
    "box": "story",
    "jp": "この400年、禁忌（きんき）[n]とされてきた。",
-   "en": ""
+   "en": "has been taboo for these 400 years."
   },
   {
    "id": "event:3cb0",
@@ -510,7 +510,7 @@
    "group": "event",
    "box": "story",
    "jp": "何が起こるかわからない[n]未知の危険な領域だ。[n]わかっているな？[n]",
-   "en": ""
+   "en": "It's unknown, dangerous territory,[n]where anything could happen.[n]You do understand that?"
   },
   {
    "id": "event:3d94",
@@ -518,7 +518,7 @@
    "group": "event",
    "box": "story",
    "jp": "ああ。",
-   "en": ""
+   "en": "Yeah."
   },
   {
    "id": "event:3e40",
@@ -526,7 +526,7 @@
    "group": "event",
    "box": "story",
    "jp": "まあ、頑張れ。[n]じゃあな。",
-   "en": ""
+   "en": "Well, good luck with it. See you."
   },
   {
    "id": "event:3f24",
@@ -534,7 +534,7 @@
    "group": "event",
    "box": "story",
    "jp": "あ、オイ！",
-   "en": ""
+   "en": "Ah, hey!"
   },
   {
    "id": "event:3fd0",
@@ -542,7 +542,7 @@
    "group": "event",
    "box": "story",
    "jp": "俺にはまだやる事がある。",
-   "en": ""
+   "en": "I still have things to do."
   },
   {
    "id": "event:40b4",
@@ -550,7 +550,7 @@
    "group": "event",
    "box": "story",
    "jp": "待てよ！[n]…待てよ…",
-   "en": ""
+   "en": "Wait! ...Wait, dammit..."
   },
   {
    "id": "event:4160",
@@ -558,7 +558,7 @@
    "group": "event",
    "box": "story",
    "jp": "（…いつか）",
-   "en": ""
+   "en": "(...Someday.)"
   },
   {
    "id": "event:420c",
@@ -566,7 +566,7 @@
    "group": "event",
    "box": "story",
    "jp": "（いつか絶対、追い抜いて[n]　やるからな…！！）",
-   "en": ""
+   "en": "(Someday I'm gonna pass[n]you, no matter what...!!)"
   },
   {
    "id": "event:4370",
@@ -574,7 +574,7 @@
    "group": "event",
    "box": "story",
    "jp": "繁じぃー！！",
-   "en": ""
+   "en": "Graaamps!!"
   },
   {
    "id": "event:441c",
@@ -582,7 +582,7 @@
    "group": "event",
    "box": "story",
    "jp": "ちょっと聞きたい事あんだけど。",
-   "en": ""
+   "en": "There's something I wanna ask you."
   },
   {
    "id": "event:44c8",
@@ -598,7 +598,7 @@
    "group": "event",
    "box": "story",
    "jp": "結界についてじゃと？",
-   "en": ""
+   "en": "You wish to know about kekkai, you say?"
   },
   {
    "id": "event:4620",
@@ -606,7 +606,7 @@
    "group": "event",
    "box": "story",
    "jp": "間流結界術[n]（はざまりゅうけっかいじゅつ）[n]は、わかりやすく使いやすいよう[n]",
-   "en": ""
+   "en": "Hazama-style kekkaijutsu, made to be[n]easy to understand and easy to use,"
   },
   {
    "id": "event:46cc",
@@ -614,7 +614,7 @@
    "group": "event",
    "box": "story",
    "jp": "時守様が考案した[n]１つの方式じゃ。",
-   "en": ""
+   "en": "is but one method,[n]devised by Tokimori-sama."
   },
   {
    "id": "event:4778",
@@ -622,7 +622,7 @@
    "group": "event",
    "box": "story",
    "jp": "お前が今すべき事は[n]目の前の修行にはげむこと。",
-   "en": ""
+   "en": "What you must do now is devote[n]yourself to the training in front of you."
   },
   {
    "id": "event:4824",
@@ -630,7 +630,7 @@
    "group": "event",
    "box": "story",
    "jp": "力の使い方を覚えろ。",
-   "en": ""
+   "en": "Learn how to use your power."
   },
   {
    "id": "event:48d0",
@@ -646,7 +646,7 @@
    "group": "event",
    "box": "story",
    "jp": "使い方を知らぬ力など…[n]ただの害にしかならんからな。",
-   "en": ""
+   "en": "Power you know not how to[n]use... can bring nothing but harm."
   },
   {
    "id": "event:4a60",
@@ -654,7 +654,7 @@
    "group": "event",
    "box": "story",
    "jp": "それと良守。",
-   "en": ""
+   "en": "One more thing, Yoshimori."
   },
   {
    "id": "event:4b44",
@@ -662,7 +662,7 @@
    "group": "event",
    "box": "story",
    "jp": "ん？",
-   "en": ""
+   "en": "Hm?"
   },
   {
    "id": "event:4bf0",
@@ -670,7 +670,7 @@
    "group": "event",
    "box": "story",
    "jp": "前にも少し言うたが[n]最近烏森はおかしな事に[n]なってきておる…。[n]",
-   "en": ""
+   "en": "I have told you a little of this before,[n]but strange things have been[n]happening at Karasumori of late..."
   },
   {
    "id": "event:4c9c",
@@ -678,7 +678,7 @@
    "group": "event",
    "box": "story",
    "jp": "気をつけろ。",
-   "en": ""
+   "en": "Be on your guard."
   },
   {
    "id": "event:565c",
@@ -694,7 +694,7 @@
    "group": "event",
    "box": "story",
    "jp": "式神が消された！？[n]邪気！！",
-   "en": ""
+   "en": "My shikigami got wiped out!? An evil aura!!"
   },
   {
    "id": "event:57b4",
@@ -702,7 +702,7 @@
    "group": "event",
    "box": "story",
    "jp": "良守！！今の邪気…",
-   "en": ""
+   "en": "Yoshimori!! That evil aura just now..."
   },
   {
    "id": "event:5898",
@@ -710,7 +710,7 @@
    "group": "event",
    "box": "story",
    "jp": "よくわかんねーけど[n]俺の式神がやられた。",
-   "en": ""
+   "en": "I don't really get it, but[n]something took out my shikigami."
   },
   {
    "id": "event:5944",
@@ -718,7 +718,7 @@
    "group": "event",
    "box": "story",
    "jp": "人間じゃ…ねえよな。",
-   "en": ""
+   "en": "That was no human... right?"
   },
   {
    "id": "event:5a28",
@@ -726,7 +726,7 @@
    "group": "event",
    "box": "story",
    "jp": "少なくとも普通の人間じゃ[n]ないわね。",
-   "en": ""
+   "en": "Not an ordinary human, at the very least."
   },
   {
    "id": "event:5ad4",
@@ -734,7 +734,7 @@
    "group": "event",
    "box": "story",
    "jp": "邪気あったし…",
-   "en": ""
+   "en": "There was that evil aura, too..."
   },
   {
    "id": "event:5b80",
@@ -742,7 +742,7 @@
    "group": "event",
    "box": "story",
    "jp": "問題は何が目的なのか。",
-   "en": ""
+   "en": "The question is what it's after."
   },
   {
    "id": "event:5c64",
@@ -750,7 +750,7 @@
    "group": "event",
    "box": "story",
    "jp": "（邪気を感じたのは式神が[n]　消えたあと…）",
-   "en": ""
+   "en": "(I felt the evil aura after[n]my shikigami disappeared...)"
   },
   {
    "id": "event:5d10",
@@ -758,7 +758,7 @@
    "group": "event",
    "box": "story",
    "jp": "（わざわざ力を振るい）",
-   "en": ""
+   "en": "(It went out of its way[n]to use its power...)"
   },
   {
    "id": "event:5dbc",
@@ -766,7 +766,7 @@
    "group": "event",
    "box": "story",
    "jp": "（あからさまに[n]　痕跡（こんせき）を残した…）",
-   "en": ""
+   "en": "(...and left a trail anybody could see...)"
   },
   {
    "id": "event:5e68",
@@ -774,7 +774,7 @@
    "group": "event",
    "box": "story",
    "jp": "（これは…挑発だよな？）",
-   "en": ""
+   "en": "(This is... picking a fight with me, right?)"
   },
   {
    "id": "event:5f4c",
@@ -782,7 +782,7 @@
    "group": "event",
    "box": "story",
    "jp": "…上等だ。",
-   "en": ""
+   "en": "...Bring it on."
   },
   {
    "id": "event:6030",
@@ -790,7 +790,7 @@
    "group": "event",
    "box": "story",
    "jp": "え？",
-   "en": ""
+   "en": "What?"
   },
   {
    "id": "event:60dc",
@@ -798,7 +798,7 @@
    "group": "event",
    "box": "story",
    "jp": "時音、あとは頼んだ！",
-   "en": ""
+   "en": "Tokine, take care of the rest!"
   },
   {
    "id": "event:61c0",
@@ -806,7 +806,7 @@
    "group": "event",
    "box": "story",
    "jp": "え、ちょっと！？[n]コラ、待ちなさい良守！！",
-   "en": ""
+   "en": "What, hold on!? Hey, you[n]wait right there, Yoshimori!!"
   },
   {
    "id": "event:654c",
@@ -814,7 +814,7 @@
    "group": "event",
    "box": "story",
    "jp": "良守。",
-   "en": ""
+   "en": "Yoshimori."
   },
   {
    "id": "event:65f8",
@@ -822,7 +822,7 @@
    "group": "event",
    "box": "story",
    "jp": "ん？",
-   "en": ""
+   "en": "Hm?"
   },
   {
    "id": "event:66a4",
@@ -830,7 +830,7 @@
    "group": "event",
    "box": "story",
    "jp": "ちょっと来い。[n]話がある。",
-   "en": ""
+   "en": "Come here a moment. We must talk."
   },
   {
    "id": "event:6750",
@@ -838,7 +838,7 @@
    "group": "event",
    "box": "story",
    "jp": "正守は裏会の要職（ようしょく）[n]についておるらしい。",
-   "en": ""
+   "en": "It seems Masamori holds an important[n]post in the Shadow Organization."
   },
   {
    "id": "event:67fc",
@@ -846,7 +846,7 @@
    "group": "event",
    "box": "story",
    "jp": "気は進まんが…",
-   "en": ""
+   "en": "It does not sit well with me, but..."
   },
   {
    "id": "event:68a8",
@@ -854,7 +854,7 @@
    "group": "event",
    "box": "story",
    "jp": "これから先、裏会の手を借りねば[n]ならん事もあるかもしれん。",
-   "en": ""
+   "en": "from here on, there may come a[n]time when we must borrow the[n]Shadow Organization's strength."
   },
   {
    "id": "event:6954",
@@ -862,7 +862,7 @@
    "group": "event",
    "box": "story",
    "jp": "お前はまだ、集団で動く事に[n]慣れとらんじゃろ。",
-   "en": ""
+   "en": "You are not yet used to working[n]as part of a group, are you?"
   },
   {
    "id": "event:6a00",
@@ -870,7 +870,7 @@
    "group": "event",
    "box": "story",
    "jp": "…なぁ。",
-   "en": ""
+   "en": "...Hey."
   },
   {
    "id": "event:6aac",
@@ -878,7 +878,7 @@
    "group": "event",
    "box": "story",
    "jp": "それ、雪村は？",
-   "en": ""
+   "en": "What about the Yukimuras?"
   },
   {
    "id": "event:6b58",
@@ -886,7 +886,7 @@
    "group": "event",
    "box": "story",
    "jp": "雪村？",
-   "en": ""
+   "en": "The Yukimuras?"
   },
   {
    "id": "event:6c3c",
@@ -894,7 +894,7 @@
    "group": "event",
    "box": "story",
    "jp": "だって目的は同じなんだから、[n]最初に雪村と協力して…",
-   "en": ""
+   "en": "I mean, we're after the same[n]thing, so shouldn't we team[n]up with the Yukimuras first..."
   },
   {
    "id": "event:6ce8",
@@ -902,7 +902,7 @@
    "group": "event",
    "box": "story",
    "jp": "雪村の事など気にせんでいい。",
-   "en": ""
+   "en": "Pay the Yukimuras no mind."
   },
   {
    "id": "event:6dcc",
@@ -910,7 +910,7 @@
    "group": "event",
    "box": "story",
    "jp": "なんでだよ！[n]裏会より先に雪村だろう！？",
-   "en": ""
+   "en": "Why not!? The Yukimuras should come[n]before the Shadow Organization!"
   },
   {
    "id": "event:6e78",
@@ -918,7 +918,7 @@
    "group": "event",
    "box": "story",
    "jp": "いざって時にもお互いに足を[n]引っぱりあうのかよ！？",
-   "en": ""
+   "en": "Even when it really counts, we're[n]just gonna drag each other down!?"
   },
   {
    "id": "event:6f24",
@@ -926,7 +926,7 @@
    "group": "event",
    "box": "story",
    "jp": "大体、俺にはいがみあう[n]理由がさっぱり…",
-   "en": ""
+   "en": "Besides, I don't have a clue why we've[n]gotta be at each other's throats..."
   },
   {
    "id": "event:7008",
@@ -934,7 +934,7 @@
    "group": "event",
    "box": "story",
    "jp": "やかましい！！",
-   "en": ""
+   "en": "Silence!!"
   },
   {
    "id": "event:70ec",
@@ -942,7 +942,7 @@
    "group": "event",
    "box": "story",
    "jp": "４００年続いとる。[n]溝は…",
-   "en": ""
+   "en": "It has gone on for 400[n]years. A rift such as this..."
   },
   {
    "id": "event:7198",
@@ -950,7 +950,7 @@
    "group": "event",
    "box": "story",
    "jp": "簡単には埋まらん。",
-   "en": ""
+   "en": "is not so easily mended."
   },
   {
    "id": "event:727c",
@@ -958,7 +958,7 @@
    "group": "event",
    "box": "story",
    "jp": "溝か…",
-   "en": ""
+   "en": "A rift, huh..."
   },
   {
    "id": "event:7328",
@@ -966,7 +966,7 @@
    "group": "event",
    "box": "story",
    "jp": "墨村と雪村の対立ってつまり…[n]本家争いなんだよな。",
-   "en": ""
+   "en": "So this whole Sumimura and[n]Yukimura feud... is a fight[n]over who's the main family."
   },
   {
    "id": "event:740c",
@@ -974,7 +974,7 @@
    "group": "event",
    "box": "story",
    "jp": "そんなの俺にはどっちだって[n]いいような気がするけど…",
-   "en": ""
+   "en": "Seems to me it doesn't matter[n]which one it is, though..."
   },
   {
    "id": "event:789c",
@@ -990,7 +990,7 @@
    "group": "event",
    "box": "story",
    "jp": "時間が…ない…",
-   "en": ""
+   "en": "There is... no time..."
   },
   {
    "id": "event:79f4",
@@ -998,7 +998,7 @@
    "group": "event",
    "box": "story",
    "jp": "姫は…もう、長くない…",
-   "en": ""
+   "en": "The Princess... does not have long left..."
   },
   {
    "id": "event:7aa0",
@@ -1006,7 +1006,7 @@
    "group": "event",
    "box": "story",
    "jp": "このままではこの城も[n]保たない…",
-   "en": ""
+   "en": "At this rate, this castle[n]will not hold either..."
   },
   {
    "id": "event:7b4c",
@@ -1014,7 +1014,7 @@
    "group": "event",
    "box": "story",
    "jp": "土地の力も大分、[n]弱まっている。",
-   "en": ""
+   "en": "The power of the land has[n]weakened considerably as well."
   },
   {
    "id": "event:7bf8",
@@ -1022,7 +1022,7 @@
    "group": "event",
    "box": "story",
    "jp": "総攻撃をかけよう。",
-   "en": ""
+   "en": "Let's hit 'em with an all-out attack."
   },
   {
    "id": "event:7ca4",
@@ -1030,7 +1030,7 @@
    "group": "event",
    "box": "story",
    "jp": "烏森の力を有効に使う[n]手立（てだて）が[n]見つかってないのにか？[n]",
-   "en": ""
+   "en": "When we have yet to find a way to[n]put Karasumori's power to good use?"
   },
   {
    "id": "event:7d50",
@@ -1038,7 +1038,7 @@
    "group": "event",
    "box": "story",
    "jp": "こっちは戦いたくて[n]ウズウズしてんだ！",
-   "en": ""
+   "en": "I'm itchin' for a fight here!"
   },
   {
    "id": "event:7dfc",
@@ -1046,7 +1046,7 @@
    "group": "event",
    "box": "story",
    "jp": "そんなもん占拠(せんきょ）[n]してから考えればいいだろうが！",
-   "en": ""
+   "en": "We can worry about that crap[n]after we've taken the place!"
   },
   {
    "id": "event:7ea8",
@@ -1054,7 +1054,7 @@
    "group": "event",
    "box": "story",
    "jp": "その方が調べも早く[n]進む気もするがね…",
-   "en": ""
+   "en": "I do suspect the investigation[n]would go faster that way..."
   },
   {
    "id": "event:7f54",
@@ -1062,7 +1062,7 @@
    "group": "event",
    "box": "story",
    "jp": "しかし…",
-   "en": ""
+   "en": "However..."
   },
   {
    "id": "event:8000",
@@ -1078,7 +1078,7 @@
    "group": "event",
    "box": "story",
    "jp": "人間側の異能者組織も[n]動き出しているようだ。",
-   "en": ""
+   "en": "The humans' organization of ability users[n]appears to be on the move as well."
   },
   {
    "id": "event:8288",
@@ -1086,7 +1086,7 @@
    "group": "event",
    "box": "story",
    "jp": "ケガは大丈夫か？",
-   "en": ""
+   "en": "Are your wounds okay?"
   },
   {
    "id": "event:8334",
@@ -1094,7 +1094,7 @@
    "group": "event",
    "box": "story",
    "jp": "ああ、今は精神統一[n]（せいしんとういつ）をしてた。",
-   "en": ""
+   "en": "Yeah. Was just focusing my mind."
   },
   {
    "id": "event:8418",
@@ -1102,7 +1102,7 @@
    "group": "event",
    "box": "story",
    "jp": "精神統一ゥ？[n]（気合を入れなおしてた[n]　って事か？）[n]",
-   "en": ""
+   "en": "Focusing your miiind? (So he[n]was psyching himself back up?)"
   },
   {
    "id": "event:84d0",
@@ -1110,7 +1110,7 @@
    "group": "event",
    "box": "story",
    "jp": "限～｡[n]いるんでしょう？",
-   "en": ""
+   "en": "Geeen! You're in there, aren't you?"
   },
   {
    "id": "event:857c",
@@ -1118,7 +1118,7 @@
    "group": "event",
    "box": "story",
    "jp": "（女の声？）",
-   "en": ""
+   "en": "(A woman's voice?)"
   },
   {
    "id": "event:8660",
@@ -1126,7 +1126,7 @@
    "group": "event",
    "box": "story",
    "jp": "志々尾ー。[n]なんかお客さん…",
-   "en": ""
+   "en": "Hey, Shishio. Looks like[n]you've got a visitor..."
   },
   {
    "id": "event:877c",
@@ -1134,7 +1134,7 @@
    "group": "event",
    "box": "story",
    "jp": "どうした？[n]平気か？",
-   "en": ""
+   "en": "What's wrong? You okay?"
   },
   {
    "id": "event:8828",
@@ -1142,7 +1142,7 @@
    "group": "event",
    "box": "story",
    "jp": "なな、なんでもな…",
-   "en": ""
+   "en": "N-N-Nothing's wro..."
   },
   {
    "id": "event:88e0",
@@ -1150,7 +1150,7 @@
    "group": "event",
    "box": "story",
    "jp": "いや、若干（じゃっかん）[n]挙動不審（きょどうふしん）[n]だし！[n]",
-   "en": ""
+   "en": "Uh, you're acting kinda shifty!"
   },
   {
    "id": "event:89e4",
@@ -1158,7 +1158,7 @@
    "group": "event",
    "box": "story",
    "jp": "じゃあ、俺が。",
-   "en": ""
+   "en": "Okay, I'll get it."
   },
   {
    "id": "event:8a90",
@@ -1166,7 +1166,7 @@
    "group": "event",
    "box": "story",
    "jp": "あ！",
-   "en": ""
+   "en": "Ah!"
   },
   {
    "id": "event:8b3c",
@@ -1174,7 +1174,7 @@
    "group": "event",
    "box": "story",
    "jp": "ダメだ！[n]そのドアを[n]開ケテハイケナイ！！[n]",
-   "en": ""
+   "en": "Don't! That door... MUST NOT BE O-PENED!!"
   },
   {
    "id": "event:8c20",
@@ -1182,7 +1182,7 @@
    "group": "event",
    "box": "story",
    "jp": "（口調までおかしく…）[n]つーか誰なんだよ？",
-   "en": ""
+   "en": "(Even the way he talks is getting[n]weird...) Who the heck is it, anyway?"
   },
   {
    "id": "event:8d04",
@@ -1190,7 +1190,7 @@
    "group": "event",
    "box": "story",
    "jp": "浄水器なら要りません！！",
-   "en": ""
+   "en": "We do not need a water purifier!!"
   },
   {
    "id": "event:8db0",
@@ -1198,7 +1198,7 @@
    "group": "event",
    "box": "story",
    "jp": "（それ、力込めて[n]　言うセリフか？）",
-   "en": ""
+   "en": "(Is that really a line to put[n]your whole heart into?)"
   },
   {
    "id": "event:8e94",
@@ -1206,7 +1206,7 @@
    "group": "event",
    "box": "story",
    "jp": "来ちゃった！",
-   "en": ""
+   "en": "Here I aaam!"
   },
   {
    "id": "event:8f78",
@@ -1214,7 +1214,7 @@
    "group": "event",
    "box": "story",
    "jp": "おい、一体誰なんだよ？",
-   "en": ""
+   "en": "Hey, seriously, who is this?"
   },
   {
    "id": "event:9024",
@@ -1230,7 +1230,7 @@
    "group": "event",
    "box": "story",
    "jp": "どーもォ、良守君！",
-   "en": ""
+   "en": "Hiii, Yoshimori-kun!"
   },
   {
    "id": "event:91b4",
@@ -1238,7 +1238,7 @@
    "group": "event",
    "box": "story",
    "jp": "うちの子が[n]お世話になってまーす！",
-   "en": ""
+   "en": "Thanks sooo much for[n]looking after my boy!"
   },
   {
    "id": "event:9298",
@@ -1246,7 +1246,7 @@
    "group": "event",
    "box": "story",
    "jp": "…母さん？[n]若いな！",
-   "en": ""
+   "en": "...His mom? You're so young!"
   },
   {
    "id": "event:937c",
@@ -1254,7 +1254,7 @@
    "group": "event",
    "box": "story",
    "jp": "違う！！",
-   "en": ""
+   "en": "She is not!!"
   },
   {
    "id": "event:9428",
@@ -1262,7 +1262,7 @@
    "group": "event",
    "box": "story",
    "jp": "あのぉ…",
-   "en": ""
+   "en": "Um, excuse me..."
   },
   {
    "id": "event:950c",
@@ -1270,7 +1270,7 @@
    "group": "event",
    "box": "story",
    "jp": "あー時音ちゃん、入って入って。",
-   "en": ""
+   "en": "Oh, Tokine-chan, come in, come in!"
   },
   {
    "id": "event:95f0",
@@ -1278,7 +1278,7 @@
    "group": "event",
    "box": "story",
    "jp": "待て！[n]お前が決めんな！！",
-   "en": ""
+   "en": "Wait! That's not your call!!"
   },
   {
    "id": "event:96d4",
@@ -1286,7 +1286,7 @@
    "group": "event",
    "box": "story",
    "jp": "時音…！？[n]どうしたんだよ。",
-   "en": ""
+   "en": "Tokine...!? What are you doing here?"
   },
   {
    "id": "event:97b8",
@@ -1294,7 +1294,7 @@
    "group": "event",
    "box": "story",
    "jp": "よくわかんないけどこの人に[n]連れて来られたの。",
-   "en": ""
+   "en": "I don't really know, but this[n]woman brought me here."
   },
   {
    "id": "event:989c",
@@ -1302,7 +1302,7 @@
    "group": "event",
    "box": "story",
    "jp": "私、花島亜十羅。[n]（はなしまあとら）",
-   "en": ""
+   "en": "I'm Atora Hanashima!"
   },
   {
    "id": "event:9980",
@@ -1310,7 +1310,7 @@
    "group": "event",
    "box": "story",
    "jp": "夜行所属の[n]妖獣（ようじゅう）使いで[n]限の指導を担当してまっす。[n]",
-   "en": ""
+   "en": "I'm an ayakashi beast tamer[n]with the Night Troops, and[n]I'm in charge of training Gen!"
   },
   {
    "id": "event:9b5c",
@@ -1318,7 +1318,7 @@
    "group": "event",
    "box": "story",
    "jp": "実は私、ずっと烏森を[n]監視してたの。",
-   "en": ""
+   "en": "The truth is, I've been keeping[n]watch on Karasumori this whole time."
   },
   {
    "id": "event:9c08",
@@ -1326,7 +1326,7 @@
    "group": "event",
    "box": "story",
    "jp": "監視！？",
-   "en": ""
+   "en": "Keeping watch!?"
   },
   {
    "id": "event:9cb4",
@@ -1334,7 +1334,7 @@
    "group": "event",
    "box": "story",
    "jp": "直接見てた訳じゃないけどね。",
-   "en": ""
+   "en": "Not with my own two eyes, though."
   },
   {
    "id": "event:9d60",
@@ -1342,7 +1342,7 @@
    "group": "event",
    "box": "story",
    "jp": "やっとお許しが出たから[n]来たんだけど…",
-   "en": ""
+   "en": "I finally got permission,[n]so here I am, but..."
   },
   {
    "id": "event:9e44",
@@ -1350,7 +1350,7 @@
    "group": "event",
    "box": "story",
    "jp": "あなた達の戦いぶり、[n]ハッキリ言ってなってないわ。",
-   "en": ""
+   "en": "The way you all fight? Frankly,[n]it's just not good enough."
   },
   {
    "id": "event:9ef0",
@@ -1358,7 +1358,7 @@
    "group": "event",
    "box": "story",
    "jp": "このままで勝てると思う？[n]特にあんたよ、限。",
-   "en": ""
+   "en": "Do you think you can win like[n]this? I mean you especially, Gen."
   },
   {
    "id": "event:9fd4",
@@ -1382,7 +1382,7 @@
    "group": "event",
    "box": "story",
    "jp": "あんた結界師の補佐って[n]言われたわよね。[n]わかる？補佐。[n]",
-   "en": ""
+   "en": "You were told to be the kekkaishi's[n]assistant, weren't you? Get it? Assistant."
   },
   {
    "id": "event:a210",
@@ -1390,7 +1390,7 @@
    "group": "event",
    "box": "story",
    "jp": "１人で突っ込む事は[n]補佐と言わないの。[n]わかるわよね？[n]",
-   "en": ""
+   "en": "Charging in all by yourself is not called[n]assisting. You do get that, don't you?"
   },
   {
    "id": "event:a2f4",
@@ -1406,7 +1406,7 @@
    "group": "event",
    "box": "story",
    "jp": "（限君が言葉だけで[n]　押されてる…）",
-   "en": ""
+   "en": "(She's beating Gen-kun back[n]with nothing but words...)"
   },
   {
    "id": "event:a44c",
@@ -1414,7 +1414,7 @@
    "group": "event",
    "box": "story",
    "jp": "まあ、個人的な説教は[n]後でたっぷりするとして、",
-   "en": ""
+   "en": "Well, I'll save the personal lecture[n]for later, and there'll be plenty of it."
   },
   {
    "id": "event:a530",
@@ -1422,7 +1422,7 @@
    "group": "event",
    "box": "story",
    "jp": "あなた達の課題はズバリ、[n]コンビネーション。",
-   "en": ""
+   "en": "What you all need to work[n]on is, in a word, teamwork."
   },
   {
    "id": "event:a5dc",
@@ -1430,7 +1430,7 @@
    "group": "event",
    "box": "story",
    "jp": "さすがに二人はある程度[n]連携がとれてるけど、",
-   "en": ""
+   "en": "You two do work together to a[n]certain degree, just as I'd expect,"
   },
   {
    "id": "event:a688",
@@ -1438,7 +1438,7 @@
    "group": "event",
    "box": "story",
    "jp": "問題は、この子を入れて[n]どう動くか…",
-   "en": ""
+   "en": "but the question is how you'll[n]move with this boy added in..."
   },
   {
    "id": "event:a734",
@@ -1446,7 +1446,7 @@
    "group": "event",
    "box": "story",
    "jp": "限はあなた達とは[n]まるで違う能力者よ。",
-   "en": ""
+   "en": "Gen's abilities are completely[n]different from yours."
   },
   {
    "id": "event:a7e0",
@@ -1454,7 +1454,7 @@
    "group": "event",
    "box": "story",
    "jp": "組み合わせれば、[n]新しい戦い方が[n]出来ると思わない？[n]",
-   "en": ""
+   "en": "Put them together, and don't you think[n]you could fight in a whole new way?"
   },
   {
    "id": "event:a88c",
@@ -1462,7 +1462,7 @@
    "group": "event",
    "box": "story",
    "jp": "と、言う訳で[n]今夜特訓しようと思うの。[n]いかがかしら？[n]",
-   "en": ""
+   "en": "And sooo, I'm thinking we'll[n]do some special training[n]tonight. How does that sound?"
   },
   {
    "id": "event:a970",
@@ -1470,7 +1470,7 @@
    "group": "event",
    "box": "story",
    "jp": "いいですよ。[n]俺もそーいうの必要だと[n]思ってましたから。[n]",
-   "en": ""
+   "en": "Sounds good. I was thinking we[n]needed something like that, too."
   },
   {
    "id": "event:b474",
@@ -1478,7 +1478,7 @@
    "group": "event",
    "box": "story",
    "jp": "姫。",
-   "en": ""
+   "en": "Princess."
   },
   {
    "id": "event:b520",
@@ -1486,7 +1486,7 @@
    "group": "event",
    "box": "story",
    "jp": "白！",
-   "en": ""
+   "en": "Byaku!"
   },
   {
    "id": "event:b5cc",
@@ -1494,7 +1494,7 @@
    "group": "event",
    "box": "story",
    "jp": "本当に、本当に烏森へ行ける[n]のね！？",
-   "en": ""
+   "en": "Can I really, truly go to Karasumori!?"
   },
   {
    "id": "event:b678",
@@ -1502,7 +1502,7 @@
    "group": "event",
    "box": "story",
    "jp": "はい。でも、[n]おとなしくして頂かないと[n]困りますよ。[n]",
-   "en": ""
+   "en": "Yes. However, it will be a problem[n]if you do not behave yourself."
   },
   {
    "id": "event:b724",
@@ -1510,7 +1510,7 @@
    "group": "event",
    "box": "story",
    "jp": "言われなくたって[n]大して動けないわよ！",
-   "en": ""
+   "en": "You needn't tell me! I[n]can hardly move as it is!"
   },
   {
    "id": "event:b7d0",
@@ -1518,7 +1518,7 @@
    "group": "event",
    "box": "story",
    "jp": "白ー。[n]早く行こーぜ！！",
-   "en": ""
+   "en": "Hey, Byaku! Let's get goin' already!!"
   },
   {
    "id": "event:b87c",
@@ -1526,7 +1526,7 @@
    "group": "event",
    "box": "story",
    "jp": "いよいよ出陣か…",
-   "en": ""
+   "en": "So we march at last..."
   },
   {
    "id": "event:b928",
@@ -1534,7 +1534,7 @@
    "group": "event",
    "box": "story",
    "jp": "諸君！今宵こそは[n]姫を烏森にご動座（どうざ）願う[n]絶好の機会！[n]",
-   "en": ""
+   "en": "Gentlemen! Tonight is our perfect[n]chance to have the Princess[n]take her seat at Karasumori!"
   },
   {
    "id": "event:b9d4",
@@ -1542,7 +1542,7 @@
    "group": "event",
    "box": "story",
    "jp": "この機を逃すな！[n]…では、出陣…！！！",
-   "en": ""
+   "en": "Do not let this chance slip[n]away! ...Now, we march...!!!"
   },
   {
    "id": "event:bae8",
@@ -1550,7 +1550,7 @@
    "group": "event",
    "box": "story",
    "jp": "（これは…一体なんだ！？）",
-   "en": ""
+   "en": "(What... what the heck is this!?)"
   },
   {
    "id": "event:bb94",
@@ -1558,7 +1558,7 @@
    "group": "event",
    "box": "story",
    "jp": "おい斑尾、何だあの[n]でかい雨雲みたいなのは？",
-   "en": ""
+   "en": "Hey, Madarao, what's that[n]thing like a giant rain cloud?"
   },
   {
    "id": "event:bedc",
@@ -1566,7 +1566,7 @@
    "group": "event",
    "box": "story",
    "jp": "姫を烏森の主に据えるという案は[n]考え直した方が良さそうだ。",
-   "en": ""
+   "en": "We had best rethink the plan to install[n]the Princess as master of Karasumori."
   },
   {
    "id": "event:bf88",
@@ -1574,7 +1574,7 @@
    "group": "event",
    "box": "story",
    "jp": "姫の状態が良ければ長期戦も[n]狙えるが…。",
-   "en": ""
+   "en": "Were the Princess in better condition, we[n]could aim for a drawn-out battle, but..."
   },
   {
    "id": "event:c034",
@@ -1582,7 +1582,7 @@
    "group": "event",
    "box": "story",
    "jp": "早急に次の手を考えねばならん。",
-   "en": ""
+   "en": "I must come up with[n]our next move at once."
   },
   {
    "id": "event:c0e0",
@@ -1590,7 +1590,7 @@
    "group": "event",
    "box": "story",
    "jp": "なんで退却した？[n]俺はまた烏森へ行くぜ。",
-   "en": ""
+   "en": "Why'd we pull back? I'm[n]goin' to Karasumori again."
   },
   {
    "id": "event:c18c",
@@ -1598,7 +1598,7 @@
    "group": "event",
    "box": "story",
    "jp": "そのフラつく体で何をする。[n]まず、傷を治せ。",
-   "en": ""
+   "en": "And do what, with that unsteady[n]body? Heal your wounds first."
   },
   {
    "id": "event:c238",
@@ -1606,7 +1606,7 @@
    "group": "event",
    "box": "story",
    "jp": "ふん…。[n]こんなの傷のうちに入らねぇ！",
-   "en": ""
+   "en": "Hmph... This don't even count as a wound!"
   },
   {
    "id": "event:c2e4",
@@ -1622,7 +1622,7 @@
    "group": "event",
    "box": "story",
    "jp": "…分かった。[n]いいだろう。",
-   "en": ""
+   "en": "...Understood. Very well."
   },
   {
    "id": "event:c43c",
@@ -1630,7 +1630,7 @@
    "group": "event",
    "box": "story",
    "jp": "次こそ必ず奴らと[n]雌雄（しゆう）を決する。",
-   "en": ""
+   "en": "Next time, we will settle things[n]with them once and for all."
   },
   {
    "id": "event:c4e8",
@@ -1638,7 +1638,7 @@
    "group": "event",
    "box": "story",
    "jp": "手抜かりの無いよう[n]準備しておけ。",
-   "en": ""
+   "en": "Make your preparations, and[n]see that nothing is overlooked."
   },
   {
    "id": "event:c61c",
@@ -1646,7 +1646,7 @@
    "group": "event",
    "box": "story",
    "jp": "ここは黒芒（くろすすき）から[n]距離がある。",
-   "en": ""
+   "en": "This place is some[n]distance from Kurosusuki."
   },
   {
    "id": "event:c6c8",
@@ -1654,7 +1654,7 @@
    "group": "event",
    "box": "story",
    "jp": "道をつなげるのに[n]時間を食うかもしれない。",
-   "en": ""
+   "en": "Connecting a path may[n]take up some time."
   },
   {
    "id": "event:c774",
@@ -1662,7 +1662,7 @@
    "group": "event",
    "box": "story",
    "jp": "それでもやつらに気づかれず[n]追っ手も気にせず[n]集中するには…。[n]",
-   "en": ""
+   "en": "Even so, if I am to concentrate,[n]unnoticed by them and with[n]no thought of pursuers..."
   },
   {
    "id": "event:c820",
@@ -1670,7 +1670,7 @@
    "group": "event",
    "box": "story",
    "jp": "この場所がベスト！[n]あとは…。",
-   "en": ""
+   "en": "this is the best place! All that remains..."
   },
   {
    "id": "event:c8cc",
@@ -1678,7 +1678,7 @@
    "group": "event",
    "box": "story",
    "jp": "私の気力が持つかどうか！",
-   "en": ""
+   "en": "is whether my willpower will hold out!"
   },
   {
    "id": "event:ccf8",
@@ -1687,7 +1687,7 @@
    "unused": true,
    "box": "story",
    "jp": "何だこいつ！？",
-   "en": ""
+   "en": "What's with this guy!?"
   },
   {
    "id": "event:cda4",
@@ -1696,7 +1696,7 @@
    "unused": true,
    "box": "story",
    "jp": "見てわかるだ[n]ろ！異能者だ[n]よ！",
-   "en": ""
+   "en": "Can't you tell by looking!?[n]He's an ability user!"
   },
   {
    "id": "event:ce50",
@@ -1705,7 +1705,7 @@
    "unused": true,
    "box": "story",
    "jp": "君達は少し違う[n]のかな…あの[n]養分にならない[n]人間達と違って[n]…[n]",
-   "en": ""
+   "en": "You're a little different, I think...[n]Not like those humans who[n]don't make good nourishment..."
   },
   {
    "id": "event:cf34",
@@ -1714,7 +1714,7 @@
    "unused": true,
    "box": "story",
    "jp": "集団失神事件は[n]お前の仕業か！",
-   "en": ""
+   "en": "So you're the one behind[n]all those people passing out!"
   },
   {
    "id": "event:cfe0",
@@ -1723,7 +1723,7 @@
    "unused": true,
    "box": "story",
    "jp": "そうだけど……",
-   "en": ""
+   "en": "I am, but..."
   },
   {
    "id": "event:d0c4",
@@ -1732,7 +1732,7 @@
    "unused": true,
    "box": "story",
    "jp": "ヒィ…！[n]こいつあたしを[n]狙ってるよ。",
-   "en": ""
+   "en": "Eek...! This one's got his eye on me!"
   },
   {
    "id": "event:d1a8",
@@ -1741,7 +1741,7 @@
    "unused": true,
    "box": "story",
    "jp": "え？",
-   "en": ""
+   "en": "Huh?"
   },
   {
    "id": "event:d254",
@@ -1750,7 +1750,7 @@
    "unused": true,
    "box": "story",
    "jp": "いいのがまとめ[n]て来てくれた。",
-   "en": ""
+   "en": "Some good ones came to me all at once."
   },
   {
    "id": "event:d338",
@@ -1759,7 +1759,7 @@
    "unused": true,
    "box": "story",
    "jp": "さっきも養分が[n]どうとか言って[n]ただろ！[n]あたし達をエサ[n]にする気だよ。[n]",
-   "en": ""
+   "en": "He was going on about nourishment[n]a moment ago, too, wasn't[n]he!? He means to feed on us!"
   },
   {
    "id": "event:d3e4",
@@ -1768,7 +1768,7 @@
    "unused": true,
    "box": "story",
    "jp": "え――！？",
-   "en": ""
+   "en": "Whaaat!?"
   },
   {
    "id": "event:d490",
@@ -1777,7 +1777,7 @@
    "unused": true,
    "box": "story",
    "jp": "さぁ、おとなし[n]く養分になって[n]もらおうか…",
-   "en": ""
+   "en": "Now then, be good and[n]become my nourishment..."
   },
   {
    "id": "event:d574",
@@ -1786,7 +1786,7 @@
    "unused": true,
    "box": "story",
    "jp": "…くっ！",
-   "en": ""
+   "en": "...Ngh!"
   }
  ]
 }

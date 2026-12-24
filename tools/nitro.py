@@ -134,14 +134,14 @@ def pack(ims, width=512, gap=2):
     return out
 
 
-def best(f, exts, near=None):
-    """The file in f's folder with one of exts whose stem shares the longest prefix with f's."""
+def best(f, exts, names=None):
+    """The file in f's folder (or of names) with one of exts whose stem shares the longest prefix with f's."""
     def score(g):
         a, b = f.stem.lower(), g.stem.lower()
         k = len(commonprefix([a, b]))
         end = len(commonprefix([a[k:][::-1], b[k:][::-1]]))  # ui08_bg_dn02b -> dnb, ui08_bg_dn02 -> dn
         return k, end, k == len(b), -abs(len(b) - len(a)), -exts.index(g.suffix.upper()[1:])
-    c = [g for g in sorted(f.parent.iterdir()) if g.suffix.upper()[1:] in exts]
+    c = [g for g in (sorted(f.parent.iterdir()) if names is None else map(Path, names)) if g.suffix.upper()[1:] in exts]
     return max(c, key=score, default=None)
 
 

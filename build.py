@@ -31,6 +31,9 @@ def build_bytes(orig, marked=False):
     import marker
     rom = load(orig)
     insert.apply(rom, marker.build_texts(rom) if marked else insert.english())
+    if not marked:
+        import gfx
+        gfx.apply(rom)
     return ndsrom.save(rom, orig)
 
 
