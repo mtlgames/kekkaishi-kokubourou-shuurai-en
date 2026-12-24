@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release: done. `release/Kekkaishi_Kokuboro_Invasion_EN_v1.0.zip` is built and verified (not published: the user's step).
+- **Phase:** 9. Release: published (`v1.0` on GitHub, public repo). `release/Kekkaishi_Kokuboro_Invasion_EN_v1.0.zip` verified and uploaded after human QA session (no bugs reported).
   Last build (2026-12-25, sha1 `d00de306`): all 637 tour sheets and all 8 story chapters have an `ok`.
 - **Done:**
   - Phase 0: hooks, guard, dump check, build and check commands, DeSmuME QA fork qa-5, xdelta3, boot route, rulings D1-D9.
@@ -68,9 +68,6 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - `qa_gate.py` dates a verdict by when it first saw its text: two rounds with the same wording read as no current verdict. Name the
     round in the note.
 - **Open bugs:** none.
-- **Waiting on the user:** nothing blocking.
-  - Publishing v1.0 (D9): `gh release create` and the repo's visibility are yours. Good to do first: a short play on real hardware or
-    in your own emulator, and one real win over Kaguro.
+- **Waiting on the user:** none.
   - The four Download Play mini-game ROMs are signed. Default: leave them Japanese, because editing one makes a real DS refuse the
     download. Only the guest in a wireless game sees them.
-  - Keyboard input in the DeSmuME window (`tools/desmume/`) was not tried by hand (unattended run).
