@@ -1,9 +1,10 @@
 """Text drawn as graphics, redrawn in English from gfx/*.tsv (docs/graphics-brief.md explains the rows). build.py calls apply().
 
     gfx.py info STEM            cells of a bank: number, box, objects (position, size, palette, first tile), equal cells
-    gfx.py show STEM OUT.png    every distinct cell with its number, the game's left, ours right (x2); a .NSCR path works too
-    gfx.py style STEM CELL [X,Y,W,H]   the colours label() would copy from that part of a cell, and the indices in it
-    gfx.py check                every row of gfx/*.tsv applies, nothing painted twice, no tile outside the file
+    gfx.py show STEM OUT.png [CELLS]   every distinct cell with its number, the game's left, ours right (x2); CELLS like 3,8-12
+    gfx.py show FILE.NSCR OUT.png [X,Y,W,H]   the same for a screen; a part of it is shown x4
+    gfx.py style STEM CELL [X,Y,W,H]   the colours label() would copy from that part of a cell (CELL `-` for a .NSCR)
+    gfx.py check [GROUP]        every row of gfx/*.tsv (or of one) applies; without GROUP also: no live survey row is missing
 
 STEM is a path under file/ without extension, e.g. ui/ui_mmenu/ui10_obj_dn. Needs tools/unpack.py once (build: reads the ROM)."""
 import struct
@@ -711,21 +712,25 @@ def distinct(bank):
     return list(seen.values())
 
 
-def show(stem, out):
+def show(stem, out, part=None):
     if stem.upper().endswith(".NSCR"):
         a, b = Store(), Store()
         draw(b, stem)
         ims = [Screen(s, stem).image() for s in (a, b)]
+        if part:
+            x, y, w, h = rect(part)
+            ims = [im.crop((x, y, x + w, y + h)) for im in ims]
         im = Image.new("RGB", (ims[0].width * 2 + 4, ims[0].height), (255, 255, 0))
         im.paste(ims[0], (0, 0))
         im.paste(ims[1], (ims[0].width + 4, 0))
-        im.resize((im.width * 2, im.height * 2), 0).save(out)
+        k = 4 if part else 2
+        im.resize((im.width * k, im.height * k), 0).save(out)
         return
     old, store = Bank(Store(), stem), Store()
     draw(store, stem)
     new, tiles = Bank(store, stem), []
     for cells in distinct(old):
-        if old.cells[cells[0]]:
+        if old.cells[cells[0]] and (not part or set(numbers(part)) & set(cells)):
             a, b = old.image(cells[0]), new.image(cells[0])
             im = Image.new("RGB", (a.width + b.width + 6, max(a.height, b.height, 10)), (25, 25, 40))
             im.paste(a, (0, 0))
@@ -740,6 +745,27 @@ def show(stem, out):
         page.paste(im, (x, y + 12))
         x, row = x + max(im.width, 40) + 12, max(row, im.height + 16)
     page.crop((0, 0, page.width, y + row)).save(out)
+
+
+def missing():
+    """Exit text when a survey row the game can show is neither redrawn nor kept for a reason: gfx/*.done has a line per row,
+    `line in docs/re/graphics-text.tsv<TAB>done`, or `<TAB>kept: reason`. None when all are there."""
+    sys.path.insert(0, str(ROOT / "tools" / "re"))
+    from live_gfx import SURVEY, live
+    drawn = {r[2] for r in rows()}
+    state, bad = {}, []
+    for f in SPECS.glob("*.done"):
+        for s in f.read_text(encoding="utf-8").splitlines():
+            n, _, what = s.partition("\t")
+            state[int(n)] = what
+    alive = live()
+    for n, s in enumerate(SURVEY.read_text(encoding="utf-8").splitlines(), 1):
+        f, _, jp = s.split("\t")[:3]
+        what = state.get(n, "")
+        ok = what == "done" and (f in drawn or f.rsplit(".", 1)[0] in drawn) or what.startswith("kept: ") and len(what) > 10
+        if n > 1 and alive[f] and not ok:
+            bad.append("graphics-text.tsv:%d\t%s\t%s\t%s" % (n, f, jp, what or "missing"))
+    return "\n".join(bad + ["%d live rows not redrawn" % len(bad)]) if bad else None
 
 
 def info(stem):
@@ -760,18 +786,24 @@ if __name__ == "__main__":
     elif cmd == "show":
         show(*args)
     elif cmd == "style":
-        bank = Bank(Store(), args[0])
-        px = bank.pixels(int(args[1]))
         box = rect(args[2]) if len(args) > 2 else None
+        if args[0].upper().endswith(".NSCR"):
+            s = Screen(Store(), args[0])
+            px = {(i, j): s.get(i, j) for j in range(s.h) for i in range(s.w)}
+        else:
+            px = Bank(Store(), args[0]).pixels(int(args[1]))
         s = style_of(px, box)
         print("pal %d fill %s rings %s" % (s.pal, s.fill, s.rings))
         x, y, w, h = box or (0, 0, 9999, 9999)
         print(Counter(v for (i, j), v in px.items() if x <= i < x + w and y <= j < y + h).most_common(16))
     elif cmd == "check":
-        done = []
-        draw(Store(), log=done)
+        done, store = [], Store()
+        for name in sorted({r[2] for r in rows() if not args or r[0] == args[0]}):
+            draw(store, name, done)
         for r, used in done:
             print("%s:%d\t%s\t%s\t%s\t%s" % (r[0], r[1], r[2], r[3], r[4], used))
         print("%d rows" % len(done))
+        if not args:
+            sys.exit(missing())
     else:
         sys.exit(__doc__)
