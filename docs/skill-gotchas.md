@@ -26,3 +26,12 @@ One line each: the reference file it belongs in, then the fact.
   alone missed the fifth of five equal UTF-16 titles here.
 - `pipeline.md` §Extract: a script VM often sets a face or speaker number before each message; the face table's file names name the
   speakers, so every entry can carry who says it (`tbl/speakers.json`).
+- `pipeline.md` §Marker: a crash on the first long message can be the game's own debug printf, not the text engine: it formatted every
+  message into a 128-byte stack buffer and dropped it. The longest original line was 79 bytes, so only the marker build's 200-byte lines
+  showed it. Trace the leftover prints up to the crash; the fix is one `bx lr`.
+- `pipeline.md` §Width gate: the text canvas can add its own letter gap (NNS `hSpace`, 1 px here) on top of the font's advance: patch it to
+  0 when the new font has its own gap, else a proportional font comes out loose and every pixel budget is wrong.
+- `emulator-qa.md` §Debug tool: a viewer that finds a script in RAM by signature must not use the string pointer as part of it: the first
+  build that repoints strings breaks it.
+- `pipeline.md` §Width gate: `boxes.py` has no way to say "drawn by the console's own menu" (DS banner title, Download Play list): these need
+  a row without a shot; here `tools/phase5_check.py` leaves them out and prints their names.

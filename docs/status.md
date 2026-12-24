@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Engine spike and marker build, not started. Last build: identity build (2026-12-24), SHA-1 equal to the dump's.
+- **Phase:** 6. Translate, not started. Last build (2026-12-24): Japanese text with the English letters and code patches.
 - **Done:**
   - Phase 0: hooks, guard, dump check, build and check commands, DeSmuME QA fork qa-5, xdelta3, boot route, rulings D1-D9.
   - Phase 1 (2026-12-24): notes in `docs/re/` (index in its README). The `.seq` script format is decoded with a derived table of 331
@@ -18,25 +18,28 @@ Updated at the end of every session. Keep it to what the next session needs; his
     and the header CRC intact. No text or graphics file is compressed or archived, so there is no compressor to prove.
   - Phase 4 (2026-12-24): `tools/script.py dump` writes `script/*.json`, 1,946 entries with speaker, stages and jp. Roundtrip and coverage
     in `tests/test_script.py`. Stage lines are deduped by speaker and text; `refs()` gives every place an entry goes back to.
-- **Next:** phase 5 (engine spike, marker build, width gate): set its `check` in `status.json` first. Nothing inserts text yet: walk
-  `script.refs()`, append each string to its `.seq` once and repoint (`docs/re/seq.md`). `[n]` is the line break in `script/`, so set
-  `NEWLINE = "[n]"` when copying `batches.py`.
+  - Phase 5 (2026-12-24): `build.py` inserts the English of `script/` (`tools/insert.py`: strings appended to their `.seq` and repointed,
+    ARM9 texts in place, code patches, halved letter wait) with our own proportional letters (`fonts/en11.txt`, 5.2 px average) in the
+    message font. Box limits: `docs/boxes.tsv`, measured with `build.py --marker` (every text shows its id and fills its box). The
+    original crashes on messages over 127 bytes (a leftover debug printf, now off): the limit is 247. All of it:
+    `tools/phase5_check.py`, in the background: finished parts are skipped, two runs at once write over each other. Passed: 37 scenes,
+    1,830 marker messages, 8,965 lines end inside their box.
+- **Next:** phase 6 (translate). `[n]` is the line break in `script/`, so set `NEWLINE = "[n]"` when copying `batches.py`. Widths:
+  `python tools/font.py --widths OUT.tsv`; limits per entry: its `box` field in `docs/boxes.tsv`, the smaller one if it has two;
+  `tools/phase5_check.py --gate` checks every English line in pixels.
 - **For later phases:**
   - Phase 6: put names to the speakers `mino`, `sasori`, `kuro`, `shira`, `hitoka`, `okubi`, `sanan` (`tbl/speakers.json`, faces in
     `file/ui/face`), then run the dump again. `unused` marks lines only in the leftover talk or in Tokine-alone stages: translate them
-    last. That is a reading of the menus, not proven for `talk_n_1_9`.  - Phase 5: the stage scripts (`talk_n_*`) use two boxes: the bubble, and the wide story box for the talks that open a stage and for
-    bosses. `view.py` shows all of them in the bubble, so work out per message which box it gets before measuring widths.
-  - Phase 5: the four mini-game rule pages (scenes `minigame1-4`) are full pages of running text in the ARM9.
+    last. That is a reading of the menus, not proven for `talk_n_1_9`.
+  - Phase 6: the four mini-game rule texts share 1,184 bytes in the ARM9 (`HELP_POOL`), one takes at most 510.
+  - Phase 6: the limits of the Download Play strings and the banner title are guesses: the DS menu draws them, the emulator can't show it.
   - Graphics: `ui21_obj_dn` holds 33 ranking titles, but the game hides 29 of them (`ranking.seq` 0x3FC, proven by flipping the flag:
     they then show). Only the four 結界術修行・改 ones (5, 10, 20, 50 questions) are seen: draw those first, the rest is optional.
   - Phase 6: `event.seq` from 0xCBE0 (11 lines) is a leftover no chapter reaches. The password screen and the sound test exist but
     the game's flow never opens them. Tokine alone (player 1) is not offered either: the menus have Yoshimori with Tokine, or Masamori.
   - Phase 8: `open_all` shows the first of seven unlock messages, `epilogue` one page of the credits: run them with `--var TAP=1
     --var STAY=1` or more frames to see the rest.
-  - Text insertion: append new strings at the end of the `.seq` file and repoint; never move code. A trial on `event.seq` grew it from
-    55,572 to 73,092 bytes and was read in game.
   - Settle the 19 graphics readings marked `[?]` against the script text before drawing.
-  - The `%` handling of the message formatter is read from code only: test it in the marker build.
 - **Open bugs:** none.
 - **Waiting on the user:** nothing blocking.
   - The four Download Play mini-game ROMs are signed. Default: leave them Japanese, because editing one makes a real DS refuse the

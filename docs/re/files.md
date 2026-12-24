@@ -5,6 +5,9 @@
 - Game code YQ2J, 64 MiB cart, 0x3191BB6 bytes used (verified, header 0x80): about 14 MiB of 0xFF padding is free, so files can grow.
 - ARM9 at 0x2000000, 0x108EF8 bytes, uncompressed; module parameters at 0x2000B84, two autoload blocks. 12 overlays, all at
   0x215ACA0, uncompressed, last byte used by any of them 0x2165CE0. No free run in the ARM9 has been proven; none is needed so far.
+- Heap: scripts are loaded whole into one shared heap (allocator `0x206A250`), at file size, and a failed allocation is not handled. Free at
+  the worst moment (`tools/lua/heap.lua`, original ROM, 2,500 frames each of story 1 and 5, stages 1, 4 and Masamori's 8): 1,141,312 bytes in a
+  story talk, 549,120 in a stage. The marker build grows a stage script by up to 130 KB and runs; English needs about 30-45 KB.
 - No text or graphics file is compressed or archived: plain Nitro files, loaded by path name.
 - `file/bg/**/*.nsc` are collision maps (own header under the NCSC magic), not pictures.
 - No video files. `file/sound` is one SDAT; voices are short battle calls (guess, not listened to).

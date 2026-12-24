@@ -4,6 +4,7 @@
    "id": "talk_n_0_2:2d0d0",
    "speaker": "Yoshimori",
    "in": "0_2 1_2 2_2",
+   "box": "story",
    "jp": "さっさと退治しちまうか！",
    "en": ""
   },
@@ -11,6 +12,7 @@
    "id": "talk_n_0_2:2d17c",
    "speaker": "Tokine",
    "in": "0_2 1_2 2_2",
+   "box": "story",
    "jp": "良守、真面目にやりなさいよ。",
    "en": ""
   },
@@ -18,6 +20,7 @@
    "id": "talk_n_0_2:2d320",
    "speaker": "Yoshimori",
    "in": "0_2 1_2 2_2",
+   "box": "story",
    "jp": "着いたな。寒桜だ。",
    "en": ""
   },
@@ -25,6 +28,7 @@
    "id": "talk_n_0_2:2d3cc",
    "speaker": "Tokine",
    "in": "0_2 1_2 2_2",
+   "box": "story",
    "jp": "！[n]来るわよ。",
    "en": ""
   },
@@ -32,6 +36,7 @@
    "id": "talk_n_0_2:2d478",
    "speaker": "Yoshimori",
    "in": "0_2 1_2 2_2",
+   "box": "story",
    "jp": "片っ端からやっつけてやるぜ！",
    "en": ""
   },
@@ -39,6 +44,7 @@
    "id": "talk_n_0_2:2d6a0",
    "speaker": "Yoshimori",
    "in": "0_2 1_2 2_2",
+   "box": "story",
    "jp": "よし！[n]片付いたな！",
    "en": ""
   },
@@ -46,6 +52,7 @@
    "id": "talk_n_0_2:2d74c",
    "speaker": "Madarao",
    "in": "0_2 1_2 2_2",
+   "box": "story",
    "jp": "よ、良守ぃぃぃぃ！！",
    "en": ""
   },
@@ -53,6 +60,7 @@
    "id": "talk_n_0_2:2d830",
    "speaker": "Yoshimori",
    "in": "0_2 1_2 2_2",
+   "box": "story",
    "jp": "ど、どうした斑尾！？[n]なんでぶっ倒れてるんだ？",
    "en": ""
   },
@@ -60,6 +68,7 @@
    "id": "talk_n_0_2:2d8dc",
    "speaker": "Hakubi",
    "in": "0_2 1_2 2_2",
+   "box": "story",
    "jp": "！！！！？",
    "en": ""
   },
@@ -67,6 +76,7 @@
    "id": "talk_n_0_2:2d988",
    "speaker": "Tokine",
    "in": "0_2 1_2 2_2",
+   "box": "story",
    "jp": "白尾まで…！",
    "en": ""
   },
@@ -74,6 +84,7 @@
    "id": "talk_n_0_2:2da34",
    "speaker": "Madarao",
    "in": "0_2 1_2 2_2",
+   "box": "story",
    "jp": "す、すごいのが来た…",
    "en": ""
   },
@@ -81,6 +92,7 @@
    "id": "talk_n_0_2:2db18",
    "speaker": "Yoshimori",
    "in": "0_2 1_2 2_2",
+   "box": "story",
    "jp": "そんなにすごい奴が来たのか！?",
    "en": ""
   },
@@ -88,6 +100,7 @@
    "id": "talk_n_0_2:2dbc4",
    "speaker": "Madarao",
    "in": "0_2 1_2 2_2",
+   "box": "story",
    "jp": "鼻が曲がりそうに臭い…[n]今日は休ませとくれ…",
    "en": ""
   },
@@ -95,6 +108,7 @@
    "id": "talk_n_0_2:2dca8",
    "speaker": "Yoshimori",
    "in": "0_2 1_2 2_2",
+   "box": "story",
    "jp": "なんじゃ、そりゃー！[n]俺が退治してやるから早く探せ！",
    "en": ""
   },
@@ -102,6 +116,7 @@
    "id": "talk_n_0_2:2dd54",
    "speaker": "Madarao",
    "in": "0_2 1_2 2_2",
+   "box": "story",
    "jp": "とりあえず…[n]校舎の中から臭うよ…",
    "en": ""
   },
@@ -109,6 +124,7 @@
    "id": "talk_n_0_2:2dff8",
    "speaker": "Madarao",
    "in": "0_2 1_2 2_2",
+   "box": "story",
    "jp": "良守！[n]あいつだ！[n]あいつから臭うよ！[n]",
    "en": ""
   },
@@ -116,6 +132,7 @@
    "id": "talk_n_0_2:2e200",
    "speaker": "Tokine",
    "in": "0_2 1_2 2_2",
+   "box": "story",
    "jp": "良守…[n]これ、幼虫みたいよ。",
    "en": ""
   },
@@ -123,6 +140,7 @@
    "id": "talk_n_0_2:2e2e4",
    "speaker": "Hakubi",
    "in": "0_2 1_2 2_2",
+   "box": "story",
    "jp": "校舎内のあちこちから[n]こいつの臭いがする…。",
    "en": ""
   },
@@ -130,6 +148,7 @@
    "id": "talk_n_0_2:2e390",
    "speaker": "Yoshimori",
    "in": "0_2 1_2 2_2",
+   "box": "story",
    "jp": "本体がどこかにいるのか！[n]斑尾！しらみつぶしに探すぞ！",
    "en": ""
   },
@@ -137,6 +156,7 @@
    "id": "talk_n_0_2:2e43c",
    "speaker": "Madarao",
    "in": "0_2 1_2 2_2",
+   "box": "story",
    "jp": "いやーーーー！！",
    "en": ""
   },
@@ -144,6 +164,7 @@
    "id": "talk_n_0_2:2e6c0",
    "speaker": "Tokine",
    "in": "0_2 1_2 2_2",
+   "box": "story",
    "jp": "校舎内の幼虫は[n]全滅したみたいね。",
    "en": ""
   },
@@ -151,6 +172,7 @@
    "id": "talk_n_0_2:2e76c",
    "speaker": "Hakubi",
    "in": "0_2 1_2 2_2",
+   "box": "story",
    "jp": "そこの壊れた窓から[n]プール付近に行ける[n]ようになったな。[n]",
    "en": ""
   },
@@ -158,6 +180,7 @@
    "id": "talk_n_0_2:2e818",
    "speaker": "Yoshimori",
    "in": "0_2 1_2 2_2",
+   "box": "story",
    "jp": "よし！[n]外を探すぞ！",
    "en": ""
   },
@@ -165,6 +188,7 @@
    "id": "talk_n_0_2:2e8c4",
    "speaker": "Madarao",
    "in": "0_2 1_2 2_2",
+   "box": "story",
    "jp": "はいはい…",
    "en": ""
   },
@@ -172,6 +196,7 @@
    "id": "talk_n_0_2:2ead0",
    "speaker": "Madarao",
    "in": "0_2 1_2 2_2",
+   "box": "story",
    "jp": "良守、臭いが…[n]グラウンドに向かってる…",
    "en": ""
   },
@@ -179,6 +204,7 @@
    "id": "talk_n_0_2:2eb7c",
    "speaker": "Yoshimori",
    "in": "0_2 1_2 2_2",
+   "box": "story",
    "jp": "よし！[n]グラウンドだな！",
    "en": ""
   },
@@ -186,6 +212,7 @@
    "id": "talk_n_0_2:2edd8",
    "speaker": "Tokine",
    "in": "0_2 1_2 2_2",
+   "box": "story",
    "jp": "これは！？",
    "en": ""
   },
@@ -193,6 +220,7 @@
    "id": "talk_n_0_2:2eebc",
    "speaker": "Hakubi",
    "in": "0_2 1_2 2_2",
+   "box": "story",
    "jp": "何かの巻物みたいだぜ。",
    "en": ""
   },
@@ -200,6 +228,7 @@
    "id": "talk_n_0_2:2efa0",
    "speaker": "Tokine",
    "in": "0_2 1_2 2_2",
+   "box": "story",
    "jp": "不思議…[n]結界術のイメージが[n]自然にわいてくる。[n]",
    "en": ""
   },
@@ -207,6 +236,7 @@
    "id": "talk_n_0_2:2f084",
    "speaker": "Hakubi",
    "in": "0_2 1_2 2_2",
+   "box": "story",
    "jp": "ハニー、あれをやってみなよ！",
    "en": ""
   },
@@ -214,6 +244,7 @@
    "id": "talk_n_0_2:2f168",
    "speaker": "Yoshimori",
    "in": "0_2 1_2 2_2",
+   "box": "story",
    "jp": "何だよ、時音。[n]あれって？",
    "en": ""
   },
@@ -221,6 +252,7 @@
    "id": "talk_n_0_2:2f214",
    "speaker": "Hakubi",
    "in": "0_2 1_2 2_2",
+   "box": "story",
    "jp": "多重結界のことさ！",
    "en": ""
   },
@@ -228,6 +260,7 @@
    "id": "talk_n_0_2:2f2f8",
    "speaker": "Tokine",
    "in": "0_2 1_2 2_2",
+   "box": "story",
    "jp": "結した相手に結界を重ねて[n]ダメージを上げる技よ。",
    "en": ""
   },
@@ -235,6 +268,7 @@
    "id": "talk_n_0_2:2f3dc",
    "speaker": "Yoshimori",
    "in": "0_2 1_2 2_2",
+   "box": "story",
    "jp": "へぇ。",
    "en": ""
   },
@@ -242,6 +276,7 @@
    "id": "talk_n_0_2:2f488",
    "speaker": "Madarao",
    "in": "0_2 1_2 2_2",
+   "box": "story",
    "jp": "良守、あんたは[n]何ともないのかい？",
    "en": ""
   },
@@ -249,6 +284,7 @@
    "id": "talk_n_0_2:2f56c",
    "speaker": "Yoshimori",
    "in": "0_2 1_2 2_2",
+   "box": "story",
    "jp": "ん…何かが…[n]変わったような、[n]変わってないような…[n]",
    "en": ""
   },
@@ -256,6 +292,7 @@
    "id": "talk_n_0_2:2f650",
    "speaker": "Madarao",
    "in": "0_2 1_2 2_2",
+   "box": "story",
    "jp": "なんだいそりゃ。[n]しっかりおしよ！！",
    "en": ""
   },
@@ -263,6 +300,7 @@
    "id": "talk_n_0_2:2f734",
    "speaker": "Hakubi",
    "in": "0_2 1_2 2_2",
+   "box": "story",
    "jp": "ヨッシー。[n]多重結界をつくるなら[n]結をした相手に、[n]",
    "en": ""
   },
@@ -270,6 +308,7 @@
    "id": "talk_n_0_2:2f7e0",
    "speaker": "Hakubi",
    "in": "0_2 1_2 2_2",
+   "box": "story",
    "jp": "また結を繰り返して[n]いけばいいのさ。",
    "en": ""
   },
@@ -277,6 +316,7 @@
    "id": "talk_n_0_2:2f8c4",
    "speaker": "Hakubi",
    "in": "0_2 1_2 2_2",
+   "box": "story",
    "jp": "ヨッシーもためしてみなよ。",
    "en": ""
   },
@@ -284,6 +324,7 @@
    "id": "talk_n_0_2:2f9a8",
    "speaker": "Tokine",
    "in": "0_2 1_2 2_2",
+   "box": "story",
    "jp": "そうね。[n]覚えておいて損はないわ。",
    "en": ""
   },
@@ -291,6 +332,7 @@
    "id": "talk_n_0_2:2fa8c",
    "speaker": "Yoshimori",
    "in": "0_2 1_2 2_2",
+   "box": "story",
    "jp": "お、おう！",
    "en": ""
   },
@@ -298,6 +340,7 @@
    "id": "talk_n_0_2:2fe60",
    "speaker": "Madarao",
    "in": "0_2 1_2 2_2",
+   "box": "story",
    "jp": "良守、ちょっと！[n]グラウンドは逆方向だよ！",
    "en": ""
   },
@@ -305,6 +348,7 @@
    "id": "talk_n_0_2:2ff0c",
    "speaker": "Yoshimori",
    "in": "0_2 1_2 2_2",
+   "box": "story",
    "jp": "あ、ああ。[n]ちょっと行きすぎたな。",
    "en": ""
   }

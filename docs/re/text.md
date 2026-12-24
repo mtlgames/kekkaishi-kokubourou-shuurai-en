@@ -51,19 +51,28 @@ an English one if the alphabet table, the passwords and the picture change toget
 - Message: `c.3` -> `0x202C0D0` -> `0x202BA50` stores it in a two-slot structure (pointer at `0x21163EC`, stride 0x224: active
   string at +0x20, waiting string at +0x12C) -> `0x2031C88(slot, 0, x, y, string)` -> typewriter `0x2031F08` -> SDK text canvas
   drawn into 16-colour sprites sized from the measured text (`0x204FFD4`, `0x204F9D0`). Verified live with the trace.
-- **Longest message: 247 bytes** (the waiting slot is 0xF8 bytes; `$d` expansion also stops at 255 characters).
-- Origins (verified live for events, tables at `0x20C3254` and `0x20C3264`): events x 28, y 126, box about 215 px wide, 3 lines of
-  Japanese, a 4th line still fits; stage bubbles x 18 or 145, y 27, narrower and taller. Boxes are measured in phase 5.
-- Longest original line: 192 px (12 px a character), 5 lines at most.
-- Credits, mini-game help and lobby names: `text_task` (`0x20B8E68` create, `0x20B9014` set text), glyph by glyph, x += glyph
-  advance, `0A` = new line, at most 0x1FE bytes.
-- Both paths take the advance from the font, so **proportional English needs only new widths and glyphs in the NFTR**, no code.
+- **Longest message: 247 bytes** (the waiting slot is 0xF8 bytes; `$d` expansion also stops at 255 characters), but only with the
+  debug printf `0x206AFB4` switched off: it formats every message into 128 bytes of stack, so the original crashes over 127 bytes
+  (verified: a 200-byte message kills the game right after that print, and shows once the function returns at once).
+- Origins: tables at `0x20C3254` (x: story, story, right bubble, left bubble) and `0x20C3264` (y, same order). The original has x 28,
+  28, 145, 18 and y 126, 126, 27, 27; the English build moves them (`tools/insert.py` PATCHES).
+- Which box: halfword `0x21163E8` = 0 story box, 1 bubbles. A stage script switches with `c.13` (story box) and `c.14` (bubbles), so
+  every message between the two gets the story box: `script.story_box()`, the `box` field in `script/`. In a bubble the speaker's
+  side (first word of the face record) picks left (3) or right (1, 2). Verified in the marker build.
+- Letter and line gap come on top of the font: 1 and 3 px for messages (`0x2032170`-`0x20321A4`, main and sub screen), 1 and 4 px for
+  the mini-game help (`0x2037768`), 0 and the line height for the credits. The English build uses letter gap 0 and line gap 2 for
+  messages.
+- Typing speed: `c.b n` = n frames between letters, once per script, 4 in the original, 2 in the English build.
+- Credits, mini-game help and lobby names: `text_task` (`0x20B8E68` create, `0x20B9014` set text, `0x20B9184` gaps), glyph by glyph,
+  x += glyph advance, `0A` = new line, at most 0x1FE bytes.
+- Both paths take the advance from the font, so proportional English needs only new widths and glyphs in the NFTR.
+- Box sizes and limits: `docs/boxes.tsv`.
 
 ## Fonts (`tools/nftr.py FONT --png OUT`)
 
-| File | Cell | ASCII advance now | Used by |
+| File | Cell | ASCII advance in the original | Used by |
 |---|---|---|---|
-| `file/obj/font/font12.NFTR` | 11x11, 1 bpp, line 11 | 12 px (fixed) | messages (verified in game) |
+| `file/obj/font/font12.NFTR` | 11x11, 1 bpp, line 11 | 12 px (fixed) | messages, help, credits (verified in game); English letters: `fonts/en11.txt` |
 | `file/obj/font/font.NFTR` | 9x9, 1 bpp, line 9 | 5 px (fixed) | not seen yet |
 
 Both: Shift-JIS maps, 7,111 glyphs, all ASCII present, widths per glyph. Font table at `0x20F560C`, loader `0x204F7C8`.

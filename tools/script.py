@@ -4,7 +4,8 @@ dump writes one file per source: event.json, talk_n_<player>_<stage>.json, credi
 again at any time: text and derived fields come from the ROM, everything else in an entry (en, max, box, notes) is kept.
 
 Entry: id (the place that points at the string: `<seq file>:<hex offset of the operand>`, `arm9:<hex RAM address>`),
-speaker (tbl/speakers.json), in (the player_stage scripts that say it), unused (no player sees it), jp, en.
+speaker (tbl/speakers.json), in (the player_stage scripts that say it), unused (no player sees it), box (every box it is
+drawn in, limits in docs/boxes.tsv), jp, en.
 In-stage lines repeat across 26 scripts: one entry per speaker and text, in the first script that has it. refs() lists every
 place with its entry id, which is what an insertion walks.
 Text: [n] is a line break, [XX] a byte that is not plain Shift-JIS; $d and % are the game's own (docs/re/text.md)."""
@@ -31,7 +32,8 @@ LEFTOVER_TALK = 0xCBE0  # event.seq: the talk no chapter reaches starts here
 SOLO_TOKINE = "talk_n_1_"  # player 1 is not offered by the menus
 UTF16 = ("lobby", "banner")
 
-Ref = namedtuple("Ref", "file place group speaker raw entry")  # file: seq stem, "arm9" or "banner"; place: pointer offset
+# file: seq stem, "arm9" or "banner"; place: pointer offset; box: a row of docs/boxes.tsv
+Ref = namedtuple("Ref", "file place group speaker raw entry box")
 
 
 def decode(raw, enc="cp932"):
@@ -83,43 +85,60 @@ def cstr16(d, o):
     return bytes(d[o:e])
 
 
+def story_box(q):
+    """Commands of a stage script that run between `c.13` (story box on) and `c.14` (speech bubbles back)."""
+    seen, todo = set(), [i + c[2] for i, c in q.cmds.items() if c[:2] == (12, 0x13)]
+    while todo:
+        i = todo.pop()
+        while i in q.cmds and i not in seen and q.cmds[i][:2] != (12, 0x14):
+            seen.add(i)
+            c = q.cmds[i]
+            todo += [t for _, t in c[3]]
+            if not c[2] or c[:2] == (2, 0):
+                break
+            i += c[2]
+    return seen
+
+
 def talks(stem, q):
-    """(place, speaker, raw) of every message; the speaker is the last `5.0 v14/v24, n` before the message is set up."""
+    """(place, speaker number, box, raw) of every message; the speaker is the last `5.0 v14/v24, n` before the message is
+    set up."""
     var = seq.VAR + (14 if stem == "event" else 24)
     texts = {k: off for k, off, kind in q.offsets()[0] if kind == "c.3"}
-    speaker = None
+    speaker, wide = None, story_box(q)
     for i, c in sorted(q.cmds.items()):
         if c[:2] == (5, 0):
             if q.w[i + 2] == var:
                 speaker = q.w[i + 3]
             elif i + 3 in texts:
-                yield (i + 3) * 4, SPEAKERS[str(speaker)], q.cstr(texts[i + 3])
+                yield (i + 3) * 4, speaker, "story" if stem == "event" or i in wide else "bubble", q.cstr(texts[i + 3])
 
 
 def refs(rom):
     """[Ref] of every place that points at text, in story order, blanks included."""
     out, first = [], {}
 
-    def add(file, place, group, speaker, raw):
+    def add(file, place, group, speaker, box, raw):
         key = (group, speaker, raw) if group == "talk" else (file, place)
-        out.append(Ref(file, place, group, speaker, raw, first.setdefault(key, "%s:%x" % (file, place))))
+        out.append(Ref(file, place, group, speaker, raw, first.setdefault(key, "%s:%x" % (file, place)), box))
 
     files = {rom.filenames.filenameOf(i) or "": bytes(d) for i, d in enumerate(rom.files)}
     stems = {n[len("file/seq/"):-len(".seq")]: d for n, d in files.items() if n.startswith("file/seq/") and d}
     for stem in ["event"] + sorted(s for s in stems if s.startswith("talk_n_")):
-        for place, speaker, raw in talks(stem, seq.Seq(stems[stem])):
-            add(stem, place, "event" if stem == "event" else "talk", speaker, raw)
+        for place, speaker, box, raw in talks(stem, seq.load(stems[stem])):
+            add(stem, place, "event" if stem == "event" else "talk", SPEAKERS[str(speaker)], box, raw)
     ep = stems["epilogue"]
     for place in range(CREDITS[0] + 4, CREDITS[1], 8):
         off = struct.unpack_from("<I", ep, place)[0]
         if off:
-            add("epilogue", place, "credits", "", cstr(ep, off))
+            add("epilogue", place, "credits", "", "credits", cstr(ep, off))
     arm9 = bytes(rom.arm9)
     for p in (*HELP, *LOBBY):
         off = struct.unpack_from("<I", arm9, p - RAM)[0] - RAM
-        add("arm9", p, HELP.get(p, "lobby"), "", (cstr if p in HELP else cstr16)(arm9, off))
+        box = "help" if p in HELP else ("lobby_title", "lobby_text")[LOBBY.index(p) % 2]
+        add("arm9", p, HELP.get(p, "lobby"), "", box, (cstr if p in HELP else cstr16)(arm9, off))
     for place in BANNER:
-        add("banner", place, "banner", "", cstr16(rom.iconBanner, place))
+        add("banner", place, "banner", "", "banner", cstr16(rom.iconBanner, place))
     return out
 
 
@@ -145,21 +164,25 @@ def entries(all_refs):
             e["group"] = r.group
         if unused(rs):
             e["unused"] = True
+        e["box"] = " ".join(sorted({x.box for x in rs}))
         e.update(jp=decode(r.raw, encoding(r.group)), en="")
         out.setdefault("credits" if r.file == "epilogue" else r.file, []).append(e)
     return out
 
 
+def load(folder=SCRIPT):
+    """{script file stem: [entry]} as translated so far."""
+    return {p.stem: json.loads(p.read_text(encoding="utf-8"))["entries"] for p in sorted(folder.glob("*.json"))}
+
+
 def dump(all_refs, folder=SCRIPT):
     """Write the script files, keeping the translator's fields. Stops before writing when English would lose its entry."""
-    new, old = entries(all_refs), {}
-    for p in sorted(folder.glob("*.json")):
-        old.update((e["id"], e) for e in json.loads(p.read_text(encoding="utf-8"))["entries"])
+    new, old = entries(all_refs), {e["id"]: e for es in load(folder).values() for e in es}
     ids = {e["id"] for es in new.values() for e in es}
     lost = [i for i, e in old.items() if i not in ids and e["en"]]
     if lost:
         sys.exit("translated entries the ROM no longer has: %s" % lost)
-    derived = {"id", "speaker", "in", "group", "unused", "jp"}
+    derived = {"id", "speaker", "in", "group", "unused", "box", "jp"}
     folder.mkdir(exist_ok=True)
     for stem, es in new.items():
         for e in es:

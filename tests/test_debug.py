@@ -48,5 +48,7 @@ def test_viewer_points():
         assert q.cmds[op // 4][:2] == (5, 0) and nxt // 4 in q.cmds
         assert any(a <= buf and buf + 250 <= b for a, b in seq.gaps_of(q)), "the text buffer must be string area"
     msgs = view.messages(orig)
-    assert len(msgs) == 1676 and len({m[0] for m in msgs}) == 1676
+    kinds = [m[1] for m in msgs]
+    assert {k: kinds.count(k) for k in kinds} == {"event": 962, "stage": 442, "right": 353}
+    assert len({m[:2] for m in msgs}) == len(msgs)
     assert max(len(m[2]) for m in msgs) < 248

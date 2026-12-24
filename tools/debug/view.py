@@ -2,41 +2,49 @@
 
   view.py ROM --list                      every distinct message: id, box kind, text
   view.py ROM --out DIR --ids ID[,ID..]   show these
-  view.py ROM --out DIR [--kind event|stage] [--block 60] [--jobs 3]    show all, one emulator run per block
+  view.py ROM --out DIR --text TEXT       any text as written in script/ ([n] = line break), in every box or in --kind's
+  view.py ROM --out DIR [--kind event|stage|right] [--block 60] [--jobs 3]    show all, one emulator run per block
+
+Kinds: event = the story box (event.seq and the story talks inside stages), stage = the left bubble, right = the right bubble.
 
 An id is `<script>:<hex offset of the operand that points at the string>`: code never moves, so ids are the same in every build.
 Equal texts are shown once per kind, under their first id. Output: DIR/<kind><block>/sNNNN.png in list order, log.txt with
 "TEXT <id> <frame>". A block whose strings haven't changed is skipped. Exit 1 when a string wasn't shown."""
 import argparse
 import hashlib
+import struct
 import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path[:0] = [str(ROOT), str(ROOT / "tools")]
 import build  # noqa: E402
+import font  # noqa: E402
+import insert  # noqa: E402
+import script  # noqa: E402
 import seq  # noqa: E402
 from skill import SCRIPTS  # noqa: E402
 
 sys.path.append(SCRIPTS)
 import pool  # noqa: E402
 
-KINDS = {"event": "event_s1", "stage": "stage_p0_s1"}
+KINDS = {"event": ("event_s1", ()), "stage": ("stage_p0_s1", ()), "right": ("stage_p0_s1", ("--var", "SPEAKER=4"))}
 HERE = Path(__file__).resolve().parent
 
 
 def messages(rom_bytes):
-    """[(id, kind, bytes)] of every distinct message (`c.3`) of every script."""
+    """[(id, kind, bytes)] of every distinct message (`c.3`) of every script, in the box and on the side it has in game."""
     rom, out = build.load(rom_bytes), {}
+    side = {}
+    for k in range(79):  # the face table (docs/re/text.md): side 3 speaks in the left bubble, 1 and 2 in the right one
+        s, person = struct.unpack_from("<II", rom.arm9, 0xC6B68 + 28 * k)
+        side[person] = "stage" if s == 3 else "right"
     for i, d in enumerate(rom.files):
         name = rom.filenames.filenameOf(i) or ""
-        if not name.startswith("file/seq/") or not d:
-            continue
         stem = name.split("/")[-1][:-4]
-        q = seq.Seq(bytes(d))
-        for k, off, kind in q.offsets()[0]:
-            if kind == "c.3":
-                out.setdefault(("event" if stem == "event" else "stage", q.cstr(off)), "%s:%x" % (stem, k * 4))
+        if name.startswith("file/seq/") and d and (stem == "event" or stem.startswith("talk_n_")):
+            for place, speaker, box, s in script.talks(stem, seq.load(bytes(d))):
+                out.setdefault(("event" if box == "story" else side[speaker], s), "%s:%x" % (stem, place))
     return [(i, kind, s) for (kind, s), i in out.items() if s]
 
 
@@ -46,11 +54,14 @@ def main():
     ap.add_argument("--out", type=Path)
     ap.add_argument("--list", action="store_true")
     ap.add_argument("--ids")
+    ap.add_argument("--text", action="append")
     ap.add_argument("--kind", choices=KINDS)
     ap.add_argument("--block", type=int, default=60)
     ap.add_argument("--jobs", type=int, default=3)
     a = ap.parse_args()
     msgs = [m for m in messages(a.rom.read_bytes()) if a.kind in (None, m[1])]
+    if a.text:
+        msgs = [("text%d" % n, k, insert.message(t)) for n, t in enumerate(a.text) for k in KINDS if a.kind in (None, k)]
     if a.ids:
         want = a.ids.split(",")
         msgs = [m for m in msgs if m[0] in want]
@@ -68,6 +79,8 @@ def main():
         for n in range(0, len(ms), a.block):
             blocks["%s%03d" % (kind, n // a.block)] = ms[n:n + a.block]
     code = b"".join((HERE / f).read_bytes() for f in ("warp.lua", "view.lua"))
+    if a.rom.resolve() != build.ROM:  # what else the shots depend on in a build: the letters and the text position
+        code += font.SRC.read_bytes() + repr(insert.PATCHES).encode()
     for name, ms in blocks.items():
         d = a.out / name
         d.mkdir(parents=True, exist_ok=True)
@@ -81,7 +94,7 @@ def main():
         frames = 4000 + sum(2 * len(s) + 300 for _, _, s in blocks[name])
         rc = pool.run_cmd([sys.executable, "-X", "utf8", str(Path(SCRIPTS) / "emu.py"), str(a.rom), "--out", str(a.out / name),
                            "--script", str(HERE / "warp.lua"), "--script", str(HERE / "view.lua"), "--frames", str(frames),
-                           "--var", "SCENE='%s'" % KINDS[kind], "--var", "STAY=1", "--var", "GOD=1",
+                           "--var", "SCENE='%s'" % KINDS[kind][0], "--var", "STAY=1", "--var", "GOD=1", *KINDS[kind][1],
                            "--var", "LIST='%s'" % (a.out / (name + ".tsv")).resolve().as_posix()],
                           a.out / (name + ".out"), 3600)
         log = (a.out / name / "log.txt").read_text(encoding="utf-8", errors="replace") if rc == 0 else ""

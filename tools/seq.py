@@ -3,6 +3,7 @@
 A script is a stream of little-endian words: group, sub, operands. Jumps count words from the command's own start (a switch
 entry: from the entry). Absolute operands are byte offsets into the file. Command table: tbl/seq_ops.json, derived from the
 ARM9 handlers by tools/re/seq_ops.py."""
+import functools
 import json
 import re
 import struct
@@ -129,6 +130,12 @@ class Seq:
                 if k < self.n:
                     cov[k] = 1
         return cov
+
+
+@functools.lru_cache(maxsize=64)
+def load(data):
+    """Seq(data), parsed once per file content: a walk takes a few tenths of a second."""
+    return Seq(data)
 
 
 def show(b):

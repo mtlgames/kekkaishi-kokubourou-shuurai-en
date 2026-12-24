@@ -4,6 +4,7 @@
    "id": "talk_n_0_3:2d0b0",
    "speaker": "Tokine",
    "in": "0_3 1_3 2_3",
+   "box": "story",
    "jp": "！！",
    "en": ""
   },
@@ -11,6 +12,7 @@
    "id": "talk_n_0_3:2d15c",
    "speaker": "Hakubi",
    "in": "0_3 1_3 2_3",
+   "box": "story",
    "jp": "お。[n]何匹か一度に来たな。",
    "en": ""
   },
@@ -18,6 +20,7 @@
    "id": "talk_n_0_3:2d240",
    "speaker": "Tokine",
    "in": "0_3 1_3 2_3",
+   "box": "story",
    "jp": "３体…行くよ白尾。",
    "en": ""
   },
@@ -25,6 +28,7 @@
    "id": "talk_n_0_3:2d428",
    "speaker": "Yoshimori",
    "in": "0_3 1_3 2_3",
+   "box": "story",
    "jp": "！[n]最初のやつと違う気配？！",
    "en": ""
   },
@@ -32,6 +36,7 @@
    "id": "talk_n_0_3:2d4d4",
    "speaker": "Madarao",
    "in": "0_3 1_3 2_3",
+   "box": "story",
    "jp": "気付いたのかい？[n]なかなかの妖だよ。[n]裏庭にいるね。[n]",
    "en": ""
   },
@@ -39,6 +44,7 @@
    "id": "talk_n_0_3:2d580",
    "speaker": "Hakubi",
    "in": "0_3 1_3 2_3",
+   "box": "story",
    "jp": "四階への扉が封鎖されてたぜ。",
    "en": ""
   },
@@ -46,6 +52,7 @@
    "id": "talk_n_0_3:2d62c",
    "speaker": "Tokine",
    "in": "0_3 1_3 2_3",
+   "box": "story",
    "jp": "上階の扉に何か仕掛けたのも[n]きっとそいつね。",
    "en": ""
   },
@@ -53,6 +60,7 @@
    "id": "talk_n_0_3:2d6d8",
    "speaker": "Yoshimori",
    "in": "0_3 1_3 2_3",
+   "box": "story",
    "jp": "まずは１階から裏庭に行くか…",
    "en": ""
   },
@@ -60,6 +68,7 @@
    "id": "talk_n_0_3:2d980",
    "speaker": "Tokine",
    "in": "0_3 1_3 2_3",
+   "box": "story",
    "jp": "…これは…。[n]白尾！",
    "en": ""
   },
@@ -67,6 +76,7 @@
    "id": "talk_n_0_3:2da2c",
    "speaker": "Hakubi",
    "in": "0_3 1_3 2_3",
+   "box": "story",
    "jp": "ああ。[n]待ち伏せしてるな。",
    "en": ""
   },
@@ -74,6 +84,7 @@
    "id": "talk_n_0_3:2dad8",
    "speaker": "Yoshimori",
    "in": "0_3 1_3 2_3",
+   "box": "story",
    "jp": "前進あるのみだろ！",
    "en": ""
   },
@@ -81,6 +92,7 @@
    "id": "talk_n_0_3:2db84",
    "speaker": "Madarao",
    "in": "0_3 1_3 2_3",
+   "box": "story",
    "jp": "慎重にいきなよ。",
    "en": ""
   },
@@ -88,6 +100,7 @@
    "id": "talk_n_0_3:2dc68",
    "speaker": "Tokine",
    "in": "0_3 1_3 2_3",
+   "box": "story",
    "jp": "いや…ここは…。[n]きっと私の足でなら突っ切れる。",
    "en": ""
   },
@@ -95,6 +108,7 @@
    "id": "talk_n_0_3:2dd14",
    "speaker": "Hakubi",
    "in": "0_3 1_3 2_3",
+   "box": "story",
    "jp": "ハニー、カッコいいぜ。",
    "en": ""
   },
@@ -102,6 +116,7 @@
    "id": "talk_n_0_3:2dfc0",
    "speaker": "Yoshimori",
    "in": "0_3 1_3 2_3",
+   "box": "story",
    "jp": "屋上には素直に行けないのか。",
    "en": ""
   },
@@ -109,6 +124,7 @@
    "id": "talk_n_0_3:2e06c",
    "speaker": "Madarao",
    "in": "0_3 1_3 2_3",
+   "box": "story",
    "jp": "んん？[n]この扉は時間がたつと[n]ふさがるみたいだね。[n]",
    "en": ""
   },
@@ -116,6 +132,7 @@
    "id": "talk_n_0_3:2e118",
    "speaker": "Hakubi",
    "in": "0_3 1_3 2_3",
+   "box": "story",
    "jp": "何か…[n]４階に来たときに通ったドアが[n]怪しい気がする。[n]",
    "en": ""
   },
@@ -123,6 +140,7 @@
    "id": "talk_n_0_3:2e270",
    "speaker": "Tokine",
    "in": "0_3 1_3 2_3",
+   "box": "story",
    "jp": "きっとさっきのあのドアを[n]通るとカウントダウンが[n]始まるのよ。[n]",
    "en": ""
   },
@@ -130,6 +148,7 @@
    "id": "talk_n_0_3:2e31c",
    "speaker": "Yoshimori",
    "in": "0_3 1_3 2_3",
+   "box": "story",
    "jp": "よし。[n]そうとわかったら俺が…",
    "en": ""
   },
@@ -137,6 +156,7 @@
    "id": "talk_n_0_3:2e3c8",
    "speaker": "Tokine",
    "in": "0_3 1_3 2_3",
+   "box": "story",
    "jp": "ここも…[n]私の出番じゃない？",
    "en": ""
   },
@@ -144,6 +164,7 @@
    "id": "talk_n_0_3:2e474",
    "speaker": "Yoshimori",
    "in": "0_3 1_3 2_3",
+   "box": "story",
    "jp": "わかったよ。[n]任せる。",
    "en": ""
   },
@@ -151,6 +172,7 @@
    "id": "talk_n_0_3:2e730",
    "speaker": "shira",
    "in": "0_3 1_3 2_3",
+   "box": "story",
    "jp": "おい、まだか！[n]まだなのか！？[n]もういいだろう！！[n]",
    "en": ""
   },
@@ -158,6 +180,7 @@
    "id": "talk_n_0_3:2e7dc",
    "speaker": "Yoshimori",
    "in": "0_3 1_3 2_3",
+   "box": "story",
    "jp": "何だ？",
    "en": ""
   },
@@ -165,6 +188,7 @@
    "id": "talk_n_0_3:2e888",
    "speaker": "shira",
    "in": "0_3 1_3 2_3",
+   "box": "story",
    "jp": "早く…しろ…[n]俺は気が長くない。",
    "en": ""
   }

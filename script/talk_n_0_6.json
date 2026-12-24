@@ -4,6 +4,7 @@
    "id": "talk_n_0_6:2d168",
    "speaker": "Madarao",
    "in": "0_6 1_6 2_6",
+   "box": "story",
    "jp": "特訓ねぇ…いーんじゃない？[n]好きにしなよ。",
    "en": ""
   },
@@ -11,6 +12,7 @@
    "id": "talk_n_0_6:2d214",
    "speaker": "Yoshimori",
    "in": "0_6 1_6 2_6",
+   "box": "story",
    "jp": "いや、お前も手伝えよ。",
    "en": ""
   },
@@ -18,6 +20,7 @@
    "id": "talk_n_0_6:2d2c0",
    "speaker": "Hakubi",
    "in": "0_6 1_6 2_6",
+   "box": "story",
    "jp": "で、ヨッシ－、亜十羅ちゃんて[n]どんな子よ？",
    "en": ""
   },
@@ -25,6 +28,7 @@
    "id": "talk_n_0_6:2d3a4",
    "speaker": "Yoshimori",
    "in": "0_6 1_6 2_6",
+   "box": "story",
    "jp": "んー。なんか…こう…。[n]元気な…。",
    "en": ""
   },
@@ -32,6 +36,7 @@
    "id": "talk_n_0_6:2d450",
    "speaker": "Tokine",
    "in": "0_6 1_6 2_6",
+   "box": "story",
    "jp": "白尾…なんで良守に聞くの？",
    "en": ""
   },
@@ -39,6 +44,7 @@
    "id": "talk_n_0_6:2d534",
    "speaker": "Hakubi",
    "in": "0_6 1_6 2_6",
+   "box": "story",
    "jp": "え、いやっ…",
    "en": ""
   },
@@ -46,6 +52,7 @@
    "id": "talk_n_0_6:2d5e0",
    "speaker": "Hakubi",
    "in": "0_6 1_6 2_6",
+   "box": "story",
    "jp": "あ！ホラホラ[n]ゲンゲン来たぜ！！",
    "en": ""
   },
@@ -53,6 +60,7 @@
    "id": "talk_n_0_6:2d7a8",
    "speaker": "Yoshimori",
    "in": "0_6 1_6 2_6",
+   "box": "story",
    "jp": "（オイオイ、のっけから[n]　とぼとぼしてるぞ…）",
    "en": ""
   },
@@ -60,6 +68,7 @@
    "id": "talk_n_0_6:2d854",
    "speaker": "Tokine",
    "in": "0_6 1_6 2_6",
+   "box": "story",
    "jp": "（こってりしぼられたの[n]　かしら…？）",
    "en": ""
   },
@@ -67,6 +76,7 @@
    "id": "talk_n_0_6:2d938",
    "speaker": "Yoshimori",
    "in": "0_6 1_6 2_6",
+   "box": "story",
    "jp": "お、おう志々尾。",
    "en": ""
   },
@@ -74,6 +84,7 @@
    "id": "talk_n_0_6:2d9e4",
    "speaker": "Yoshimori",
    "in": "0_6 1_6 2_6",
+   "box": "story",
    "jp": "お前、精神統一してたんだろ？",
    "en": ""
   },
@@ -81,6 +92,7 @@
    "id": "talk_n_0_6:2da90",
    "speaker": "Yoshimori",
    "in": "0_6 1_6 2_6",
+   "box": "story",
    "jp": "今日も気合入れてこーぜ！[n]な！",
    "en": ""
   },
@@ -88,6 +100,7 @@
    "id": "talk_n_0_6:2db74",
    "speaker": "Tokine",
    "in": "0_6 1_6 2_6",
+   "box": "story",
    "jp": "（ああ…良守がフツーに[n]　フォローに行ってる…）",
    "en": ""
   },
@@ -95,6 +108,7 @@
    "id": "talk_n_0_6:2dc20",
    "speaker": "Gen",
    "in": "0_6 1_6 2_6",
+   "box": "story",
    "jp": "精神統一…[n]ね…",
    "en": ""
   },
@@ -102,6 +116,7 @@
    "id": "talk_n_0_6:2dccc",
    "speaker": "Gen",
    "in": "0_6 1_6 2_6",
+   "box": "story",
    "jp": "無駄に…[n]なったな…",
    "en": ""
   },
@@ -109,6 +124,7 @@
    "id": "talk_n_0_6:2ddb0",
    "speaker": "Yoshimori",
    "in": "0_6 1_6 2_6",
+   "box": "story",
    "jp": "（俺、こんなのと新しい戦い方[n]　できんの…！？）",
    "en": ""
   },
@@ -116,6 +132,7 @@
    "id": "talk_n_0_6:2de94",
    "speaker": "Tokine",
    "in": "0_6 1_6 2_6",
+   "box": "story",
    "jp": "限君、亜土羅さんは？",
    "en": ""
   },
@@ -123,6 +140,7 @@
    "id": "talk_n_0_6:2df40",
    "speaker": "Gen",
    "in": "0_6 1_6 2_6",
+   "box": "story",
    "jp": "校舎前にいると思う。",
    "en": ""
   },
@@ -130,6 +148,7 @@
    "id": "talk_n_0_6:2e3e8",
    "speaker": "Hakubi",
    "in": "0_6 1_6 2_6",
+   "box": "story",
    "jp": "うーん。[n]さっそく校舎の入り口が[n]閉まってるぜ。[n]",
    "en": ""
   },
@@ -137,6 +156,7 @@
    "id": "talk_n_0_6:2e494",
    "speaker": "Gen",
    "in": "0_6 1_6 2_6",
+   "box": "story",
    "jp": "あの女の仕業だな…",
    "en": ""
   },
@@ -144,6 +164,7 @@
    "id": "talk_n_0_6:2e540",
    "speaker": "Madarao",
    "in": "0_6 1_6 2_6",
+   "box": "story",
    "jp": "ずいぶん気合が入ってるねぇ…。",
    "en": ""
   },
@@ -151,6 +172,7 @@
    "id": "talk_n_0_6:2e5ec",
    "speaker": "Hakubi",
    "in": "0_6 1_6 2_6",
+   "box": "story",
    "jp": "亜十羅ちゃん…",
    "en": ""
   },
@@ -158,6 +180,7 @@
    "id": "talk_n_0_6:2e698",
    "speaker": "Tokine",
    "in": "0_6 1_6 2_6",
+   "box": "story",
    "jp": "妖の気配が増えてきてる。",
    "en": ""
   },
@@ -165,6 +188,7 @@
    "id": "talk_n_0_6:2e744",
    "speaker": "Yoshimori",
    "in": "0_6 1_6 2_6",
+   "box": "story",
    "jp": "まずはここの妖を[n]全てやっつけろってことか…。",
    "en": ""
   },
@@ -172,6 +196,7 @@
    "id": "talk_n_0_6:2e980",
    "speaker": "Madarao",
    "in": "0_6 1_6 2_6",
+   "box": "story",
    "jp": "なんか匂うんだよねぇ。",
    "en": ""
   },
@@ -179,6 +204,7 @@
    "id": "talk_n_0_6:2ea64",
    "speaker": "Madarao",
    "in": "0_6 1_6 2_6",
+   "box": "story",
    "jp": "良守！上見て！",
    "en": ""
   },
@@ -186,6 +212,7 @@
    "id": "talk_n_0_6:2eb10",
    "speaker": "Madarao",
    "in": "0_6 1_6 2_6",
+   "box": "story",
    "jp": "あれは上に抜ける[n]抜け穴じゃないかい？",
    "en": ""
   },
@@ -193,6 +220,7 @@
    "id": "talk_n_0_6:2ebf4",
    "speaker": "Yoshimori",
    "in": "0_6 1_6 2_6",
+   "box": "story",
    "jp": "んんっ…っ、あれか！",
    "en": ""
   },
@@ -200,6 +228,7 @@
    "id": "talk_n_0_6:2ede0",
    "speaker": "Yoshimori",
    "in": "0_6 1_6 2_6",
+   "box": "story",
    "jp": "ゴホゴホッ、なんだこりゃ！？",
    "en": ""
   },
@@ -207,6 +236,7 @@
    "id": "talk_n_0_6:2ee8c",
    "speaker": "Madarao",
    "in": "0_6 1_6 2_6",
+   "box": "story",
    "jp": "これも妖の仕業だね…",
    "en": ""
   },
@@ -214,6 +244,7 @@
    "id": "talk_n_0_6:2ef38",
    "speaker": "Madarao",
    "in": "0_6 1_6 2_6",
+   "box": "story",
    "jp": "動きを阻害(そがい）する煙を[n]吐くものもいるんだね。",
    "en": ""
   },
@@ -221,6 +252,7 @@
    "id": "talk_n_0_6:2efe4",
    "speaker": "Yoshimori",
    "in": "0_6 1_6 2_6",
+   "box": "story",
    "jp": "やりづれぇな、どうすりゃいい？",
    "en": ""
   },
@@ -228,6 +260,7 @@
    "id": "talk_n_0_6:2f0c8",
    "speaker": "Madarao",
    "in": "0_6 1_6 2_6",
+   "box": "story",
    "jp": "脚力はあてにしない[n]ほうがいいね。",
    "en": ""
   },
@@ -235,6 +268,7 @@
    "id": "talk_n_0_6:2f174",
    "speaker": "Madarao",
    "in": "0_6 1_6 2_6",
+   "box": "story",
    "jp": "結界をうまく使って最優先で[n]煙を吐く妖を探しな。",
    "en": ""
   },
@@ -242,6 +276,7 @@
    "id": "talk_n_0_6:2f3e0",
    "speaker": "Yoshimori",
    "in": "0_6 1_6 2_6",
+   "box": "story",
    "jp": "よっしゃ、仕留めたぞ！",
    "en": ""
   },
@@ -249,6 +284,7 @@
    "id": "talk_n_0_6:2f48c",
    "speaker": "Madarao",
    "in": "0_6 1_6 2_6",
+   "box": "story",
    "jp": "煙が薄れていくね。",
    "en": ""
   },
@@ -256,6 +292,7 @@
    "id": "talk_n_0_6:2f570",
    "speaker": "Madarao",
    "in": "0_6 1_6 2_6",
+   "box": "story",
    "jp": "あ、見てよ良守！[n]天井に抜け穴が隠れてたよ！",
    "en": ""
   },
@@ -263,6 +300,7 @@
    "id": "talk_n_0_6:2f61c",
    "speaker": "Yoshimori",
    "in": "0_6 1_6 2_6",
+   "box": "story",
    "jp": "行っくぜー！",
    "en": ""
   },
@@ -270,6 +308,7 @@
    "id": "talk_n_0_6:2f800",
    "speaker": "Yoshimori",
    "in": "0_6 1_6 2_6",
+   "box": "story",
    "jp": "ゲホッ、何だか体がだるい…",
    "en": ""
   },
@@ -277,6 +316,7 @@
    "id": "talk_n_0_6:2f8ac",
    "speaker": "Madarao",
    "in": "0_6 1_6 2_6",
+   "box": "story",
    "jp": "これは…！[n]良守！こりゃあヤバいよ！",
    "en": ""
   },
@@ -284,6 +324,7 @@
    "id": "talk_n_0_6:2f958",
    "speaker": "Madarao",
    "in": "0_6 1_6 2_6",
+   "box": "story",
    "jp": "この霧に体力が[n]奪われていってるんだ！",
    "en": ""
   },
@@ -291,6 +332,7 @@
    "id": "talk_n_0_6:2fa04",
    "speaker": "Yoshimori",
    "in": "0_6 1_6 2_6",
+   "box": "story",
    "jp": "こりゃ寝不足とか風邪より[n]キツいな…。",
    "en": ""
   },
@@ -298,6 +340,7 @@
    "id": "talk_n_0_6:2fae8",
    "speaker": "Madarao",
    "in": "0_6 1_6 2_6",
+   "box": "story",
    "jp": "当たり前だろ！[n]霧を吐いてるやつを[n]早くやっつけなきゃ！[n]",
    "en": ""
   }

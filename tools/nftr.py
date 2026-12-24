@@ -17,11 +17,12 @@ class Nftr:
         self.cell_w, self.cell_h, self.cell_size, self.base, self.maxw, self.bpp, self.rot = struct.unpack_from(
             "<BBHbBBB", d, g)
         self.count = (struct.unpack_from("<I", d, g - 4)[0] - 16) // self.cell_size
-        self.widths, p = {}, self.widths_at
+        self.widths, self.width_pos, p = {}, {}, self.widths_at
         while p:
             a, b, nxt = struct.unpack_from("<HHI", d, p)
             for k in range(a, b + 1):
-                self.widths[k] = struct.unpack_from("<bBB", d, p + 8 + 3 * (k - a))
+                self.width_pos[k] = p + 8 + 3 * (k - a)
+                self.widths[k] = struct.unpack_from("<bBB", d, self.width_pos[k])
             p = nxt
         self.map, self.maps, p = {}, [], self.maps_at
         while p:

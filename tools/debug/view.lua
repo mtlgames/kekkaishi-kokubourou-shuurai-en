@@ -1,17 +1,18 @@
 -- String viewer (run by tools/debug/view.py, after warp.lua): shows any strings in the game's own message box.
 --   LIST = path of a file with "id<TAB>hex bytes" lines; warp.lua's SCENE = event_s1 (story box) or stage_p0_s1 (bubble)
+--   SPEAKER = who says it in the bubble (tbl/speakers.json): 2 Madarao, left bubble (default); 4 Hakubi, right bubble
 -- No code hook: the loaded script is patched in RAM so that it shows one text buffer over and over, and the next string is
 -- written there as soon as the game has copied the current one. Each string is shot when it is typed out and logged as
 -- "TEXT <id> <frame>".
 local rd, rb, wr = memory.readdword, memory.readbyte, memory.writedword
 local V = 0x7FFFFF00
--- per scene: script signature (byte offset -> word), the text buffer (an old string area), the operand naming the string, the
+-- per scene: script signature (byte offset -> word; not the string's pointer, a build changes it), the text buffer (an old string area), the operand naming the string, the
 -- jumps that make the loop, `wait` = operand of the pause after a message (frames), `auto` = operand choosing it over a tap
 local P = ({
-  event_s1 = { mode = 0xE, sig = { [0x7E8] = 5, [0x7F0] = V + 13, [0x7F4] = 0x1700, [0x7F8] = 2 },
+  event_s1 = { mode = 0xE, sig = { [0x7E8] = 5, [0x7F0] = V + 13, [0x7F8] = 2, [0x800] = 0xFFFFFE9A },
     buf = 0x1700, str = { 0x7F4 }, jumps = { [0x804] = 0x7E8 }, auto = 0x7E4, wait = 0x3A0 },
-  stage_p0_s1 = { mode = 1, sig = { [0x173C] = 5, [0x1744] = V + 23, [0x1748] = 0x17B0, [0x174C] = 2 },
-    buf = 0x6000, str = { 0x1748 }, jumps = { [0x1398] = 0x1690, [0x1758] = 0x173C }, wait = 0x10BC },
+  stage_p0_s1 = { mode = 1, sig = { [0x173C] = 5, [0x1744] = V + 23, [0x174C] = 2, [0x1754] = 0xFFFFFE0C },
+    buf = 0x6000, str = { 0x1748 }, who = { 0x169C, 0x16A8 }, jumps = { [0x1398] = 0x1690, [0x1758] = 0x173C }, wait = 0x10BC },
 })[SCENE]
 if not P then error("view.lua: SCENE must be event_s1 or stage_p0_s1") end
 
@@ -66,6 +67,7 @@ L.on_frame(function(n)
       wr(base + from, 2); wr(base + from + 4, 0); wr(base + from + 8, ((to - from) / 4) % 4294967296)
     end
     if P.auto then wr(base + P.auto, 1) end
+    if SPEAKER then for _, o in ipairs(P.who) do wr(base + o, SPEAKER) end end
     wr(base + P.wait, HOLD or 40)
     put()
     at = 1

@@ -1,0 +1,10 @@
+# Every box text is drawn in (the `box` field in script/), measured in the marker build. An entry in two boxes gets the smaller limits.
+# wrap: px = measured in game, stored breaks only; system = drawn by the DS menu, which the emulator can't show: the limit is a guess
+# box	wrap	px per line	shot	note	lines
+story	px	206	work/qa/shots/box_story.png	white inside x 18-236, y 121-176; text from (28, 123), line pitch 13; the slanted corner leaves 1 px after a full line 1	4
+bubble	px	90	work/qa/shots/box_bubble.png	the slanted corners limit lines 1 and 6; left text from (19, 24), right (147, 24), pitch 13	6
+help	px	209	work/qa/shots/box_help.png	text from (24, 36), pitch 15 (12 in the two-line markers, cause not looked into: 9 lines fit either way); the four texts share 1,184 bytes and one takes at most 510	9
+credits	px	204	work/qa/shots/box_credits.png	ends at x 254 on black; the longest original line, wider ones run over the picture on the left	1
+lobby_title	system	204		the ten Download Play strings share 496 bytes, two per character; 47 characters at most	1
+lobby_text	system	204		95 characters at most	2
+banner	system	156		127 characters at most	3
