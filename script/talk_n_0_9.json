@@ -174,7 +174,7 @@
    "in": "0_9",
    "box": "bubble",
    "jp": "よし！何とか[n]近づけたぜ！",
-   "en": "Good! Managed[n]to get in close!"
+   "en": "Yes! Managed[n]to get in close!"
   },
   {
    "id": "talk_n_0_9:7f14",
@@ -1046,7 +1046,7 @@
    "in": "0_9 1_9 2_8",
    "box": "story",
    "jp": "手を貸してやる。[n]こっちに来いよ。",
-   "en": "I'll lend you a hand. Come on over here."
+   "en": "I'll lend you a hand. Come over here."
   },
   {
    "id": "talk_n_0_9:277c0",

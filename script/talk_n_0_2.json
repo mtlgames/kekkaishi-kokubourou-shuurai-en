@@ -86,7 +86,7 @@
    "in": "0_2 1_2 2_2",
    "box": "story",
    "jp": "す、すごいのが来た…",
-   "en": "S-Something awful has come..."
+   "en": "S-Something incredible just showed up..."
   },
   {
    "id": "talk_n_0_2:2db18",
@@ -94,7 +94,7 @@
    "in": "0_2 1_2 2_2",
    "box": "story",
    "jp": "そんなにすごい奴が来たのか！?",
-   "en": "Is it really that awful!?"
+   "en": "Is this one really that strong!?"
   },
   {
    "id": "talk_n_0_2:2dbc4",
@@ -150,7 +150,7 @@
    "in": "0_2 1_2 2_2",
    "box": "story",
    "jp": "本体がどこかにいるのか！[n]斑尾！しらみつぶしに探すぞ！",
-   "en": "So the real one's around here[n]somewhere! Madarao! We're[n]gonna search every inch!"
+   "en": "So the big one's around here somewhere![n]Madarao! We're gonna search every inch!"
   },
   {
    "id": "talk_n_0_2:2e43c",

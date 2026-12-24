@@ -46,7 +46,7 @@
    "in": "0_8 1_8 2_8",
    "box": "story",
    "jp": "良守、余計なことは考えるな。",
-   "en": "Yoshimori, don't let your mind[n]wander where it needn't."
+   "en": "Yoshimori, clear your head.[n]Nothing else matters now."
   },
   {
    "id": "talk_n_0_8:2d4b8",
@@ -62,7 +62,7 @@
    "in": "0_8 1_8 2_8",
    "box": "story",
    "jp": "俺たちを敵に回したこと、[n]後悔させてやるぞ！！",
-   "en": "Let's make them regret[n]turning us into their enemies!!"
+   "en": "Let's make them regret[n]ever making enemies of us!!"
   },
   {
    "id": "talk_n_0_8:2d6d8",
@@ -78,7 +78,7 @@
    "in": "0_8 1_8 2_8",
    "box": "story",
    "jp": "火黒か！？",
-   "en": "Is it Kaguro!?"
+   "en": "Kaguro!?"
   },
   {
    "id": "talk_n_0_8:2d8a0",

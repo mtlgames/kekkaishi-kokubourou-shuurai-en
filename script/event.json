@@ -142,7 +142,7 @@
    "group": "event",
    "box": "story",
    "jp": "！[n]とらえた！",
-   "en": "! Got it!"
+   "en": "! Picked up the scent!"
   },
   {
    "id": "event:15cc",
@@ -334,7 +334,7 @@
    "group": "event",
    "box": "story",
    "jp": "いいかげん自覚持てよ。",
-   "en": "It's about time you[n]understood your position."
+   "en": "It's about time you realized[n]what being the heir means."
   },
   {
    "id": "event:2d0c",
@@ -478,7 +478,7 @@
    "group": "event",
    "box": "story",
    "jp": "なんだよその顔。[n]俺はそれほど…[n]頭が固い訳じゃないさ。[n]",
-   "en": "What's with that face? I'm not[n]quite... that hard-headed, you know."
+   "en": "What's with that face? I'm not... as[n]hard-headed as all that, you know."
   },
   {
    "id": "event:3a74",
@@ -774,7 +774,7 @@
    "group": "event",
    "box": "story",
    "jp": "（これは…挑発だよな？）",
-   "en": "(This is... picking a fight with me, right?)"
+   "en": "(This is... a challenge, isn't it?)"
   },
   {
    "id": "event:5f4c",
@@ -1750,7 +1750,7 @@
    "unused": true,
    "box": "story",
    "jp": "いいのがまとめ[n]て来てくれた。",
-   "en": "Some good ones came to me all at once."
+   "en": "How nice. Some good ones, all at once."
   },
   {
    "id": "event:d338",

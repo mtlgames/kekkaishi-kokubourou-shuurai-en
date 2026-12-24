@@ -96,8 +96,15 @@ def style_of(px, box=None, bg=()):
     for (_, y), v in left.items():
         if v not in rings:
             rows.setdefault(y, Counter())[v] += 1
+    total = sum(rows.values(), Counter())
+    if total.most_common(1)[0][1] > 0.5 * sum(total.values()):  # one colour with soft edges, no gradient
+        return Style([total.most_common(1)[0][0]], rings, pal)
     most = max(sum(c.values()) for c in rows.values())
     fill = [c.most_common(1)[0][0] for _, c in sorted(rows.items()) if sum(c.values()) > most * 0.2]  # not the stray edge rows
+    runs = [v for k, v in enumerate(fill) if not k or fill[k - 1] != v]
+    top, n = Counter(fill).most_common(1)[0]
+    if len(runs) > len(set(runs)) or n > 0.5 * len(fill):  # a colour that comes back is a soft edge, not a gradient
+        return Style([top], rings, pal)
     return Style(fill, rings, pal)
 
 
@@ -272,27 +279,28 @@ class Bank:
         self.grown += n
         return idx
 
-    def replace(self, ci, objs, px, pal, dx=0, dy=0):
-        """New objects for px {(x, y): index} (cell box coordinates) instead of the chosen ones, in every cell that drew them.
-        px holds one palette; call again with objs=[] for a second one."""
-        groups = self.twins(ci, objs) if objs else [(ci, [])]
+    def replace(self, ci, objs, parts):
+        """New objects for parts [(palette, {(x, y): index})] (cell box coordinates) instead of the chosen ones, in every cell that
+        drew them."""
+        groups = self.twins(ci, objs)
         x0, y0, _, _ = self.box(self.cells[ci])
         made = []
-        for x, y, w, h in split(px):
-            idx = self.alloc(w, h)
-            for j in range(h):
-                for i in range(w):
-                    self.t.set(idx, w, h, i, j, px.get((x + i, y + j), 0))
-            made.append((x, y, w, h, idx))
-        first = self.cells[ci][objs[0]] if objs else self.cells[ci][0]
-        fx, fy = first.x, first.y
+        for pal, px in parts:
+            for x, y, w, h in split(px):
+                idx = self.alloc(w, h)
+                for j in range(h):
+                    for i in range(w):
+                        self.t.set(idx, w, h, i, j, px.get((x + i, y + j), 0))
+                made.append((pal, x, y, w, h, idx))
+        first = self.cells[ci][objs[0]]
+        pals = {o.pal for o in (self.cells[ci][k] for k in objs)}
         for c, ks in groups:
             cell = self.cells[c]
-            like = cell[ks[0]] if ks else cell[0]
-            new = [self.make(like, x + x0 + like.x - fx, y + y0 + like.y - fy, w, h, idx,
-                             pal if like.pal == first.pal else like.pal) for x, y, w, h, idx in made]
-            at = min(ks) if ks else len(cell)
-            self.cells[c] = [o for k, o in enumerate(cell[:at])] + new + [o for k, o in enumerate(cell[at:], at) if k not in ks]
+            like = cell[ks[0]]
+            new = [self.make(like, x + x0 + like.x - first.x, y + y0 + like.y - first.y, w, h, idx,
+                             like.pal if len(pals) == 1 and like.pal != first.pal else pal) for pal, x, y, w, h, idx in made]
+            at = min(ks)
+            self.cells[c] = cell[:at] + new + [o for k, o in enumerate(cell[at:], at) if k not in ks]
         self.dirty = True
 
     def make(self, like, x, y, w, h, idx, pal):
@@ -557,15 +565,17 @@ def label(bank, ci, text, o):
             x = {"l": min(xs), "r": max(xs) + 1 - w}.get(o.get("align"), (min(xs) + max(xs) + 1 - w) // 2)
             y = (min(ys) + max(ys) + 1 - h) // 2
         got, used = fit(text, o, styles := styles_from(px, o, bg), x, y, w, h) if text else ([], None)
-        for n, (s, new) in enumerate(got):
-            bank.replace(ci, objs if not n else [], new, styles[s].pal)
-        if not got:
+        if got:
+            bank.replace(ci, objs, [(styles[s].pal, new) for s, new in got])
+        else:
             for c, ks in bank.twins(ci, objs):
                 bank.cells[c] = [q for k, q in enumerate(bank.cells[c]) if k not in ks]
             bank.dirty = True
         return used
     x, y, w, h = rect(o["box"])
     inside = {k: v for k, v in px.items() if x <= k[0] < x + w and y <= k[1] < y + h}
+    if not bg and len(inside) == w * h:  # a solid plate: its commonest colour is the paper
+        bg = [Counter(v for _, v in inside.values()).most_common(1)[0][0]]
     back = bg[0] if bg else None
     style = styles_from(inside, {**o, **{k: o[k] for k in ("like", "alt") if k in o}}, bg)
     keep = set(numbers(o["keep"])) if "keep" in o else set()
@@ -580,10 +590,10 @@ def label(bank, ci, text, o):
 def screen_label(s, text, o):
     x, y, w, h = rect(o["box"])
     px = {(i, j): s.get(i, j) for j in range(y, y + h) for i in range(x, x + w)}
-    bg = numbers(o["bg"]) if "bg" in o else []
+    bg = numbers(o["bg"]) if "bg" in o else [Counter(v for _, v in px.values()).most_common(1)[0][0]]
     style = styles_from(px, o, bg)
     keep = set(numbers(o["keep"])) if "keep" in o else set()
-    back = bg[0] if bg else 0
+    back = bg[0]
     for (i, j), v in px.items():
         if v[1] not in keep:
             s.set(i, j, back)

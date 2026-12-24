@@ -254,7 +254,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9",
    "box": "bubble",
    "jp": "よし！",
-   "en": "Good!"
+   "en": "Yes!"
   },
   {
    "id": "talk_n_0_1:458c",
@@ -846,7 +846,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "よし！[n]やったな！",
-   "en": "Good! We did it!"
+   "en": "Yes! We did it!"
   },
   {
    "id": "talk_n_0_1:b094",
@@ -934,7 +934,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "ああ。[n]危なっかしい。",
-   "en": "Yes. Dangerous[n]thing."
+   "en": "My, yes. Nasty,[n]dangerous stuff."
   },
   {
    "id": "talk_n_0_1:be9c",
@@ -950,7 +950,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "直接向かっても[n]当たらない[n]ようだね。",
-   "en": "Seems going[n]straight at it[n]won't land a hit."
+   "en": "Seems going[n]straight at him[n]won't land a hit."
   },
   {
    "id": "talk_n_0_1:c0a4",
@@ -982,7 +982,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "…。[n]カッコいい[n]じゃん。",
-   "en": "... Well, aren't[n]you cool."
+   "en": "...Lookin' pretty[n]cool there."
   },
   {
    "id": "talk_n_0_1:c4fc",
@@ -1238,7 +1238,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "よし！[n]何とか近づけた[n]ぜ！",
-   "en": "Good! Managed[n]to get in close!"
+   "en": "Yes! Managed[n]to get in close!"
   },
   {
    "id": "talk_n_0_1:ebd0",
@@ -1446,7 +1446,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "すぐ近くにいる[n]じゃないのさぁ。",
-   "en": "Why, it's right[n]there close by."
+   "en": "Why, it's right[n]there beside you."
   },
   {
    "id": "talk_n_0_1:10848",
@@ -2510,7 +2510,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "餓鬼が！！[n]調子に乗るなよ！",
-   "en": "Brat!! Do not get cocky!"
+   "en": "Brat!! Don't get cocky!"
   },
   {
    "id": "talk_n_0_1:1b36c",
@@ -2654,7 +2654,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "白い三つ子の１人が[n]誰かに「まだか！」とか[n]しゃべってたんだ。[n]",
-   "en": "One of those white triplets was talkin' to[n]somebody. Like, \"Aren't you done yet!?\""
+   "en": "One of those white triplets was talkin'[n]to somebody. Like, \"Is it time yet!?\""
   },
   {
    "id": "talk_n_0_1:1c3bc",
@@ -3246,7 +3246,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "いや、それもあるかも[n]しれないが…",
-   "en": "No. That might be part of it, but..."
+   "en": "Well... could be part of it, but..."
   },
   {
    "id": "talk_n_0_1:208e4",
@@ -3982,7 +3982,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "テキトーな事[n]言ってんじゃねぇ！！",
-   "en": "Don't you spout that crap!!"
+   "en": "Quit spoutin' crap!!"
   },
   {
    "id": "talk_n_0_1:263d0",
@@ -3990,7 +3990,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "じゃあな。[n]君には…少し期待している。",
-   "en": "See ya. I'm expecting a[n]little something... from you."
+   "en": "See ya. As for you... I've got[n]some hopes for you, y'know."
   },
   {
    "id": "talk_n_0_1:264b4",
@@ -4134,7 +4134,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "（あんまり…[n]　名前呼ぶなよ。）",
-   "en": "(Don't call my name... so much.)"
+   "en": "(Quit calling my name... over and over.)"
   },
   {
    "id": "talk_n_0_1:27234",
@@ -4182,7 +4182,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "志々尾くんだっけ？[n]語ってあげたら？[n]彼のこと。[n]",
-   "en": "Shishio-kun, was it? Why[n]don't you tell me about him?"
+   "en": "Shishio-kun, was it? Why don't[n]you say a few words for him?"
   },
   {
    "id": "talk_n_0_1:27c54",
@@ -4646,7 +4646,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "もう本当に…",
-   "en": "That, I really..."
+   "en": "That's the one thing I just..."
   },
   {
    "id": "talk_n_0_1:2a800",
@@ -4654,7 +4654,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "本当に嫌なんだ。",
-   "en": "I really can't stand."
+   "en": "I just can't take."
   },
   {
    "id": "talk_n_0_1:2a8e4",
@@ -4950,7 +4950,7 @@
    "in": "0_1 1_1 2_1",
    "box": "story",
    "jp": "なんだとー？！",
-   "en": "What was that!?"
+   "en": "What'd you say!?"
   },
   {
    "id": "talk_n_0_1:2dcd8",
@@ -5166,7 +5166,7 @@
    "in": "0_1 1_1 2_1",
    "box": "story",
    "jp": "重要な情報だから[n]見つけたらちゃんと[n]すぐに取るんだぜ。[n]",
-   "en": "It's important info, so when you find[n]one, be sure to grab it right away."
+   "en": "It's important info, so when you spot[n]one, don't go leavin' it lyin' there, yeah?"
   },
   {
    "id": "talk_n_0_1:2fb34",

@@ -54,7 +54,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "俺も詳しくは[n]聞かされてないが…[n]敵の規模が大きくなった。[n]",
-   "en": "Wasn't told much myself...[n]The enemy's gotten bigger."
+   "en": "Wasn't told much myself...[n]There's more of the enemy now."
   },
   {
    "id": "talk_n_0_4:2d62c",
@@ -150,7 +150,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "黙りな。",
-   "en": "Be quiet."
+   "en": "Shut it."
   },
   {
    "id": "talk_n_0_4:2df1c",
@@ -190,7 +190,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "あたしは雪村…",
-   "en": "I'm Yukimura..."
+   "en": "I'm Tokine Yukimu..."
   },
   {
    "id": "talk_n_0_4:2e32c",
@@ -222,7 +222,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "あいつは大物を狙って[n]３階からグラウンドの地下に[n]向かってるみたいだね…[n]",
-   "en": "Looks like he's after something[n]big, heading from the third floor[n]to underneath the sports field..."
+   "en": "Looks like he's after something[n]big, heading from the 3rd floor[n]to underneath the sports field..."
   },
   {
    "id": "talk_n_0_4:2ec68",
@@ -254,7 +254,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "高等部の４階から[n]屋上に向かってるな。",
-   "en": "He's headin' from the high school's[n]fourth floor up to the roof."
+   "en": "He's headin' from the high[n]school's 4th floor up to the roof."
   },
   {
    "id": "talk_n_0_4:2f0d0",

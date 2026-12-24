@@ -1,0 +1,93 @@
+- [x] `event:5e68` - これは…挑発だよな？ - "This is... picking a fight with me, right?" is ungrammatical, and it weakens the set-up for "...Bring it on." - suggested: `(This is... a challenge, isn't it?)`
+- [x] `event:2c60` - いいかげん自覚持てよ - echoes Shigemori's 自覚が足らん (`event:204c`), but "understood your position" loses the link and sounds like a remark about rank. - suggested: `It's about time you realized what being the heir means.`
+- [x] `event:1520` - とらえた！ - Madarao has only picked up the trail. "Got it!" can read as already caught, which clashes with "Don't you let it get away!" - suggested: `! Picked up the scent!`
+- [x] `event:39c8` - 俺はそれほど…頭が固い訳じゃないさ - the pause after "quite" is stilted for smooth, amused Masamori. - suggested: `What's with that face? I'm not... as hard-headed as all that, you know.`
+- [x] `talk_n_0_1:bf84` - going straight at Raizo won't connect - Yoshimori has just said "He's fast...!" (`be9c`), and Atora calls Raizo "he" in the boss scenes, but Madarao says "it". - Suggested: "Seems going straight at him won't land a hit."
+- [x] `talk_n_0_1:10718` - すぐ近くにいるじゃないのさぁ - "right there close by" is clumsy to say aloud. - Suggested: "Why, it's right there beside you."
+- [x] `talk_n_0_1:bcfc` - ああ。危なっかしい。 - "Yes. Dangerous thing." is clipped and loses Madarao's drawl. - Suggested: "My, yes. Nasty, dangerous stuff."
+- [x] `talk_n_0_1:4440`, `afac`, `eae8`, `talk_n_0_9:7abc` - よし！ - "Good!" is stiff for a hot-headed 14-year-old. - Suggested: "Yes!", as in "Yes! We did it!" and "Yes! Managed to get in close!"
+- [x] `talk_n_0_1:1b288` - 調子に乗るなよ！ - "Do not get cocky!" is stiff for a hissed threat - `Brat!! Don't get cocky!`
+- [x] `talk_n_0_1:20838` - いや、それもあるかもしれないが… - A flat "No." followed by "That might be part of it" contradicts itself, and it's wordy for Gen - `Well... could be part of it, but...`
+- [x] `talk_n_0_1:26324` - テキトーな事言ってんじゃねぇ！！ - "Don't you spout that crap!!" is awkward to say aloud - `Quit spoutin' crap!!`
+- [x] `talk_n_0_1:27ba8` - 語ってあげたら？彼のこと。 - The taunt is "say something in his memory". "Tell me about him" is softer - `Shishio-kun, was it? Why don't you say a few words for him?`
+- [x] `talk_n_0_1:2a754` + `2a800` - もう本当に… / 本当に嫌なんだ。 - "I really can't stand." is a fragment alone in its box, at his most sincere moment - `That's the one thing I just...` / `I just can't take.`
+- [x] `talk_n_0_1:2dbf4` - なんだとー？！ - "What was that!?" can read as him hearing a noise, not taking offence at "Mr. Impatient". - "What'd you say!?"
+- [x] `talk_n_0_1:2fa88` - ちゃんとすぐに取るんだぜ - Hakubi goes neutral, like a manual. - "It's important info, so when you spot one, don't go leavin' it lyin' there, yeah?"
+- [x] `talk_n_0_2:2e390` - 本体がどこかにいるのか - "the real one" suggests the larvae are fakes; he means the parent. - "So the big one's around here somewhere! Madarao! We're gonna search every inch!"
+- [x] `talk_n_0_3:2e3c8` - ここも…私の出番じゃない？ - 出番 was "my turn" in Yoshimori's stage 1 line (`talk_n_0_1:30dc4`); "another job for me" loses the echo. - "Isn't this... my turn again?"
+- [x] `talk_n_0_4:2d548` - 敵の規模が大きくなった - "The enemy's gotten bigger" can read as body size; he means the scale of the force. - "Wasn't told much myself... There's more of the enemy now."
+- [x] `talk_n_0_4:2e23c` - あたしは雪村… - She is cut off mid-introduction. With Western name order, "I'm Yukimura..." sounds like a finished surname. - "I'm Tokine Yukimu..."
+- [x] Floor numbers - Story boxes use "2nd/4th floor" in stage 1 (`2f6dc`, `2ff98`, `30884`) but "first/third/fourth floor" in stages 3 and 4 (`talk_n_0_3:2d580`, `2d6d8`, `2e118`; `talk_n_0_4:2ea78`, `2eea4`). - Pick one style; numerals also fit the bubbles.
+- [x] `talk_n_0_8:2d40c` - 余計なことは考えるな - "where it needn't" is stilted for a spoken order and softens Masamori's pre-battle speech - `Yoshimori, clear your head. Nothing else matters now.`
+- [x] `talk_n_0_8:2d564` - 俺たちを敵に回したこと、後悔させてやるぞ - "turning us into their enemies" is clumsy on the speech's closing shout - `Let's make them regret ever making enemies of us!!`
+- [x] `talk_n_0_8:2d7bc` - 火黒か！？ - "Is it" slows the outburst; this is his first reaction to the name since Gen's death - `Kaguro!?`
+- [x] `talk_n_0_9:276dc` - こっちに来いよ - Yoshimori quotes this back at `2786c` as "Come over here", but Kaguro says "Come on over here"; the quote should match - `I'll lend you a hand. Come over here.`
+- [x] `talk_n_0_6:2e3e8` - さっそく校舎の入り口が閉まってるぜ - Hakubi goes neutral, 〜ぜ is lost - `Hmm. School entrance is shut already. She ain't wasting time.`
+- [x] `talk_n_2_1:528c` - 来るか！？ - "hm!?" is odd on a shout. - "So, here it comes!?"
+- [x] `talk_n_2_1:75d4` - 読めた！ - "I've read it!" sounds like reading a book. - "I see it now! There's a pattern to its moves."
+- [x] `talk_n_2_1:a654` - だが大丈夫だ…次は無い。 - After "I was a little careless", "There won't be a next time" can sound like a threat; he means he won't slip again. - "But it's all right... It won't happen again."
+- [x] `talk_n_2_1:10b10` to `11b40` (8 lines) - 上、か etc. - "Above... hm." is stilted eight times over. - "Above, hm?", "Upper right, hm?" and so on, matching "A sandwich, hm?".
+- [x] `arm9:20378e8` - Keep Gen bouncing off kekkai so he never hits the ground - "so that Gen, who flies at them, bounces and never falls" is a clumsy opening for a rules screen - "Gen flies at your kekkai. Keep him bouncing so he never falls to the ground." (rest unchanged)
+- [x] `arm9:20c32e4` - しきがみでやっつけろ - "Fight" is weaker than やっつけろ (beat) and than "Exorcise" on the rules screen - "Beat G with a shikigami!"
+- [x] `arm9:20c3398` - Two players compete for the fastest time to beat every boss - `docs/re/text.md` calls this the co-op boss rush, so "together" is right. But it can read as "all bosses at once" - "Team up and beat all bosses fast!" (same length, 33 characters)
+- [x] `epilogue:2fb4` - 協力・監修 - 監修 (supervision) is dropped - "-- Cooperation / Supervision --"
+- [x] `epilogue:2fc4` - 週刊少年サンデー編集部 - "Editorial" alone reads cut off - "Weekly Shonen Sunday Editors"
+- [x] Checked, no change needed:
+- [x] `epilogue:3004` has empty English. The Japanese side is already "Produced by", and `tools/insert.py` skips empty entries, so the original should stay.
+- [x] "Done" and "questions" in `arm9:20378dc` match the labels planned for that mini-game's graphics.
+- [x] Mini-game names match `glossary.md`.
+- [x] Outside this chapter: `docs/re/graphics-text.tsv` still lists "Kekkai Lifting" and "Kekkai Training: Revised" for the mini-game buttons and titles. The glossary and these texts say "Kekkai Juggling" and "Kekkai Training Plus". Use the glossary names when those graphics are redrawn.
+- [x] `talk_n_1_1:b460` - チームプレイね！ - "So it's team play!" is stiff, and Yoshimori's version is "Teamwork, huh!" - "Teamwork, is it!"
+- [x] `talk_n_1_1:1392c` - すぐに顔だけ攻撃だぜ！ - Loses Hakubi's drawl; nearly the same line in `talk_n_0_4:32410` keeps it. - "Honey! Quick, go for the face and nothin' else!"
+- [x] `event:d254` - いいのがまとめて来てくれた。 - Mino's pleasure at finding prey is muted. - "How nice. Some good ones, all at once."
+- [x] `talk_n_1_9:9ad4`, `9ca4`, `9d8c`, `9e74` - 俺の絶界なら… - Tagged Kurohime, but these are Masamori's words (identical lines in `talk_n_2_1` are tagged Masamori). The English is right, and all four are marked unused. No text change.
+- [x] `talk_n_1_9:7404`, `7524`, `768c`, `78dc`, `7d44`, `7e2c`-`8854` (the Tokine-tagged ones) - Rough male speech (～ぜ, ～ねぇ) under Tokine's name. It is in the Japanese data and unused. No text change.
+- [ ] `event:b14` - "If I spot it first, I'll be the one to finish it again" - "finishing it off again" sounds like the same ayakashi dies twice; the taunt is about her winning again. - "If we find it first, I'll just end up getting the kill again."
+- [ ] `event:2ff4` - "I fight so I never let Tokine be hurt again" - 傷つけない carries his guilt over the time he failed her; "never gets hurt" makes it passive. - "I fight so I'll never let Tokine get hurt again. That's all the reason I need!!"
+- [ ] `event:8288` - "Are your injuries OK?" - stiff for Yoshimori. - "How're those wounds? You okay?"
+- [ ] `event:c390` - "...All right. Fine." - Byaku outranks Gagin and is giving in; "Understood" sounds like taking an order. - "...I see. Very well."
+- [ ] `event:c6c8` - "Connecting the path may take time" - "take up some time" is clumsy for precise Tokiko. - "Connecting a path may take some time."
+- [ ] `event:c820` - "This place is best! What remains..." - "the best place!" is a little chirpy for dignified, cold Tokiko. It must still complete the sentence from `event:c774`. - "there is no better place than this! All that remains..."
+- [ ] `talk_n_0_1:14ba0` - "Don't you talk as if the likes of you understood him!" - The contempt in お前なんかが is lost, at Yoshimori's angriest point. The suggestion also sets up Kaguro's reply "Oh, I get him." (`14d54`) more directly. - Suggested: "Don't you dare talk like a guy like you could ever get him!"
+- [ ] `talk_n_0_1:152a8` - "couldn't throw away a single thing" - This echoes 切り捨てて in `150d8` ("Cut away the world"), but the English switches verbs, so the callback fades. - Suggested: "He was this close to being free, and he couldn't cut away a single thing."
+- [ ] `talk_n_0_1:14100` - "Yes! It fell!" (落ちてきた) - "Here it comes!" can read as a warning of an attack. This is the payoff of Gen's "Then I'll knock it down" (`13f8c`). - Suggested: "All riiight! He knocked it down!"
+- [ ] `talk_n_0_1:1748` - "$d seconds left!" - "Seconds left: $d!" sounds like a screen readout, not Madarao, next to "$d left to go!" (`1994`). If the wording is there to avoid "1 seconds", keep it. - Suggested: "Only $d seconds to go!"
+- [ ] `talk_n_0_1:27f40` - 何故俺が、こんな不自由な奴らに負ける？ - "people as unfree as these" is stiff for Kaguro's lazy voice, in his last speech - `Why? Why would I lose to people this tied down?`
+- [ ] `talk_n_0_1:28348` - この体が今より無駄に熱を持ってたあの頃、 - "this feeling... / Back when... / ...it's like" doesn't parse across the three boxes; the time clause belongs to what he was surest of - `From back when this body held so much more useless heat than it does now...`
+- [ ] `talk_n_0_1:283f4` - 一番確かだと思っていたものに似ている。刀で人を斬る刹那の感覚… - same sentence, needs to close the thought clearly - `...it's like the one thing I was sure of. That split second when my sword cut someone down...`
+- [ ] `talk_n_0_2:2db18` - そんなにすごい奴が来たのか - Echoes Madarao's すごいの (2da34), which sets up the stench punchline. "incredible" -> "strong" loses the echo. - Suggested: `Is it really that incredible!?`
+- [ ] `talk_n_0_1:3167c` - パワー以外じゃ、ハニーも負けてないぜ - "But when it comes to anything but" repeats "but" and trips the reader. Hakubi's awkward rescue should read fast. - Suggested: `B-But take away raw power, and Honey's every bit as good.`
+- [ ] `talk_n_0_1:2f9dc` - そうなのか。 - "Oh, is that how it works?" is a bit polite for Yoshimori. - Suggested: `Huh. So that's how it works.`
+- [ ] `talk_n_0_4:2e000` - 力を使う時と場所は選びなさい - Literal and slack for Tokine's scolding, right after "Shut it." - Suggested: `If you're with the Shadow Organization, pick a better time and place to use your power.`
+- [ ] `talk_n_0_4:310dc` - 奴の目の前で倒してやりな - "go and beat it" can be misread as "go away". - Suggested: `I'll sniff out the ayakashi first, so you go and take it down right before his eyes.`
+- [ ] `talk_n_0_6:2e3e8` - さっそく校舎の入り口が閉まってるぜ - "She ain't wasting time" already blames Atora, so Gen's deduction in the next line ("That woman's doing...") loses its point. Suggest: `Hmm. That was quick. School entrance is shut already.`
+- [ ] `talk_n_0_9:23a18` - 行っちまった… - after the comic scream-and-run, "She's gone..." can read as vanished or dead, which flattens the gag. Suggest: `She ran off...`
+- [ ] `talk_n_0_9:24688` - あなたたちの力って本来 - the plural is lost. The Princess means the power of kekkaishi in general, not only Yoshimori's. Suggest: `The power you people have was meant for things so much more amusing than breaking...`
+- [ ] `talk_n_0_9:25f80` - つもりになってるだけで - "thought you knew him, y'know?" jingles, and "him" comes before Shishio is named in the next line. Suggest: `I mean, c'mon, you've just been kidding yourself.`
+- [ ] `talk_n_0_9:25790` - 自ら黒芒楼につかまりおって - "Letting Kokuboro capture him of his own accord" is tangled for a thundering shout. Suggest: `That blasted NUMBSKULL!! Getting himself captured by Kokuboro on purpose!`
+- [ ] `talk_n_0_5:2e870` - 俺は見学させてもらうんで - "y'know?" is a tacked-on tic here, since he isn't asking for agreement. Suggest: `Well, I'll just sit back and watch, thanks.`
+- [ ] `talk_n_0_5:2fb8c` - 仕方ないわ - "It can't be helped" is stock translationese for a 16-year-old. Suggest: `We've got no choice. Let's go back to the high school first, then head for the sports field.`
+- [ ] `talk_n_0_8:2d40c` - 余計なことは考えるな - "Nothing else matters now" is added, and is more dramatic than Masamori's cool order. Suggest: `Yoshimori, don't think about anything you don't need to.`
+- [ ] `talk_n_2_1:ee00` - 使いどころには注意しないとな - Follows "It can't be used at just any time", so the point is timing. "Where" breaks the link, and the Yoshimori version (`talk_n_0_1`) has "when you use it". - I'd better be careful when I use it.
+- [ ] `talk_n_2_1:d2d8` - どうにかしないと、やられちまう！ - "It'll have me" is hard to parse in a quick bubble. - Tch! There's no end to this. If I don't do something, I'm finished!
+- [ ] `talk_n_2_1:cbe8` - うわぁ高けぇ～！ - "Quite a height, isn't it!" loses the startled うわぁ. Calm wording fits Masamori, but a small reaction should stay. - Whoa... That's quite a height!
+- [ ] `talk_n_2_1:9fac` - この二体はどちらも攻撃後のスキがねらい目だな - "With both of these two" is clumsy. - Both of these two leave an opening after they attack. That's the time to strike.
+- [ ] `talk_n_2_1:a1fc` - …まだ甘いな - "Still too soft" after a remark on openings reads as softness, not sloppy fighting. - A big opening after each attack, same as before, hm? ...Still sloppy.
+- [ ] `talk_n_2_1:b7ec` - 息をもつかせぬ攻撃だな - "Don't leave time to breathe" is stiff. - His attacks leave no time to breathe. His defense is solid, too.
+- [ ] `talk_n_2_1:528c` - 来るか！？ - "So, here it comes!?" is an odd question. - Here it comes, hm!?
+- [ ] **Rough lines (`c2a8`-`d6f8`):** the Japanese is in Yoshimori's rough style (ちくしょう, ～ねぇぞ, ～ぜ) under Masamori's label. The English keeps Masamori's calm voice, which is right.
+- [ ] **`90c4`:** labelled Yoshimori, but it sits inside Masamori's boss scene. The English works for either speaker.
+- [ ] **`69dc`, `6ac4`:** Kurohime speaks here, though the synopsis calls her silent. The Japanese has the same lines, so this is not a translation error.
+- [ ] `arm9:20c32e4` - G(きゃつ)をしきがみでやっつけろ - drops the coy きゃつ aside. The help screen (`arm9:20378e0`) keeps it as "you know, THAT bug", so the joke survives in the mini-game, but a Download Play guest only sees a bare "G". - "Tornado of Passion / Beat G (THAT bug) with a shikigami!" (only if the lobby line has room; width not checked)
+- [ ] **Title and mini-game names:** identical in every entry and match `glossary.md`.
+- [ ] **Gen:** "Gen" in the help and "Gen Shishio" in the lobby follow the Japanese. Neither hints at chapter 7.
+- [ ] **Kaguro:** not mentioned; the cast list gives away no late reveal.
+- [ ] **Cast names:** match the glossary, given name first.
+- [ ] **`epilogue:3004`:** English is empty, but the original is already "Produced by". `docs/polish.md` says the insert tool skips empty entries, so it should show unchanged.
+- [ ] `talk_n_1_1:b460` - チームプレイね！, about the enemies (Hakubi answers "both of 'em") - "Teamwork, is it!" is stiff and could mean Tokine's own side - `So they work as a team!`
+- [ ] `talk_n_1_1:b9e8` - 大丈夫か！？ハニー！ - "You okay!? Honey!" is choppy; the same call at 79fc runs smoothly - `You okay, Honey!?`
+- [ ] `talk_n_1_9:82cc` - 気をつけな！ - "Do be careful!" is prim beside this speaker's "Get it together!" and "you hear!?" - `No, it didn't flee. It'll attack from a distance! Watch yourself!`
+- [ ] `talk_n_1_9:8cf4` - 斜めジャンプだからねぇ - "dear" is used only here; the other ～からねぇ lines use "you know" / "see?" - `Up on the +Control Pad is jump. Press up at an angle to jump at an angle, see?`
+- [ ] `talk_n_1_9:9fdc` - こいつは…倒せないな - "this one", then "he/him" for the same enemy at a294 and a464 - `Just putting up kekkai the normal way won't beat this guy.`
+- [ ] `talk_n_1_9:9ad4, 9ca4, 9d8c, 9e74` - 俺の絶界なら… etc. - labelled Kurohime, but by content they are Masamori's lines (his Zekkai, answering her silent "…"). The mislabel comes from the Japanese data, and the English already reads as Masamori. No text change.
+- [ ] `talk_n_1_9:7404-8854` (Tokine label) - おい！/ ちくしょう！/ ～ぜ - rough male speech, apparently copied from Yoshimori's lines. The English follows the Japanese and stays coherent. No text change.

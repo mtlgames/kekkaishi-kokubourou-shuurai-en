@@ -5,7 +5,7 @@
    "group": "help1",
    "box": "help",
    "jp": "結界に向かって飛ぶ限を地上に落と[n]さないように上手く結界を作って飛[n]ばし続けるゲームです。３回失敗す[n]ると終了です。一度に作れる結界数[n]には限界があり、開始時のキャラク[n]タによって異なります。ゲーム中ア[n]イテムが出現しタッチすることで獲[n]得できます。限は、一定反射毎にス[n]ピードが速くなります。[n]",
-   "en": "Put up kekkai so that Gen, who flies at[n]them, bounces and never falls to the[n]ground. Three misses end the game.[n]How many kekkai you can have at[n]once is limited and depends on your[n]character. Touch items to collect them.[n]Gen speeds up after every few bounces."
+   "en": "Gen flies at your kekkai. Keep him[n]bouncing so he never falls to the[n]ground. Three misses end the game.[n]How many kekkai you can have at[n]once is limited and depends on your[n]character. Touch items to collect them.[n]Gen speeds up after every few bounces."
   },
   {
    "id": "arm9:20378e4",
@@ -54,7 +54,7 @@
    "group": "lobby",
    "box": "lobby_text",
    "jp": "じょうねつのトルネード[n]G（きゃつ）をしきがみでやっつけろ！",
-   "en": "Tornado of Passion[n]Fight G with a shikigami!"
+   "en": "Tornado of Passion[n]Beat G with a shikigami!"
   },
   {
    "id": "arm9:20c331c",
@@ -96,7 +96,7 @@
    "group": "lobby",
    "box": "lobby_text",
    "jp": "ふたりですべてのボスをたおすまでのじかんをきそえ！",
-   "en": "Race to beat all bosses together!"
+   "en": "Team up and beat all bosses fast!"
   }
  ]
 }

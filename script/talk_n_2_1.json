@@ -190,7 +190,7 @@
    "in": "2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "来るか！？",
-   "en": "Here it[n]comes, hm!?"
+   "en": "So, here[n]it comes!?"
   },
   {
    "id": "talk_n_2_1:54dc",
@@ -342,7 +342,7 @@
    "in": "2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "読めた！[n]行動に決まりが[n]ある。",
-   "en": "I've read it![n]There's a pattern[n]to its moves."
+   "en": "I see it now![n]There's a pattern[n]to its moves."
   },
   {
    "id": "talk_n_2_1:77a4",
@@ -478,7 +478,7 @@
    "in": "2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "攻撃がかなり[n]はげしいな…",
-   "en": "Man, that's one[n]fierce attack..."
+   "en": "That's quite a[n]fierce attack..."
   },
   {
    "id": "talk_n_2_1:9294",
@@ -590,7 +590,7 @@
    "in": "2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "だが大丈夫だ…[n]次は無い。",
-   "en": "But it's all right...[n]There won't[n]be a next time."
+   "en": "But it's all[n]right... It won't[n]happen again."
   },
   {
    "id": "talk_n_2_1:a82c",
@@ -774,7 +774,7 @@
    "in": "2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "ちくしょう！[n]片っ端から滅し[n]てやるぜ！[n]力勝負なら負け[n]ねぇぞ！！[n]",
-   "en": "Damn it! I'll use[n]Metsu on each[n]and every one![n]In a contest[n]of strength,[n]I won't lose!!"
+   "en": "Tch! I'll destroy[n]every last one.[n]In a contest[n]of strength,[n]I don't lose!"
   },
   {
    "id": "talk_n_2_1:c780",
@@ -790,7 +790,7 @@
    "in": "2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "うわぁ[n]高けぇ～！",
-   "en": "Whoa, this is hiiigh!"
+   "en": "Quite a[n]height, isn't it!"
   },
   {
    "id": "talk_n_2_1:ce38",
@@ -814,7 +814,7 @@
    "in": "2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "くっそお！[n]きりがないぜ。[n]どうにかしない[n]と、やられちま[n]う！[n]",
-   "en": "Damn it! There's[n]no end to this.[n]If I don't do[n]something,[n]it'll get me!"
+   "en": "Tch! There's[n]no end to this.[n]If I don't act,[n]it'll have me."
   },
   {
    "id": "talk_n_2_1:d528",
@@ -1094,7 +1094,7 @@
    "in": "2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "上、か",
-   "en": "Above... hm."
+   "en": "Above, hm?"
   },
   {
    "id": "talk_n_2_1:10d60",
@@ -1102,7 +1102,7 @@
    "in": "2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "下、か",
-   "en": "Below... hm."
+   "en": "Below, hm?"
   },
   {
    "id": "talk_n_2_1:10fb0",
@@ -1110,7 +1110,7 @@
    "in": "2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "右、か",
-   "en": "To the right... hm."
+   "en": "To the right, hm?"
   },
   {
    "id": "talk_n_2_1:11200",
@@ -1118,7 +1118,7 @@
    "in": "2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "左、か",
-   "en": "To the left... hm."
+   "en": "To the left, hm?"
   },
   {
    "id": "talk_n_2_1:11450",
@@ -1126,7 +1126,7 @@
    "in": "2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "右上、か",
-   "en": "Upper right... hm."
+   "en": "Upper right, hm?"
   },
   {
    "id": "talk_n_2_1:116a0",
@@ -1134,7 +1134,7 @@
    "in": "2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "左上、か",
-   "en": "Upper left... hm."
+   "en": "Upper left, hm?"
   },
   {
    "id": "talk_n_2_1:118f0",
@@ -1142,7 +1142,7 @@
    "in": "2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "右下、か",
-   "en": "Lower right... hm."
+   "en": "Lower right, hm?"
   },
   {
    "id": "talk_n_2_1:11b40",
@@ -1150,7 +1150,7 @@
    "in": "2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "左下、か",
-   "en": "Lower left... hm."
+   "en": "Lower left, hm?"
   },
   {
    "id": "talk_n_2_1:11ca8",

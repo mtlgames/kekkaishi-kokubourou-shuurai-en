@@ -46,7 +46,7 @@
    "in": "0_3 1_3 2_3",
    "box": "story",
    "jp": "四階への扉が封鎖されてたぜ。",
-   "en": "The door to the fourth[n]floor's been sealed off."
+   "en": "The door to the 4th[n]floor's been sealed off."
   },
   {
    "id": "talk_n_0_3:2d62c",
@@ -62,7 +62,7 @@
    "in": "0_3 1_3 2_3",
    "box": "story",
    "jp": "まずは１階から裏庭に行くか…",
-   "en": "So first we go from the first[n]floor to the back courtyard..."
+   "en": "So first we go from the 1st[n]floor to the back courtyard..."
   },
   {
    "id": "talk_n_0_3:2d980",
@@ -134,7 +134,7 @@
    "in": "0_3 1_3 2_3",
    "box": "story",
    "jp": "何か…[n]４階に来たときに通ったドアが[n]怪しい気がする。[n]",
-   "en": "Y'know... that door we came[n]through to get to the fourth[n]floor seems kinda fishy to me."
+   "en": "Y'know... that door we came[n]through to get to the 4th[n]floor seems kinda fishy to me."
   },
   {
    "id": "talk_n_0_3:2e270",
@@ -158,7 +158,7 @@
    "in": "0_3 1_3 2_3",
    "box": "story",
    "jp": "ここも…[n]私の出番じゃない？",
-   "en": "Isn't this... another job for me?"
+   "en": "Isn't this... my turn again?"
   },
   {
    "id": "talk_n_0_3:2e474",
