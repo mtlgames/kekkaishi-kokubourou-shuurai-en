@@ -548,6 +548,21 @@ def styles_from(px, o, bg=()):
     return out
 
 
+def cut_shapes(px, boxes, paper):
+    """The pixels inside the boxes [(x, y, w, h)] that belong to a shape of one colour reaching outside them: a plate's frame, not
+    its lettering. px {(x, y): (palette, index)}; paper: indices that don't count."""
+    inside = {p for p in px if any(x <= p[0] < x + w and y <= p[1] < y + h for x, y, w, h in boxes)}
+    todo = [p for p in px if p not in inside and px[p][1] not in paper]
+    cut = set()
+    while todo:
+        x, y = p = todo.pop()
+        for q in ((x + i, y + j) for i in (-1, 0, 1) for j in (-1, 0, 1)):  # slanted edges touch only at the corners
+            if q in inside and q not in cut and px[q][1] == px[p][1]:
+                cut.add(q)
+                todo.append(q)
+    return cut
+
+
 def label(bank, ci, text, o):
     """A row of kind `paint` (in place) or `new` (new objects)."""
     objs = numbers(o["objs"]) if "objs" in o else list(range(len(bank.cells[ci])))
@@ -580,9 +595,12 @@ def label(bank, ci, text, o):
     back = bg[0] if bg else None
     style = styles_from(inside, {**o, **{k: o[k] for k in ("like", "alt") if k in o}}, bg)
     keep = set(numbers(o["keep"])) if "keep" in o else set()
-    new = {k: back for k, v in inside.items() if v[1] not in keep}
+    rim = cut_shapes(px, [(x, y, w, h)], {back}) if "frame" in o else set()
+    new = {k: back for k, v in inside.items() if v[1] not in keep and k not in rim} if o.get("clear") != "0" else {}
     got, used = fit(text, o, style, x, y, w, h) if text else ([], None)
     for _, p in got:
+        if rim & p.keys():
+            raise ValueError("%r is painted over the plate's frame" % text)
         new.update(p)
     bank.put(ci, new, objs)
     return used

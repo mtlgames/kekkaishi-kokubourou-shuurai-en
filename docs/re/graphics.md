@@ -31,7 +31,7 @@ draft for the graphics phase, not a glossary ruling. Coverage of the sweep:
 
 - Stage signs live in shared map tiles: check with the NSCR which other places use a tile before drawing over it. Posters and
   notices in `bg/map_n01a` and `map_n02a` are unreadable texture and stay as they are.
-- `bg/map_n03c/02` is the same picture as `bg/map_n03a/02`: edit both.
+- `bg/map_n03c/02` is the same picture as `bg/map_n03a/02`, but no string in the ARM9, overlays or scripts names it: only `map_n03a` is edited.
 - The boss names in `bossdemo/obj_name.NCER` are animated cells that fade or slide one kanji at a time, so an English name needs new cells.
 - **Download Play**: the art inside `mb/kds_mg1-4.srl` is byte-identical to files in the main ROM except three backgrounds without
   text that differ only in their padding (verified by hash). One redraw could serve both, but those ROMs are signed: see [files.md](files.md) before editing one.

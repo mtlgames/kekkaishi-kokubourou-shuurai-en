@@ -17,17 +17,17 @@ ui/ui_mi02/ui20_obj_dn	15	Waiting for players|to join	objs=3-10 new=1 box=0,0,14
 ui/ui_mi02/ui20_obj_dn	19	Transferring data	objs=0-4 new=1 box=0,0,161,16 align=r size=13 fill=1 ring=11
 ui/ui_mi02/ui20_obj_dn	23	Completed.	new=1 box=0,0,96,16 size=13 fill=1 ring=11
 ui/ui_mi02/ui20_obj_dn	37	Backup error	new=1 box=0,0,136,16 size=13 fill=1 ring=11
-ui/ui_mi02/ui20_obj_dn	28	Distribute the Game!	box=12,9,136,18 bg=4 fill=15 ring=0 size=15
-ui/ui_mi02/ui20_obj_dn	29	Distribute the Game!	box=12,5,136,18 bg=4 fill=14 ring=0 size=15
-ui/ui_mi02/ui20_obj_dn	30	Distribute the Game!	box=12,5,136,18 bg=3 fill=11 ring=0 size=15
+ui/ui_mi02/ui20_obj_dn	28	Distribute the Game!	box=12,9,136,20 bg=4 fill=15 ring=0 size=15 frame=1
+ui/ui_mi02/ui20_obj_dn	29	Distribute the Game!	box=12,5,136,20 bg=4 fill=14 ring=0 size=15 frame=1
+ui/ui_mi02/ui20_obj_dn	30	Distribute the Game!	box=12,5,136,20 bg=3 fill=11 ring=0 size=15 frame=1
 ui/ui_mi02/ui20_obj_dn	25	Kekkai Training Plus	new=1 box=-11,0,180,32 font=brush size=17 min=14 fill=11 ring=1
 ui/ui_mi02/ui20_obj_dn	26	Tornado of Passion	new=1 box=-18,0,180,32 font=brush size=17 min=14 fill=11 ring=1
 ui/ui_mi02/ui20_obj_dn	27	Kekkai Juggling	new=1 box=-18,0,180,32 font=brush size=17 min=14 fill=11 ring=1
 ui/ui_mi02/ui20_obj_dn	38	Kekkai Combination	new=1 box=-18,0,180,32 font=brush size=17 min=14 fill=11 ring=1
-ui/ui_mi02/ui20_obj_dn	31	Game Start!	box=10,10,140,28 bg=3 fill=12 ring=0 font=brush size=21
-ui/ui_mi02/ui20_obj_dn	32	Game Start!	box=10,10,140,28 bg=3 fill=12 ring=0 font=brush size=21
-ui/ui_mi02/ui20_obj_dn	33	Game Start!	box=10,10,140,28 bg=3 fill=12 ring=0 font=brush size=21
-ui/ui_mi02/ui20_obj_dn	34	Game Start!	box=10,10,140,28 bg=3 fill=12 ring=0 font=brush size=21
+ui/ui_mi02/ui20_obj_dn	31	Game Start!	box=10,10,140,28 bg=3 fill=12 ring=0 font=brush size=21 frame=1
+ui/ui_mi02/ui20_obj_dn	32	Game Start!	box=10,10,140,28 bg=3 fill=12 ring=0 font=brush size=21 frame=1
+ui/ui_mi02/ui20_obj_dn	33	Game Start!	box=10,10,140,28 bg=3 fill=12 ring=0 font=brush size=21 frame=1
+ui/ui_mi02/ui20_obj_dn	34	Game Start!	box=10,10,140,28 bg=3 fill=12 ring=0 font=brush size=21 frame=1
 ui/ui_mi02/ui20_obj_dn	35	Game Start!	box=10,10,140,28 bg=5 fill=10 ring=0 font=brush size=21
 ui/ui_mi02/ui20_obj_dn	36	Game Start!	box=10,10,140,28 bg=3 fill=10 ring=0 font=brush size=21
 ui/ui_mi02/ui20_obj_dn01	4	Back	objs=0-1
@@ -35,28 +35,28 @@ ui/ui_mi02/ui20_obj_dn01	15	Waiting for players|to join	objs=3-10 new=1 box=0,0,
 ui/ui_mi02/ui20_obj_dn01	19	Transferring data	objs=0-4 new=1 box=0,0,161,16 align=r size=13 fill=1 ring=11
 ui/ui_mi02/ui20_obj_dn01	23	Completed.	new=1 box=0,0,96,16 size=13 fill=1 ring=11
 ui/ui_mi02/ui20_obj_dn01	28	Backup error	new=1 box=0,0,136,16 size=13 fill=1 ring=11
-ui/ui_mi02/ui20_obj_dn01	25	Distribute the Game!	box=12,9,136,18 bg=4 fill=15 ring=0 size=15
-ui/ui_mi02/ui20_obj_dn01	26	Distribute the Game!	box=12,5,136,18 bg=4 fill=14 ring=0 size=15
-ui/ui_mi02/ui20_obj_dn01	27	Distribute the Game!	box=12,5,136,18 bg=3 fill=11 ring=0 size=15
+ui/ui_mi02/ui20_obj_dn01	25	Distribute the Game!	box=12,9,136,20 bg=4 fill=15 ring=0 size=15 frame=1
+ui/ui_mi02/ui20_obj_dn01	26	Distribute the Game!	box=12,5,136,20 bg=4 fill=14 ring=0 size=15 frame=1
+ui/ui_mi02/ui20_obj_dn01	27	Distribute the Game!	box=12,5,136,20 bg=3 fill=11 ring=0 size=15 frame=1
 ui/ui_mi02/ui20_obj_dn02	1	Kekkai Training Plus	new=1 box=-11,0,180,32 font=brush size=17 min=14 fill=11 ring=1
 ui/ui_mi02/ui20_obj_dn02	2	Tornado of Passion	new=1 box=-18,0,180,32 font=brush size=17 min=14 fill=11 ring=1
 ui/ui_mi02/ui20_obj_dn02	3	Kekkai Juggling	new=1 box=-18,0,180,32 font=brush size=17 min=14 fill=11 ring=1
 ui/ui_mi02/ui20_obj_dn02	10	Kekkai Combination	new=1 box=-18,0,180,32 font=brush size=17 min=14 fill=11 ring=1
-ui/ui_mi02/ui20_obj_dn02	4	Game Start!	box=10,10,140,28 bg=3 fill=12 ring=0 font=brush size=21
-ui/ui_mi02/ui20_obj_dn02	5	Game Start!	box=10,10,140,28 bg=3 fill=12 ring=0 font=brush size=21
-ui/ui_mi02/ui20_obj_dn02	6	Game Start!	box=10,10,140,28 bg=3 fill=12 ring=0 font=brush size=21
-ui/ui_mi02/ui20_obj_dn02	7	Game Start!	box=10,10,140,28 bg=3 fill=12 ring=0 font=brush size=21
-ui/ui_mi02/ui20_obj_dn02	8	Game Start!	box=10,10,140,28 bg=5 fill=10 ring=0 font=brush size=21
-ui/ui_mi02/ui20_obj_dn02	9	Game Start!	box=10,10,140,28 bg=3 fill=10 ring=0 font=brush size=21
-ui/ui_mi02/ui20_obj_dn02	11	Select a character	box=18,14,212,22 bg=14 fill=1 ring=0 size=16
+ui/ui_mi02/ui20_obj_dn02	4	Game Start!	box=10,10,140,28 bg=3 fill=12 ring=0 font=brush size=21 frame=1
+ui/ui_mi02/ui20_obj_dn02	5	Game Start!	box=10,10,140,28 bg=3 fill=12 ring=0 font=brush size=21 frame=1
+ui/ui_mi02/ui20_obj_dn02	6	Game Start!	box=10,10,140,28 bg=3 fill=12 ring=0 font=brush size=21 frame=1
+ui/ui_mi02/ui20_obj_dn02	7	Game Start!	box=10,10,140,28 bg=3 fill=12 ring=0 font=brush size=21 frame=1
+ui/ui_mi02/ui20_obj_dn02	8	Game Start!	box=10,10,140,28 bg=5 fill=10 ring=0 font=brush size=21 frame=1
+ui/ui_mi02/ui20_obj_dn02	9	Game Start!	box=10,10,140,28 bg=4 fill=10 ring=0 font=brush size=21 frame=1
+ui/ui_mi02/ui20_obj_dn02	11	Select a character	box=18,14,212,22 bg=14 fill=1 ring=0 size=16 frame=1
 ui/ui_mi02/ui20_obj_dn03	1	Kekkai Training	new=1 box=-42,0,180,32 font=brush size=17 min=14 fill=11 ring=1
 ui/ui_mi02/ui20_obj_dn03	2	Tornado of Passion	new=1 box=-18,0,180,32 font=brush size=17 min=14 fill=11 ring=1
 ui/ui_mi02/ui20_obj_dn03	3	Kekkai Juggling	new=1 box=-18,0,180,32 font=brush size=17 min=14 fill=11 ring=1
-ui/ui_mi02/ui20_obj_dn03	4	Game Start!	box=10,10,140,28 bg=3 fill=12 ring=0 font=brush size=21
-ui/ui_mi02/ui20_obj_dn03	5	Game Start!	box=10,10,140,28 bg=3 fill=12 ring=0 font=brush size=21
-ui/ui_mi02/ui20_obj_dn03	6	Game Start!	box=10,10,140,28 bg=3 fill=12 ring=0 font=brush size=21
-ui/ui_mi02/ui20_obj_dn03	7	Game Start!	box=10,10,140,28 bg=3 fill=12 ring=0 font=brush size=21
-ui/ui_mi02/ui20_obj_dn03	8	Game Start!	box=10,10,140,28 bg=5 fill=10 ring=0 font=brush size=21
-ui/ui_mi02/ui20_obj_dn03	9	Game Start!	box=10,10,140,28 bg=3 fill=10 ring=0 font=brush size=21
+ui/ui_mi02/ui20_obj_dn03	4	Game Start!	box=10,10,140,28 bg=3 fill=12 ring=0 font=brush size=21 frame=1
+ui/ui_mi02/ui20_obj_dn03	5	Game Start!	box=10,10,140,28 bg=3 fill=12 ring=0 font=brush size=21 frame=1
+ui/ui_mi02/ui20_obj_dn03	6	Game Start!	box=10,10,140,28 bg=3 fill=12 ring=0 font=brush size=21 frame=1
+ui/ui_mi02/ui20_obj_dn03	7	Game Start!	box=10,10,140,28 bg=3 fill=12 ring=0 font=brush size=21 frame=1
+ui/ui_mi02/ui20_obj_dn03	8	Game Start!	box=10,10,140,28 bg=5 fill=10 ring=0 font=brush size=21 frame=1
+ui/ui_mi02/ui20_obj_dn03	9	Game Start!	box=10,10,140,28 bg=4 fill=10 ring=0 font=brush size=21 frame=1
 ui/ui_mi02/ui20_obj_up	4	Participating Players	objs=0-1 new=1 box=33,0,110,32 font=narrow size=17 fill=1 ring=11
 ui/ui_mi02/ui20_obj_up	5	Rules	font=brush size=15 fill=1 ring=11

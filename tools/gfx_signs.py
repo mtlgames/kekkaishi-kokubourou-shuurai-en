@@ -1,4 +1,4 @@
-"""Draws the pictures gfx.py can't make from a row: door signs, floor plaques and the small logo of the end credits, into gfx/art/
+"""Draws the pictures gfx.py can't make from a row: door signs, an orange box, floor plaques and the small logo of the end credits, into gfx/art/
 (grey = colour index, opaque = changed). Run it again after changing something here; the build only reads the pictures.
 
 usage: gfx_signs.py"""
@@ -51,6 +51,25 @@ def sign(page, text, x, y, w, h, clean):
     page.new.update({(i + left, j + top): ink for i, j in letters})
 
 
+def crate(page, text, x, y, w, h):
+    """Brush lettering on the front x, y, w, h of an orange box: old ink takes the cardboard beside it, then black English letters."""
+    box = {(i, j) for i in range(x, x + w) for j in range(y, y + h)}
+
+    def paper(p):
+        r, g, b = page.pal[page.s.get(*p)[1]]
+        return r > g + 30 and r > 2 * b
+
+    ink = {p for p in gfx.grow({p for p in box if not paper(p)}) if p in box}
+    for i, j in sorted(ink):
+        page.new[i, j] = next(page.s.get(i + d * k, j)[1] for d in range(1, w) for k in (-1, 1)
+                              if (i + d * k, j) in box and (i + d * k, j) not in ink)
+    letters, width, cap = gfx.mask(text, "narrow", 12)
+    left, top = x + (w - width) // 2, y + (h - cap) // 2
+    halo, black = page.near((150, 135, 95)), page.near((0, 0, 0))  # the old strokes have a light edge too
+    page.new.update({(i + left, j + top): halo for i, j in gfx.grow(letters)})
+    page.new.update({(i + left, j + top): black for i, j in letters})
+
+
 def plaque(page, digit, x, y):
     """Floor plaque in the 48x40 block at x, y: kanji pixels take the board's colour beside them, then a digit in the old gradient."""
     box = [(i, j) for j in range(y + 8, y + 40) for i in range(x, x + 48)]
@@ -101,6 +120,8 @@ def main():
         sign(page, "Roof", 1544, 72, 32, 16, 1536)
         for x in (64, 656):  # the same wall piece for both, so they share tiles: there are only 1,024
             sign(page, "Staff Room", x, 648, 48, 16, 112)
+        if "n03a" in m:  # the box in map_n02a is a blur
+            crate(page, "Oranges", 1370, 724, 36, 20)
         page.save(m.split("/")[1] + ".png")
     for m, at in (("bg/map_n08a/03.NSCR", {"5": [(1136, 24)], "4": [(416, 216), (1328, 216)], "3": [(224, 408), (1520, 408)],
                                            "2": [(32, 600), (1712, 600)], "1": [(32, 792)]}),

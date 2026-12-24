@@ -34,13 +34,18 @@ Updated at the end of every session. Keep it to what the next session needs; his
     and no sprite, screen or file changes that `gfx/*.tsv` doesn't name. `tests/test_insert.py`: every pointer of the English build shows
     its English. Seen in game: whole credits with logo, map banners, BATTLE START, all eight boss cards (new scenes `boss_2` ..
     `boss_10`), first question of Kekkai Training Plus. Fixed: the "10 Questions" labels ran over their markers, "Produced by" sat too
-    far left.
+    far left. After the independent review: plate frames cut by redraws are whole again (buttons, arrows, battle diamonds; rows with
+    `frame=1`) and `test_plates_stay_whole` guards them, with every accepted touch and its reason in `tests/touching.tsv`; ranks are a
+    bare digit (D12), units "min." / "sec." (D13); the orange box says "Oranges".
 - **Next:** phase 8. `warp.lua` and the build changed, so `tools/phase2_check.py` shows every scene and message again (background).
   Look at these:
-  - Not seen in game yet: BATTLE OVER banner, door signs and floor plaques, thank-you screens, results of the mini-games.
+  - Not seen in game yet: BATTLE OVER banner, door signs and floor plaques, thank-you screens, the mini-games' result
+    bars with ranks (a game played alone ends on "Continue this game?" without them).
+  - Tornado of Passion's timer: the tens digit of the seconds covers the dot of "min." (`mini_g2_up_1` cell 52).
   - Lettering that may be hard to read: the brush face on menu buttons (`e` and `a` look alike in "Kekkai", `t` like `f` in "Metsu"), and
     the label face at size 17 or less, where the dot of `i` runs into its stem. `font=narrow` fixed it for "10 Questions".
-  - Chapter 4's card title ends close to its closing bracket; "Go with Yoshimori & Tokine!" runs over the edge of its picture.
+  - Chapter 4's card title ends close to its closing bracket. "Question" covers the lower left end of its red ring
+    (`mini_g_up_0` cell 37). The new "Oranges" box (`map_n03a`, floor 1) was only seen in the rendered map.
 - **For later phases:**
   - The limits of the Download Play strings and the banner title are guesses: the DS menu draws them, the emulator can't show it.
   - Kept in Japanese: 29 ranking titles the game hides (`ranking.seq` 0x3FC), the password screen (never opened), wall calligraphy, box

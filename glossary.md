@@ -98,6 +98,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 棒結界 | Pole Kekkai | | L button special | |
 | 多重結界 | Layered Kekkai | | several Ketsu on one target | Multilayer, Multi-layer |
 | 防御結界 | Defense Kekkai | | Ketsu on yourself, throws things back | |
+| 結界はね返し | Kekkai Rebound | | the unlock message for what the Defense Kekkai does: throwing things back | |
 | 妖 | ayakashi | | same in the plural | demon, demons |
 | 妖混じり | ayakashi-majiri | | human with an ayakashi in the body (as in the official manga) | |
 | 妖獣 | ayakashi beast | | | |

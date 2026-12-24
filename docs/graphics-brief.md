@@ -23,6 +23,8 @@ Do all the drawing yourself; do not dispatch subagents.
     place. Use it when the lettering has its own objects apart from the plate. One row per cell then holds all its text.
   - `box=X,Y,W,H`: instead, paint inside this rectangle, for lettering drawn on its plate (screens always need it). `bg=N[,N]` are the
     paper colours, the first one fills the box; `keep=N,N` leaves those colours alone. `box=.. new=1` with `objs=`: new objects, placed there.
+    On a button always add `frame=1`: shapes that go on outside the box (the plate's edge) stay. Old ink that touches the edge stays too:
+    clear those pixels with extra rows (`box=X,Y,W,1 bg=N`, no text). `clear=0`: draw the letters only.
   - `font=label|brush|narrow|pixel` (`label` is the default; `brush` for brush titles; `narrow` when tight; `pixel` = 8 px message font
     for tiny text), `size=`, `min=` smallest size, `sp=` extra letter space, `gap=` line gap, `align=l|c|r`, `valign=m|t`.
   - Colours are copied from the old lettering. When that goes wrong (stripes, blank, wrong colour): `fill=N,N,..` colour indices top to

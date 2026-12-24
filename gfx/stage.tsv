@@ -1,12 +1,12 @@
 ui/ui_item/ui12_obj_dn01	0	Status	objs=0-2 font=brush size=14 fill=107 ring=97
-ui/ui_item/ui12_obj_dn01	1	Yoshimori	objs=0-1 new=1 box=-22,4,74,24 font=narrow size=17 fill=34,36,39,42,44,45,46,47 ring=33
-ui/ui_item/ui12_obj_dn01	2	Tokine	objs=0-1 new=1 box=-22,4,74,24 font=narrow size=17 fill=34,36,39,42,44,45,46,47 ring=33
-ui/ui_item/ui12_obj_dn01	34	Masamori	objs=0-1 new=1 box=-22,4,74,24 font=narrow size=17 fill=130,2,87,132,201,39,232,202 ring=240
+ui/ui_item/ui12_obj_dn01	1	Yoshimori	objs=0-1 new=1 box=-10,4,62,24 font=narrow size=14 fill=34,36,39,42,44,45,46,47 ring=33
+ui/ui_item/ui12_obj_dn01	2	Tokine	objs=0-1 new=1 box=-10,4,62,24 font=narrow size=14 fill=34,36,39,42,44,45,46,47 ring=33
+ui/ui_item/ui12_obj_dn01	34	Masamori	objs=0-1 new=1 box=-10,4,62,24 font=narrow size=14 fill=130,2,87,132,201,39,232,202 ring=240
 ui/ui_item/ui12_obj_dn01	3	Level	objs=1-2 box=69,0,40,16 fill=81 ring=91 font=narrow size=14
-ui/ui_item/ui12_obj_dn01	3	Life|Kekkai Attack|Kekkai Durability|Total Tenketsu|Max Kekkai	objs=3-13 new=1 box=0,28,108,91 valign=t gap=7 fill=81 ring=91 font=narrow size=13 min=13 align=l
-ui/ui_item/ui12_obj_dn01	35	Life|Kekkai Attack|Kekkai Durability|Tenketsu Points|Max Kekkai	objs=6-8,10-17 new=1 box=0,2,108,91 valign=t gap=7 fill=81 ring=91 font=narrow size=13 min=13 align=l
-ui/ui_item/ui12_obj_dn01	27	Items	box=12,7,56,15 bg=4 fill=15 ring=0 font=brush size=13
-ui/ui_item/ui12_obj_dn01	28	Items	box=12,7,56,15 bg=20 fill=30 ring=0 font=brush size=13
+ui/ui_item/ui12_obj_dn01	3	Life|Kekkai Attack|Kekkai Durability|Total Tenketsu Points|Max Kekkai	objs=3-13 new=1 box=-2,28,110,91 valign=t gap=7 fill=81 ring=91 font=narrow size=13 min=13 align=l
+ui/ui_item/ui12_obj_dn01	35	Life|Kekkai Attack|Kekkai Durability|Tenketsu Points|Max Kekkai	objs=6-8,10-17 new=1 box=-2,2,110,91 valign=t gap=7 fill=81 ring=91 font=narrow size=13 min=13 align=l
+ui/ui_item/ui12_obj_dn01	27	Items	box=12,7,56,15 bg=4 fill=15 ring=0 font=brush size=13 frame=1
+ui/ui_item/ui12_obj_dn01	28	Items	box=12,9,56,15 bg=20 fill=30 ring=0 font=brush size=13 frame=1
 ui/ui_mess/ui29_obj_dn	9	Mini-Game ^Kekkai Training^|is now playable!	fill=1 ring=11 pal=0 fill2=1 ring2=11 pal2=4
 ui/ui_mess/ui29_obj_dn	10	Mini-Game ^Tornado of Passion^|is now playable!	fill=1 ring=11 pal=0 fill2=1 ring2=11 pal2=4
 ui/ui_mess/ui29_obj_dn	11	Mini-Game ^Kekkai Juggling^|is now playable!	fill=1 ring=11 pal=0 fill2=1 ring2=11 pal2=4
@@ -16,18 +16,33 @@ ui/ui_mess/ui29_obj_dn	14	^Challenge Mode^|is now playable!	fill=1 ring=11 pal=0
 ui/ui_mess/ui29_obj_dn	15	^Score Attack^|is now playable!	fill=1 ring=11 pal=0 fill2=1 ring2=11 pal2=4
 ui/ui_mess/ui29_obj_dn	16	Tap!	box=6,21,20,9 bg=15 font=pixel fill=11 ring=0
 ui/ui_mess/ui29_obj_dn	17	Tap!	box=6,22,20,9 bg=15 font=pixel fill=11 ring=0
-ui/ui_stage01/ui18_obj_dn	0	Start!	box=9,7,74,15 bg=5 fill=12 ring=0
-ui/ui_stage01/ui18_obj_dn	1	Start!	box=9,9,74,16 bg=6 fill=11 ring=0
-ui/ui_stage01/ui18_obj_dn	2	L	box=13,9,11,11 bg=5 fill=12 ring=0 size=12
-ui/ui_stage01/ui18_obj_dn	3	L	box=13,11,11,11 bg=6 fill=11 ring=0 size=12
-ui/ui_stage01/ui18_obj_dn	4	L	box=13,11,11,11 bg=4 fill=9 ring=0 size=12
-ui/ui_stage01/ui18_obj_dn	5	R	box=8,9,11,11 bg=5 fill=12 ring=0 size=12
-ui/ui_stage01/ui18_obj_dn	6	R	box=8,11,11,11 bg=6 fill=11 ring=0 size=12
-ui/ui_stage01/ui18_obj_dn	7	R	box=8,11,11,11 bg=4 fill=9 ring=0 size=12
+ui/ui_stage01/ui18_obj_dn	0	Start!	box=9,7,74,15 bg=5 fill=12 ring=0 frame=1
+ui/ui_stage01/ui18_obj_dn	1	Start!	box=9,9,74,16 bg=6 fill=11 ring=0 frame=1
+ui/ui_stage01/ui18_obj_dn	2	L	box=13,9,11,13 bg=5 fill=12 ring=0 size=12 frame=1
+ui/ui_stage01/ui18_obj_dn	2		box=11,13,2,4 bg=5 frame=1
+ui/ui_stage01/ui18_obj_dn	3	L	box=12,10,12,13 bg=6 fill=11 ring=0 size=12 frame=1
+ui/ui_stage01/ui18_obj_dn	3		box=10,13,2,6 bg=6 frame=1
+ui/ui_stage01/ui18_obj_dn	4	L	box=15,12,8,10 bg=4 fill=9 ring=0 size=12
+ui/ui_stage01/ui18_obj_dn	4		box=23,12,1,10 bg=4
+ui/ui_stage01/ui18_obj_dn	4		box=13,13,2,1 bg=4
+ui/ui_stage01/ui18_obj_dn	4		box=12,14,3,1 bg=4
+ui/ui_stage01/ui18_obj_dn	4		box=11,15,4,4 bg=4
+ui/ui_stage01/ui18_obj_dn	4		box=12,19,3,1 bg=4
+ui/ui_stage01/ui18_obj_dn	4		box=13,20,2,1 bg=4
+ui/ui_stage01/ui18_obj_dn	4		box=24,20,1,1 bg=9
+ui/ui_stage01/ui18_obj_dn	5	R	box=8,8,13,12 bg=5 fill=12 ring=0 size=12 frame=1
+ui/ui_stage01/ui18_obj_dn	6	R	box=8,11,13,11 bg=6 fill=11 ring=0 size=12 frame=1
+ui/ui_stage01/ui18_obj_dn	7	R	box=9,11,8,12 bg=4 fill=9 ring=0 size=12
+ui/ui_stage01/ui18_obj_dn	7		box=17,13,2,1 bg=4
+ui/ui_stage01/ui18_obj_dn	7		box=8,14,1,2 bg=4
+ui/ui_stage01/ui18_obj_dn	7		box=17,14,3,1 bg=4
+ui/ui_stage01/ui18_obj_dn	7		box=17,15,1,7 bg=4
+ui/ui_stage01/ui18_obj_dn	7		box=8,18,1,3 bg=4
+ui/ui_stage01/ui18_obj_dn	7		box=19,13,1,1 bg=9
 ui/ui_stage01/ui18_obj_dn	8	Back	objs=0-1 fill=1 ring=0 size=13
-ui/ui_stage01/ui18_obj_dn	10	Ranking	box=10,8,76,14 bg=4 fill=15 ring=0
-ui/ui_stage01/ui18_obj_dn	11	Ranking	box=10,10,76,15 bg=4 fill=14 ring=0
-ui/ui_stage01/ui18_obj_dn	32	Ranking	box=10,10,76,15 bg=3 fill=10 ring=0
+ui/ui_stage01/ui18_obj_dn	10	Ranking	box=10,8,76,14 bg=4 fill=15 ring=0 frame=1
+ui/ui_stage01/ui18_obj_dn	11	Ranking	box=10,10,76,15 bg=4 fill=14 ring=0 frame=1
+ui/ui_stage01/ui18_obj_dn	32	Ranking	box=10,10,76,15 bg=3 fill=10 ring=0 frame=1
 ui/ui_stage01/ui18_obj_dn	12	Chapter	objs=4-5 new=1 box=44,8,42,18 align=r font=narrow size=12 min=12 fill=1 ring=11
 ui/ui_stage01/ui18_obj_dn	13	Days at Karasumori	new=1 box=-40,8,176,16 fill=12 ring=11 font=label size=14
 ui/ui_stage01/ui18_obj_dn	14	Masamori Sumimura	new=1 box=-48,8,176,16 fill=12 ring=11 font=label size=14
@@ -58,10 +73,11 @@ ui/ui_sub/ui26_obj_dn	16	Could not write the data.	objs=0-4 box=1,26,120,16 alig
 ui/ui_sub/ui26_obj_dn	16		objs=5-6 box=2,42,48,16 align=l fill=1 ring=11 font=narrow size=13 min=11
 ui/ui_sub/ui26_obj_dn	16	Turn off the power and	objs=12-17 box=0,65,160,16 align=l fill=1 ring=11 font=narrow size=13 min=11
 ui/ui_sub/ui26_obj_dn	16	reinsert the card.	objs=7-11 box=0,82,160,16 align=l fill=1 ring=11 font=narrow size=13 min=11
-ui/ui_sub/ui26_obj_dn	10	Yes	box=10,6,52,15 bg=5 fill=12 ring=0
-ui/ui_sub/ui26_obj_dn	11	Yes	box=10,10,52,15 bg=4 fill=10 ring=0
-ui/ui_sub/ui26_obj_dn	12	No	box=10,6,52,15 bg=5 fill=12 ring=0
-ui/ui_sub/ui26_obj_dn	13	No	box=10,10,52,15 bg=5 fill=9 ring=0
+ui/ui_sub/ui26_obj_dn	10	Yes	box=10,6,52,15 bg=5 fill=12 ring=0 frame=1
+ui/ui_sub/ui26_obj_dn	11	Yes	box=10,10,52,15 bg=4 fill=10 ring=0 frame=1
+ui/ui_sub/ui26_obj_dn	12	No	box=10,6,52,16 bg=5 fill=12 ring=0 frame=1
+ui/ui_sub/ui26_obj_dn	12		box=51,19,1,1 bg=5
+ui/ui_sub/ui26_obj_dn	13	No	box=10,10,52,15 bg=5 fill=9 ring=0 frame=1
 ui/ui_sub/ui26_obj_dn02	7	Continue this game?	objs=0-5 new=1 box=-36,10,168,16 fill=1 ring=11 font=narrow size=13 min=11
 ui/ui_sub/ui26_obj_dn02	8	Communication error!	objs=8-11 box=22,32,104,16 align=c fill=1 ring=11 font=narrow size=13 min=11
 ui/ui_sub/ui26_obj_dn02	8	Returning to the menu.	objs=0-6 new=1 box=-10,52,168,16 align=c fill=1 ring=11 font=narrow size=12 min=12
@@ -81,7 +97,8 @@ ui/ui_sub/ui26_obj_dn02	16	Could not write the data.	objs=0-4 box=1,26,120,16 al
 ui/ui_sub/ui26_obj_dn02	16		objs=5-6 box=2,42,48,16 align=l fill=1 ring=11 font=narrow size=13 min=11
 ui/ui_sub/ui26_obj_dn02	16	Turn off the power and	objs=12-17 box=0,65,160,16 align=l fill=1 ring=11 font=narrow size=13 min=11
 ui/ui_sub/ui26_obj_dn02	16	reinsert the card.	objs=7-11 box=0,82,160,16 align=l fill=1 ring=11 font=narrow size=13 min=11
-ui/ui_sub/ui26_obj_dn02	10	Yes	box=10,6,52,15 bg=5 fill=12 ring=0
-ui/ui_sub/ui26_obj_dn02	11	Yes	box=10,10,52,15 bg=4 fill=10 ring=0
-ui/ui_sub/ui26_obj_dn02	12	No	box=10,6,52,15 bg=5 fill=12 ring=0
-ui/ui_sub/ui26_obj_dn02	13	No	box=10,10,52,15 bg=5 fill=9 ring=0
+ui/ui_sub/ui26_obj_dn02	10	Yes	box=10,6,52,15 bg=5 fill=12 ring=0 frame=1
+ui/ui_sub/ui26_obj_dn02	11	Yes	box=10,10,52,15 bg=4 fill=10 ring=0 frame=1
+ui/ui_sub/ui26_obj_dn02	12	No	box=10,6,52,16 bg=5 fill=12 ring=0 frame=1
+ui/ui_sub/ui26_obj_dn02	12		box=51,19,1,1 bg=5
+ui/ui_sub/ui26_obj_dn02	13	No	box=10,10,52,15 bg=5 fill=9 ring=0 frame=1

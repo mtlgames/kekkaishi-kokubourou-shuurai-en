@@ -15,7 +15,9 @@ import insert  # noqa: E402
 import romdiff  # noqa: E402
 import script  # noqa: E402
 
-pytestmark = pytest.mark.skipif(not build.ROM.is_file(), reason="needs the original dump in rom/")
+TOUCHING = ROOT / "tests" / "touching.tsv"  # file, cell, pixels, why: old lettering that touched the art around it, compared by eye
+
+pytestmark =pytest.mark.skipif(not build.ROM.is_file(), reason="needs the original dump in rom/")
 
 
 @pytest.fixture(scope="module")
@@ -91,6 +93,37 @@ def screen_damage(a, b, boxes):
                      and not any(x <= tx * 8 + i < x + w and y <= ty * 8 + j < y + h for x, y, w, h in boxes)
                      for j in range(8) for i in range(8))
     return n
+
+
+def frame_damage(old, new, rs, banks):
+    """Pixels the box= rows rs [(row, options)] of one cell (banks: old, new) or screen repainted although their shape goes on outside
+    the boxes."""
+    name, cell = rs[0][0][2:4]
+    boxes = [gfx.rect(o["box"]) for _, o in rs]
+    if name.endswith(".NSCR"):
+        a, b = (gfx.Screen(s, name, rs[0][1].get("ncgr")) for s in (old, new))
+        near = {(i, j) for x, y, w, h in boxes for i in range(max(x - 1, 0), min(x + w + 1, a.w)) for j in range(max(y - 1, 0), min(y + h + 1, a.h))}
+        a, b = ({p: s.get(*p) for p in near} for s in (a, b))
+    else:
+        x0, y0, _, _ = banks[0].box(banks[0].cells[int(cell)])
+        a, b = ({(x - x0, y - y0): v for (x, y), v in picture(s, int(cell)).items()} for s in banks)
+    first = rs[0][1]
+    inside = [v for (i, j), (_, v) in a.items() if any(x <= i < x + w and y <= j < y + h for x, y, w, h in boxes)]
+    paper = gfx.numbers(first["bg"])[0] if "bg" in first else max(set(inside), key=inside.count)
+    return sum(a[p] != b.get(p) for p in gfx.cut_shapes(a, boxes, {0, paper}))
+
+
+def test_plates_stay_whole(stores):
+    old, new, _, _ = stores
+    cells = {}
+    for r in gfx.rows():
+        o = gfx.options(r[5])
+        if "box" in o and "new" not in o:
+            cells.setdefault(r[2:4], []).append((r, o))
+    banks = {n: [gfx.Bank(s, n) for s in (old, new)] for n in {n for n, _ in cells} if not n.endswith(".NSCR")}
+    hurt = {k: n for k, rs in cells.items() if (n := frame_damage(old, new, rs, banks.get(k[0])))}
+    seen = {(f, c): int(n) for f, c, n, _ in (s.split("\t") for s in TOUCHING.read_text(encoding="utf-8").splitlines())}
+    assert hurt == seen, "cut frames (or old lines in touching.tsv): %s" % sorted(hurt.items() ^ seen.items())
 
 
 def test_only_named_graphics_change(stores):
