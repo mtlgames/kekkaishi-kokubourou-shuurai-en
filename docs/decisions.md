@@ -15,3 +15,5 @@ decision replaces one, mark the old one "replaced by D<n>" instead of deleting i
 | D7 | 2026-12-24 | Existing saves or savestates | supply, none | None provided; build the debug tool as usual. |
 | D8 | 2026-12-24 | Review agent | `agent:model:effort` | `claude:claude-opus-5-6:high`, run with `review_agent.py` (set by the harness, wins over any other value). |
 | D9 | 2026-12-24 | Publishing | release now, stop at the zip | Never run `gh release create` or change the repo's visibility; stop at a built, verified release zip. |
+| D10 | 2026-12-24 | Title | Kokubourou, Kokuboro | Kekkaishi: The Kokuboro Invasion; "Kokuboro" is the official spelling (default under D2, owner may change it). |
+| D11 | 2026-12-24 | Decoration nobody reads | redraw all, keep | Kept: wall calligraphy, blurred box labels, the faint daruma. Page arrows 左 / 右 say L / R: a word does not fit. |

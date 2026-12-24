@@ -1,0 +1,22 @@
+ui/ui_title/ui17_obj_dn	0	Touch the screen!	font=brush size=22 new=1 box=0,0,200,32
+ui/ui_title/ui17_obj_up	1	Trial Version	font=brush size=13 new=1 box=-8,0,96,32
+ui/ui_title/ui17_obj_up	7		
+ui/ui_tmenu/ui08_obj_up	9	Now, let's begin!	objs=0-4 new=1 box=36,16,184,32 font=brush size=17
+ui/ui_tmenu/ui08_obj_dn	0	New Game	objs=0-1 new=1 box=56,13,112,32 font=brush size=19 sp=1 ring=1
+ui/ui_tmenu/ui08_obj_dn	2	New Game	objs=0-1 new=1 box=56,13,112,32 font=brush size=19 sp=1 ring=1
+ui/ui_tmenu/ui08_obj_dn	3	Continue	objs=0-1 new=1 box=56,13,112,32 font=brush size=19 sp=1 ring=1 fill=9,11,13,14,15,15,15
+ui/ui_tmenu/ui08_obj_dn	5	Continue	objs=0-1 new=1 box=56,13,112,32 font=brush size=19 sp=1 ring=1
+ui/ui_whf02/uiwhf02_obj_dn	0	Touch the screen to start the game!	new=1 box=0,0,224,32 font=narrow size=19 fill=15,15,14,12 ring=1,1
+ui/ui_whf02/uiwhf02_obj_up	0	Controls	objs=31-32 box=88,0,80,32 bg=0 font=label size=18
+ui/ui_whf02/uiwhf02_obj_up	0	Left / Right ... ^Move^|Up ... ^Jump^|Touch the screen ... ^Joso to Ketsu^|Touch the Metsu button ... ^Metsu^|Keep touching the screen|... ^The kekkai grows^|Touch the Swap button|... ^Yoshimori and Tokine switch^|The kekkai you make can also|be ^footholds^!	objs=0-14 new=1 box=24,32,212,150 font=pixel align=l gap=7 like=24,36,200,24 fill=1 ring=0 fill2=5 ring2=0
+ui/ui_title/ui17_obj_up	2	The	new=1 box=-16,18,50,28 font=brush size=18 min=16 fill=15,12,12,12,12,8,8,4,4,2 ring=5,14
+ui/ui_title/ui17_obj_up	3	Koku	new=1 box=-5,18,50,28 font=brush size=18 min=16 fill=15,12,12,12,12,8,8,4,4,2 ring=5,14
+ui/ui_title/ui17_obj_up	4	boro	new=1 box=5,18,50,28 font=brush size=18 min=16 fill=15,12,12,12,12,8,8,4,4,2 ring=5,14
+ui/ui_title/ui17_obj_up	5	Inva	new=1 box=17,18,50,28 font=brush size=18 min=16 fill=15,12,12,12,12,8,8,4,4,2 ring=5,14
+ui/ui_title/ui17_obj_up	6	sion	new=1 box=27,18,50,28 font=brush size=18 min=16 fill=15,12,12,12,12,8,8,4,4,2 ring=5,14
+ui/ui_title/ui17_obj_up	0	(C) Yellow Tanabe / Shogakukan,|Yomiuri TV, Sunrise 2006|(C) 2008 NBGI	new=1 box=0,-7,224,32 font=pixel size=11 min=11 gap=2 ring=1
+ui/ui_title/ui17_bg_up02_new.NSCR	-	-	art=ui17_bg_up02_new.png
+ui/ui_title/ui17_bg_up03_new.NSCR	-	-	art=ui17_bg_up03_new.png
+ui/ui_whf01/ui90_bg_up.NSCR	-	-	art=ui90_bg_up.png
+ui/ui_whf01/ui90_bg_dn.NSCR	-	-	art=ui90_bg_dn.png
+ui/ui_whf02/uiwhf02_bg_dn.NSCR	-	-	art=uiwhf02_bg_dn.png

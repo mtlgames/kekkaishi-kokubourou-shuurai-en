@@ -1,0 +1,93 @@
+ui/ui_mi03/ui21_obj_dn	0	Back	objs=0-1
+ui/ui_mi03/ui21_obj_dn	2	place	objs=30 box=0,107,32,32 font=pixel fill=11 ring=1
+ui/ui_mi03/ui21_obj_dn	2	min.	objs=1 box=89,107,32,32 font=pixel fill=11 ring=1
+ui/ui_mi03/ui21_obj_dn	2	sec.	objs=0 box=149,107,32,32 font=pixel fill=11 ring=1
+ui/ui_mi03/ui21_obj_dn	3		objs=0 box=133,104,32,32
+ui/ui_mi03/ui21_obj_dn	4	points	objs=0 box=141,104,32,32 font=pixel fill=11 ring=1
+ui/ui_mi03/ui21_obj_dn	44	Kekkai Training Plus - 10 Questions	new=1 box=-44,0,240,16 size=13 min=11 fill=11 ring=2
+ui/ui_mi03/ui21_obj_dn	5	Kekkai Training Plus - 5 Questions	new=1 box=-44,0,240,16 size=13 min=11 fill=11 ring=2
+ui/ui_mi03/ui21_obj_dn	45	Kekkai Training Plus - 20 Questions	new=1 box=-44,0,240,16 size=13 min=11 fill=11 ring=2
+ui/ui_mi03/ui21_obj_dn	46	Kekkai Training Plus - 50 Questions	new=1 box=-44,0,240,16 size=13 min=11 fill=11 ring=2
+ui/ui_mi03/ui21_obj_dn	47	L	box=15,10,8,12 bg=5 fill=12 ring=0 size=14
+ui/ui_mi03/ui21_obj_dn	47		box=15,9,9,1 bg=5
+ui/ui_mi03/ui21_obj_dn	47		box=14,10,1,1 bg=5
+ui/ui_mi03/ui21_obj_dn	47		box=23,10,1,1 bg=5
+ui/ui_mi03/ui21_obj_dn	47		box=13,11,2,1 bg=5
+ui/ui_mi03/ui21_obj_dn	47		box=23,11,1,1 bg=5
+ui/ui_mi03/ui21_obj_dn	47		box=12,12,3,1 bg=5
+ui/ui_mi03/ui21_obj_dn	47		box=10,14,5,1 bg=5
+ui/ui_mi03/ui21_obj_dn	47		box=11,15,4,1 bg=5
+ui/ui_mi03/ui21_obj_dn	47		box=12,16,3,1 bg=5
+ui/ui_mi03/ui21_obj_dn	47		box=13,17,2,1 bg=5
+ui/ui_mi03/ui21_obj_dn	47		box=23,17,1,1 bg=5
+ui/ui_mi03/ui21_obj_dn	47		box=23,18,1,1 bg=5
+ui/ui_mi03/ui21_obj_dn	48	L	box=16,11,8,12 bg=6 fill=11 ring=0 size=14
+ui/ui_mi03/ui21_obj_dn	48		box=12,14,4,1 bg=6
+ui/ui_mi03/ui21_obj_dn	48		box=10,16,6,1 bg=6
+ui/ui_mi03/ui21_obj_dn	48		box=11,17,5,1 bg=6
+ui/ui_mi03/ui21_obj_dn	48		box=12,18,4,1 bg=6
+ui/ui_mi03/ui21_obj_dn	48		box=13,19,3,1 bg=6
+ui/ui_mi03/ui21_obj_dn	48		box=15,21,1,1 bg=6
+ui/ui_mi03/ui21_obj_dn	49	L	box=16,10,8,12 bg=4 fill=11 ring=0 size=14
+ui/ui_mi03/ui21_obj_dn	49		box=15,14,1,1 bg=4
+ui/ui_mi03/ui21_obj_dn	49		box=13,16,3,1 bg=4
+ui/ui_mi03/ui21_obj_dn	49		box=12,17,4,1 bg=4
+ui/ui_mi03/ui21_obj_dn	49		box=11,18,5,1 bg=4
+ui/ui_mi03/ui21_obj_dn	49		box=10,19,6,1 bg=4
+ui/ui_mi03/ui21_obj_dn	49		box=9,20,7,1 bg=4
+ui/ui_mi03/ui21_obj_dn	49		box=10,21,6,1 bg=4
+ui/ui_mi03/ui21_obj_dn	49		box=11,22,13,1 bg=4
+ui/ui_mi03/ui21_obj_dn	49		box=12,23,12,1 bg=4
+ui/ui_mi03/ui21_obj_dn	49		box=13,24,11,1 bg=4
+ui/ui_mi03/ui21_obj_dn	49		box=14,25,10,1 bg=4
+ui/ui_mi03/ui21_obj_dn	49		box=15,26,9,1 bg=4
+ui/ui_mi03/ui21_obj_dn	49		box=16,27,8,1 bg=4
+ui/ui_mi03/ui21_obj_dn	49		box=17,28,7,1 bg=4
+ui/ui_mi03/ui21_obj_dn	49		box=18,29,6,1 bg=4
+ui/ui_mi03/ui21_obj_dn	50	R	box=9,9,8,12 bg=5 fill=12 ring=0 size=14
+ui/ui_mi03/ui21_obj_dn	50		box=8,8,8,1 bg=5
+ui/ui_mi03/ui21_obj_dn	50		box=17,10,1,1 bg=5
+ui/ui_mi03/ui21_obj_dn	50		box=8,11,1,1 bg=5
+ui/ui_mi03/ui21_obj_dn	50		box=17,11,2,1 bg=5
+ui/ui_mi03/ui21_obj_dn	50		box=8,12,1,1 bg=5
+ui/ui_mi03/ui21_obj_dn	50		box=17,12,3,1 bg=5
+ui/ui_mi03/ui21_obj_dn	50		box=17,13,4,1 bg=5
+ui/ui_mi03/ui21_obj_dn	50		box=17,14,5,1 bg=5
+ui/ui_mi03/ui21_obj_dn	50		box=8,15,1,1 bg=5
+ui/ui_mi03/ui21_obj_dn	50		box=17,15,4,1 bg=5
+ui/ui_mi03/ui21_obj_dn	50		box=8,16,1,1 bg=5
+ui/ui_mi03/ui21_obj_dn	50		box=17,16,3,1 bg=5
+ui/ui_mi03/ui21_obj_dn	50		box=8,17,1,1 bg=5
+ui/ui_mi03/ui21_obj_dn	50		box=17,17,2,1 bg=5
+ui/ui_mi03/ui21_obj_dn	50		box=17,18,1,1 bg=5
+ui/ui_mi03/ui21_obj_dn	51	R	box=9,10,8,12 bg=6 fill=11 ring=0 size=14
+ui/ui_mi03/ui21_obj_dn	51		box=8,14,1,1 bg=6
+ui/ui_mi03/ui21_obj_dn	51		box=17,14,2,1 bg=6
+ui/ui_mi03/ui21_obj_dn	51		box=8,15,1,1 bg=6
+ui/ui_mi03/ui21_obj_dn	51		box=17,17,5,1 bg=6
+ui/ui_mi03/ui21_obj_dn	51		box=17,18,4,1 bg=6
+ui/ui_mi03/ui21_obj_dn	51		box=8,19,1,1 bg=6
+ui/ui_mi03/ui21_obj_dn	51		box=17,19,3,1 bg=6
+ui/ui_mi03/ui21_obj_dn	51		box=17,20,2,1 bg=6
+ui/ui_mi03/ui21_obj_dn	52	R	box=9,9,8,12 bg=4 fill=11 ring=0 size=14
+ui/ui_mi03/ui21_obj_dn	52		box=8,14,1,1 bg=4
+ui/ui_mi03/ui21_obj_dn	52		box=8,15,1,1 bg=4
+ui/ui_mi03/ui21_obj_dn	52		box=17,15,1,1 bg=4
+ui/ui_mi03/ui21_obj_dn	52		box=17,16,2,1 bg=4
+ui/ui_mi03/ui21_obj_dn	52		box=17,17,3,1 bg=4
+ui/ui_mi03/ui21_obj_dn	52		box=8,18,1,1 bg=4
+ui/ui_mi03/ui21_obj_dn	52		box=17,18,4,1 bg=4
+ui/ui_mi03/ui21_obj_dn	52		box=8,19,1,1 bg=4
+ui/ui_mi03/ui21_obj_dn	52		box=17,19,5,1 bg=4
+ui/ui_mi03/ui21_obj_dn	52		box=8,20,1,1 bg=4
+ui/ui_mi03/ui21_obj_dn	52		box=17,20,6,1 bg=4
+ui/ui_mi03/ui21_obj_dn	52		box=8,21,14,1 bg=4
+ui/ui_mi03/ui21_obj_dn	52		box=8,22,13,1 bg=4
+ui/ui_mi03/ui21_obj_dn	52		box=8,23,12,1 bg=4
+ui/ui_mi03/ui21_obj_dn	52		box=8,24,11,1 bg=4
+ui/ui_mi03/ui21_obj_dn	52		box=8,25,10,1 bg=4
+ui/ui_mi03/ui21_obj_dn	52		box=8,26,9,1 bg=4
+ui/ui_mi03/ui21_obj_dn	52		box=8,27,8,1 bg=4
+ui/ui_mi03/ui21_obj_dn	52		box=8,28,7,1 bg=4
+ui/ui_mi03/ui21_obj_dn	52		box=8,29,6,1 bg=4
+ui/ui_mi03/ui21_obj_up	9	Here are the rankings!	new=1 box=-32,0,192,16 font=narrow size=15 fill=1 ring=11

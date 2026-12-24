@@ -1,0 +1,326 @@
+ui/ui_cha/ui09_obj_dn_new	0	Go with|Yoshimori &|^Tokine!^	objs=0-3 new=1 box=0,100,122,72 font=brush size=17 sp=1 min=14 fill=4,4,6,11,13,13,13 ring=1,15 pal=12 pal2=13 fill2=4,4,6,11,13,13,13 ring2=1,15 gap=5
+ui/ui_cha/ui09_obj_dn_new	2	Go with|Masamori!	objs=0-2 new=1 box=0,110,120,56 font=brush size=18 sp=1 fill=4,4,6,11,13,13,13 ring=1,15 pal=12 gap=5
+ui/ui_cha/ui09_obj_dn_new	4	Back	objs=0-1
+ui/ui_cha/ui09_obj_up	9	Who will you play as?	objs=0-3 new=1 box=36,16,184,32 font=brush size=17
+ui/ui_load/ui07_obj_up	9	Choose your data!	objs=0-4 new=1 box=36,16,184,32 font=brush size=17
+ui/ui_load/ui07_obj_dn	0	Back	objs=0-1
+ui/ui_load/ui07_obj_dn	3	No data	objs=0-4 new=1 box=56,20,144,26 font=brush size=17
+ui/ui_load/ui07_obj_dn	11	Chapter 1	objs=0-2 new=1 box=-12,3,70,26 font=brush size=15 sp=0
+ui/ui_load/ui07_obj_dn	12	Chapter 2	objs=0-2 new=1 box=-12,3,70,26 font=brush size=15 sp=0
+ui/ui_load/ui07_obj_dn	13	Chapter 3	objs=0-2 new=1 box=-12,3,70,26 font=brush size=15 sp=0
+ui/ui_load/ui07_obj_dn	14	Chapter 4	objs=0-2 new=1 box=-12,3,70,26 font=brush size=15 sp=0
+ui/ui_load/ui07_obj_dn	15	Chapter 5	objs=0-2 new=1 box=-12,3,70,26 font=brush size=15 sp=0
+ui/ui_load/ui07_obj_dn	16	Chapter 6	objs=0-2 new=1 box=-12,3,70,26 font=brush size=15 sp=0
+ui/ui_load/ui07_obj_dn	17	Chapter 7	objs=0-2 new=1 box=-12,3,70,26 font=brush size=15 sp=0
+ui/ui_load/ui07_obj_dn	18	Chapter 8	objs=0-2 new=1 box=-12,3,70,26 font=brush size=15 sp=0
+ui/ui_load/ui07_obj_dn	20		objs=0-1
+ui/ui_load/ui07_obj_dn	40	No space left.|Choose the data|to erase.	objs=0-13 new=1 box=24,28,144,72 size=15 gap=8
+ui/ui_load/ui07_obj_dn	41	This data will be erased|and the game will start.|Is that OK?	objs=0-13 new=1 box=16,18,160,76 size=14 gap=9
+ui/ui_load/ui07_obj_dn	42	Yes	box=14,7,44,13 bg=5 fill=12
+ui/ui_load/ui07_obj_dn	44	Cancel	box=10,7,52,13
+ui/ui_load/ui07_obj_dn	58	Tap!	box=5,21,23,9 font=pixel bg=15 fill=11
+ui/ui_load/ui07_obj_dn	19	Yoshimori|& Tokine	objs=0-1 new=1 box=0,0,72,32 font=brush size=13 gap=4 fill=7,7,9,11,12,13 ring=1
+ui/ui_load/ui07_obj_dn	21	Masamori	objs=0-1 new=1 box=-10,4,60,24 font=brush size=13 fill=7,7,9,11,12,13 ring=1
+ui/ui_load/ui07_obj_dn	43	Yes	box=14,9,44,15 bg=4 fill=10
+ui/ui_load/ui07_obj_dn	45	Cancel	box=10,9,52,15 bg=4 fill=11
+ui/ui_night/ui01_obj_dn	0		objs=0-2 box=26,20,12,1 bg=7
+ui/ui_night/ui01_obj_dn	0		objs=0-2 box=25,21,14,1 bg=7
+ui/ui_night/ui01_obj_dn	0		objs=0-2 box=24,22,16,1 bg=7
+ui/ui_night/ui01_obj_dn	0		objs=0-2 box=19,29,2,1 bg=7
+ui/ui_night/ui01_obj_dn	0		objs=0-2 box=43,29,2,1 bg=7
+ui/ui_night/ui01_obj_dn	0		objs=0-2 box=19,30,2,1 bg=7
+ui/ui_night/ui01_obj_dn	0		objs=0-2 box=43,30,2,1 bg=7
+ui/ui_night/ui01_obj_dn	0		objs=0-2 box=19,31,2,1 bg=7
+ui/ui_night/ui01_obj_dn	0		objs=0-2 box=43,31,2,1 bg=7
+ui/ui_night/ui01_obj_dn	0		objs=0-2 box=20,32,18,1 bg=7
+ui/ui_night/ui01_obj_dn	0		objs=0-2 box=39,32,5,1 bg=7
+ui/ui_night/ui01_obj_dn	0		objs=0-2 box=21,33,17,1 bg=7
+ui/ui_night/ui01_obj_dn	0		objs=0-2 box=39,33,4,1 bg=7
+ui/ui_night/ui01_obj_dn	0		objs=0-2 box=22,34,20,1 bg=7
+ui/ui_night/ui01_obj_dn	0		objs=0-2 box=23,35,18,1 bg=7
+ui/ui_night/ui01_obj_dn	0		objs=0-2 box=24,36,16,1 bg=7
+ui/ui_night/ui01_obj_dn	0		objs=0-2 box=25,37,14,1 bg=7
+ui/ui_night/ui01_obj_dn	0		objs=0-2 box=26,38,12,1 bg=7
+ui/ui_night/ui01_obj_dn	0		objs=0-2 box=27,39,10,1 bg=7
+ui/ui_night/ui01_obj_dn	0		objs=0-2 box=28,40,8,1 bg=7
+ui/ui_night/ui01_obj_dn	0		objs=0-2 box=29,41,6,1 bg=7
+ui/ui_night/ui01_obj_dn	0		objs=0-2 box=30,42,4,1 bg=7
+ui/ui_night/ui01_obj_dn	0	Swap	objs=0-2 box=21,23,22,9 bg=7 fill=1 ring=0 font=narrow size=11 min=10
+ui/ui_night/ui01_obj_dn	1		objs=0-2 box=30,16,4,1 bg=7
+ui/ui_night/ui01_obj_dn	1		objs=0-2 box=29,17,6,1 bg=7
+ui/ui_night/ui01_obj_dn	1		objs=0-2 box=28,18,8,1 bg=7
+ui/ui_night/ui01_obj_dn	1		objs=0-2 box=27,19,10,1 bg=7
+ui/ui_night/ui01_obj_dn	1		objs=0-2 box=26,20,12,1 bg=7
+ui/ui_night/ui01_obj_dn	1		objs=0-2 box=25,21,14,1 bg=7
+ui/ui_night/ui01_obj_dn	1		objs=0-2 box=24,22,16,1 bg=7
+ui/ui_night/ui01_obj_dn	1		objs=0-2 box=20,26,1,1 bg=7
+ui/ui_night/ui01_obj_dn	1		objs=0-2 box=43,26,1,1 bg=7
+ui/ui_night/ui01_obj_dn	1		objs=0-2 box=19,27,2,1 bg=7
+ui/ui_night/ui01_obj_dn	1		objs=0-2 box=43,27,2,1 bg=7
+ui/ui_night/ui01_obj_dn	1		objs=0-2 box=19,28,2,1 bg=7
+ui/ui_night/ui01_obj_dn	1		objs=0-2 box=43,28,2,1 bg=7
+ui/ui_night/ui01_obj_dn	1		objs=0-2 box=19,31,2,1 bg=7
+ui/ui_night/ui01_obj_dn	1		objs=0-2 box=43,31,2,1 bg=7
+ui/ui_night/ui01_obj_dn	1		objs=0-2 box=20,32,18,1 bg=7
+ui/ui_night/ui01_obj_dn	1		objs=0-2 box=39,32,5,1 bg=7
+ui/ui_night/ui01_obj_dn	1		objs=0-2 box=21,33,17,1 bg=7
+ui/ui_night/ui01_obj_dn	1		objs=0-2 box=39,33,4,1 bg=7
+ui/ui_night/ui01_obj_dn	1		objs=0-2 box=22,34,20,1 bg=7
+ui/ui_night/ui01_obj_dn	1		objs=0-2 box=23,35,18,1 bg=7
+ui/ui_night/ui01_obj_dn	1		objs=0-2 box=24,36,16,1 bg=7
+ui/ui_night/ui01_obj_dn	1		objs=0-2 box=25,37,14,1 bg=7
+ui/ui_night/ui01_obj_dn	1		objs=0-2 box=26,38,12,1 bg=7
+ui/ui_night/ui01_obj_dn	1		objs=0-2 box=27,39,10,1 bg=7
+ui/ui_night/ui01_obj_dn	1		objs=0-2 box=28,40,8,1 bg=7
+ui/ui_night/ui01_obj_dn	1		objs=0-2 box=29,41,6,1 bg=7
+ui/ui_night/ui01_obj_dn	1		objs=0-2 box=30,42,4,1 bg=7
+ui/ui_night/ui01_obj_dn	1	Swap	objs=0-2 box=21,23,22,9 bg=7 fill=2 ring=0 font=narrow size=11 min=10
+ui/ui_night/ui01_obj_dn	2		objs=0-2 box=30,16,4,1 bg=7
+ui/ui_night/ui01_obj_dn	2		objs=0-2 box=29,17,6,1 bg=7
+ui/ui_night/ui01_obj_dn	2		objs=0-2 box=28,18,8,1 bg=7
+ui/ui_night/ui01_obj_dn	2		objs=0-2 box=27,19,10,1 bg=7
+ui/ui_night/ui01_obj_dn	2		objs=0-2 box=26,20,12,1 bg=7
+ui/ui_night/ui01_obj_dn	2		objs=0-2 box=25,21,14,1 bg=7
+ui/ui_night/ui01_obj_dn	2		objs=0-2 box=24,22,16,1 bg=7
+ui/ui_night/ui01_obj_dn	2		objs=0-2 box=20,26,1,1 bg=7
+ui/ui_night/ui01_obj_dn	2		objs=0-2 box=43,26,1,1 bg=7
+ui/ui_night/ui01_obj_dn	2		objs=0-2 box=19,27,2,1 bg=7
+ui/ui_night/ui01_obj_dn	2		objs=0-2 box=43,27,2,1 bg=7
+ui/ui_night/ui01_obj_dn	2		objs=0-2 box=19,28,2,1 bg=7
+ui/ui_night/ui01_obj_dn	2		objs=0-2 box=43,28,2,1 bg=7
+ui/ui_night/ui01_obj_dn	2		objs=0-2 box=19,31,2,1 bg=7
+ui/ui_night/ui01_obj_dn	2		objs=0-2 box=43,31,2,1 bg=7
+ui/ui_night/ui01_obj_dn	2		objs=0-2 box=20,32,18,1 bg=7
+ui/ui_night/ui01_obj_dn	2		objs=0-2 box=39,32,5,1 bg=7
+ui/ui_night/ui01_obj_dn	2		objs=0-2 box=21,33,17,1 bg=7
+ui/ui_night/ui01_obj_dn	2		objs=0-2 box=39,33,4,1 bg=7
+ui/ui_night/ui01_obj_dn	2		objs=0-2 box=22,34,20,1 bg=7
+ui/ui_night/ui01_obj_dn	2		objs=0-2 box=23,35,18,1 bg=7
+ui/ui_night/ui01_obj_dn	2		objs=0-2 box=24,36,16,1 bg=7
+ui/ui_night/ui01_obj_dn	2		objs=0-2 box=25,37,14,1 bg=7
+ui/ui_night/ui01_obj_dn	2		objs=0-2 box=26,38,12,1 bg=7
+ui/ui_night/ui01_obj_dn	2		objs=0-2 box=27,39,10,1 bg=7
+ui/ui_night/ui01_obj_dn	2		objs=0-2 box=28,40,8,1 bg=7
+ui/ui_night/ui01_obj_dn	2		objs=0-2 box=29,41,6,1 bg=7
+ui/ui_night/ui01_obj_dn	2		objs=0-2 box=30,42,4,1 bg=7
+ui/ui_night/ui01_obj_dn	2	Swap	objs=0-2 box=21,23,22,9 bg=7 fill=3 ring=0 font=narrow size=11 min=10
+ui/ui_night/ui01_obj_dn	3		objs=0-2 box=27,19,10,1 bg=7
+ui/ui_night/ui01_obj_dn	3		objs=0-2 box=26,20,12,1 bg=7
+ui/ui_night/ui01_obj_dn	3		objs=0-2 box=25,21,14,1 bg=7
+ui/ui_night/ui01_obj_dn	3		objs=0-2 box=24,22,16,1 bg=7
+ui/ui_night/ui01_obj_dn	3		objs=0-2 box=19,29,2,1 bg=7
+ui/ui_night/ui01_obj_dn	3		objs=0-2 box=43,29,2,1 bg=7
+ui/ui_night/ui01_obj_dn	3		objs=0-2 box=19,30,2,1 bg=7
+ui/ui_night/ui01_obj_dn	3		objs=0-2 box=43,30,2,1 bg=7
+ui/ui_night/ui01_obj_dn	3		objs=0-2 box=19,31,2,1 bg=7
+ui/ui_night/ui01_obj_dn	3		objs=0-2 box=43,31,2,1 bg=7
+ui/ui_night/ui01_obj_dn	3		objs=0-2 box=20,32,24,1 bg=7
+ui/ui_night/ui01_obj_dn	3		objs=0-2 box=21,33,22,1 bg=7
+ui/ui_night/ui01_obj_dn	3		objs=0-2 box=22,34,20,1 bg=7
+ui/ui_night/ui01_obj_dn	3		objs=0-2 box=23,35,18,1 bg=7
+ui/ui_night/ui01_obj_dn	3		objs=0-2 box=24,36,16,1 bg=7
+ui/ui_night/ui01_obj_dn	3		objs=0-2 box=25,37,14,1 bg=7
+ui/ui_night/ui01_obj_dn	3		objs=0-2 box=26,38,12,1 bg=7
+ui/ui_night/ui01_obj_dn	3		objs=0-2 box=27,39,10,1 bg=7
+ui/ui_night/ui01_obj_dn	3		objs=0-2 box=28,40,8,1 bg=7
+ui/ui_night/ui01_obj_dn	3		objs=0-2 box=29,41,6,1 bg=7
+ui/ui_night/ui01_obj_dn	3		objs=0-2 box=30,42,4,1 bg=7
+ui/ui_night/ui01_obj_dn	3	Metsu	objs=0-2 box=21,23,22,9 bg=7 fill=1 ring=0 font=narrow size=11 min=10
+ui/ui_night/ui01_obj_dn	4		objs=0-2 box=30,16,4,1 bg=7
+ui/ui_night/ui01_obj_dn	4		objs=0-2 box=29,17,6,1 bg=7
+ui/ui_night/ui01_obj_dn	4		objs=0-2 box=28,18,8,1 bg=7
+ui/ui_night/ui01_obj_dn	4		objs=0-2 box=27,19,10,1 bg=7
+ui/ui_night/ui01_obj_dn	4		objs=0-2 box=26,20,12,1 bg=7
+ui/ui_night/ui01_obj_dn	4		objs=0-2 box=25,21,14,1 bg=7
+ui/ui_night/ui01_obj_dn	4		objs=0-2 box=24,22,16,1 bg=7
+ui/ui_night/ui01_obj_dn	4		objs=0-2 box=20,26,1,1 bg=7
+ui/ui_night/ui01_obj_dn	4		objs=0-2 box=43,26,1,1 bg=7
+ui/ui_night/ui01_obj_dn	4		objs=0-2 box=19,27,2,1 bg=7
+ui/ui_night/ui01_obj_dn	4		objs=0-2 box=43,27,2,1 bg=7
+ui/ui_night/ui01_obj_dn	4		objs=0-2 box=19,28,2,1 bg=7
+ui/ui_night/ui01_obj_dn	4		objs=0-2 box=43,28,2,1 bg=7
+ui/ui_night/ui01_obj_dn	4		objs=0-2 box=19,31,2,1 bg=7
+ui/ui_night/ui01_obj_dn	4		objs=0-2 box=43,31,2,1 bg=7
+ui/ui_night/ui01_obj_dn	4		objs=0-2 box=20,32,24,1 bg=7
+ui/ui_night/ui01_obj_dn	4		objs=0-2 box=21,33,22,1 bg=7
+ui/ui_night/ui01_obj_dn	4		objs=0-2 box=22,34,20,1 bg=7
+ui/ui_night/ui01_obj_dn	4		objs=0-2 box=23,35,18,1 bg=7
+ui/ui_night/ui01_obj_dn	4		objs=0-2 box=24,36,16,1 bg=7
+ui/ui_night/ui01_obj_dn	4		objs=0-2 box=25,37,14,1 bg=7
+ui/ui_night/ui01_obj_dn	4		objs=0-2 box=26,38,12,1 bg=7
+ui/ui_night/ui01_obj_dn	4		objs=0-2 box=27,39,10,1 bg=7
+ui/ui_night/ui01_obj_dn	4		objs=0-2 box=28,40,8,1 bg=7
+ui/ui_night/ui01_obj_dn	4		objs=0-2 box=29,41,6,1 bg=7
+ui/ui_night/ui01_obj_dn	4		objs=0-2 box=30,42,4,1 bg=7
+ui/ui_night/ui01_obj_dn	4		objs=0-2 box=41,35,2,1 bg=7
+ui/ui_night/ui01_obj_dn	4		objs=0-2 box=23,36,1,1 bg=7
+ui/ui_night/ui01_obj_dn	4		objs=0-2 box=40,36,2,1 bg=7
+ui/ui_night/ui01_obj_dn	4		objs=0-2 box=40,37,1,1 bg=7
+ui/ui_night/ui01_obj_dn	4	Metsu	objs=0-2 box=21,23,22,9 bg=7 fill=2 ring=0 font=narrow size=11 min=10
+ui/ui_night/ui01_obj_dn	5		objs=0-2 box=30,16,4,1 bg=7
+ui/ui_night/ui01_obj_dn	5		objs=0-2 box=29,17,6,1 bg=7
+ui/ui_night/ui01_obj_dn	5		objs=0-2 box=28,18,8,1 bg=7
+ui/ui_night/ui01_obj_dn	5		objs=0-2 box=27,19,10,1 bg=7
+ui/ui_night/ui01_obj_dn	5		objs=0-2 box=26,20,12,1 bg=7
+ui/ui_night/ui01_obj_dn	5		objs=0-2 box=25,21,14,1 bg=7
+ui/ui_night/ui01_obj_dn	5		objs=0-2 box=24,22,16,1 bg=7
+ui/ui_night/ui01_obj_dn	5		objs=0-2 box=20,26,1,1 bg=7
+ui/ui_night/ui01_obj_dn	5		objs=0-2 box=43,26,1,1 bg=7
+ui/ui_night/ui01_obj_dn	5		objs=0-2 box=19,27,2,1 bg=7
+ui/ui_night/ui01_obj_dn	5		objs=0-2 box=43,27,2,1 bg=7
+ui/ui_night/ui01_obj_dn	5		objs=0-2 box=19,28,2,1 bg=7
+ui/ui_night/ui01_obj_dn	5		objs=0-2 box=43,28,2,1 bg=7
+ui/ui_night/ui01_obj_dn	5		objs=0-2 box=19,31,2,1 bg=7
+ui/ui_night/ui01_obj_dn	5		objs=0-2 box=43,31,2,1 bg=7
+ui/ui_night/ui01_obj_dn	5		objs=0-2 box=20,32,24,1 bg=7
+ui/ui_night/ui01_obj_dn	5		objs=0-2 box=21,33,22,1 bg=7
+ui/ui_night/ui01_obj_dn	5		objs=0-2 box=22,34,20,1 bg=7
+ui/ui_night/ui01_obj_dn	5		objs=0-2 box=23,35,18,1 bg=7
+ui/ui_night/ui01_obj_dn	5		objs=0-2 box=24,36,16,1 bg=7
+ui/ui_night/ui01_obj_dn	5		objs=0-2 box=25,37,14,1 bg=7
+ui/ui_night/ui01_obj_dn	5		objs=0-2 box=26,38,12,1 bg=7
+ui/ui_night/ui01_obj_dn	5		objs=0-2 box=27,39,10,1 bg=7
+ui/ui_night/ui01_obj_dn	5		objs=0-2 box=28,40,8,1 bg=7
+ui/ui_night/ui01_obj_dn	5		objs=0-2 box=29,41,6,1 bg=7
+ui/ui_night/ui01_obj_dn	5		objs=0-2 box=30,42,4,1 bg=7
+ui/ui_night/ui01_obj_dn	5	Metsu	objs=0-2 box=21,23,22,9 bg=7 fill=3 ring=0 font=narrow size=11 min=10
+ui/ui_noon/ui02_obj_dn	0		objs=0-2 box=27,19,10,1 bg=7
+ui/ui_noon/ui02_obj_dn	0		objs=0-2 box=26,20,12,1 bg=7
+ui/ui_noon/ui02_obj_dn	0		objs=0-2 box=25,21,14,1 bg=7
+ui/ui_noon/ui02_obj_dn	0		objs=0-2 box=24,22,16,1 bg=7
+ui/ui_noon/ui02_obj_dn	0		objs=0-2 box=19,29,2,1 bg=7
+ui/ui_noon/ui02_obj_dn	0		objs=0-2 box=43,29,2,1 bg=7
+ui/ui_noon/ui02_obj_dn	0		objs=0-2 box=19,30,2,1 bg=7
+ui/ui_noon/ui02_obj_dn	0		objs=0-2 box=43,30,2,1 bg=7
+ui/ui_noon/ui02_obj_dn	0		objs=0-2 box=19,31,2,1 bg=7
+ui/ui_noon/ui02_obj_dn	0		objs=0-2 box=43,31,2,1 bg=7
+ui/ui_noon/ui02_obj_dn	0		objs=0-2 box=20,32,24,1 bg=7
+ui/ui_noon/ui02_obj_dn	0		objs=0-2 box=21,33,22,1 bg=7
+ui/ui_noon/ui02_obj_dn	0		objs=0-2 box=22,34,20,1 bg=7
+ui/ui_noon/ui02_obj_dn	0		objs=0-2 box=23,35,18,1 bg=7
+ui/ui_noon/ui02_obj_dn	0		objs=0-2 box=24,36,16,1 bg=7
+ui/ui_noon/ui02_obj_dn	0		objs=0-2 box=25,37,14,1 bg=7
+ui/ui_noon/ui02_obj_dn	0		objs=0-2 box=26,38,12,1 bg=7
+ui/ui_noon/ui02_obj_dn	0		objs=0-2 box=27,39,10,1 bg=7
+ui/ui_noon/ui02_obj_dn	0		objs=0-2 box=28,40,8,1 bg=7
+ui/ui_noon/ui02_obj_dn	0		objs=0-2 box=29,41,6,1 bg=7
+ui/ui_noon/ui02_obj_dn	0		objs=0-2 box=30,42,4,1 bg=7
+ui/ui_noon/ui02_obj_dn	0	Items	objs=0-2 box=21,23,22,9 bg=7 fill=1 ring=0 font=narrow size=11 min=10
+ui/ui_noon/ui02_obj_dn	1		objs=0-2 box=30,16,4,1 bg=7
+ui/ui_noon/ui02_obj_dn	1		objs=0-2 box=29,17,6,1 bg=7
+ui/ui_noon/ui02_obj_dn	1		objs=0-2 box=28,18,8,1 bg=7
+ui/ui_noon/ui02_obj_dn	1		objs=0-2 box=27,19,10,1 bg=7
+ui/ui_noon/ui02_obj_dn	1		objs=0-2 box=26,20,12,1 bg=7
+ui/ui_noon/ui02_obj_dn	1		objs=0-2 box=25,21,14,1 bg=7
+ui/ui_noon/ui02_obj_dn	1		objs=0-2 box=24,22,16,1 bg=7
+ui/ui_noon/ui02_obj_dn	1		objs=0-2 box=20,26,1,1 bg=7
+ui/ui_noon/ui02_obj_dn	1		objs=0-2 box=43,26,1,1 bg=7
+ui/ui_noon/ui02_obj_dn	1		objs=0-2 box=19,27,2,1 bg=7
+ui/ui_noon/ui02_obj_dn	1		objs=0-2 box=43,27,2,1 bg=7
+ui/ui_noon/ui02_obj_dn	1		objs=0-2 box=19,28,2,1 bg=7
+ui/ui_noon/ui02_obj_dn	1		objs=0-2 box=43,28,2,1 bg=7
+ui/ui_noon/ui02_obj_dn	1		objs=0-2 box=19,31,2,1 bg=7
+ui/ui_noon/ui02_obj_dn	1		objs=0-2 box=43,31,2,1 bg=7
+ui/ui_noon/ui02_obj_dn	1		objs=0-2 box=20,32,24,1 bg=7
+ui/ui_noon/ui02_obj_dn	1		objs=0-2 box=21,33,22,1 bg=7
+ui/ui_noon/ui02_obj_dn	1		objs=0-2 box=22,34,20,1 bg=7
+ui/ui_noon/ui02_obj_dn	1		objs=0-2 box=23,35,18,1 bg=7
+ui/ui_noon/ui02_obj_dn	1		objs=0-2 box=24,36,16,1 bg=7
+ui/ui_noon/ui02_obj_dn	1		objs=0-2 box=25,37,14,1 bg=7
+ui/ui_noon/ui02_obj_dn	1		objs=0-2 box=26,38,12,1 bg=7
+ui/ui_noon/ui02_obj_dn	1		objs=0-2 box=27,39,10,1 bg=7
+ui/ui_noon/ui02_obj_dn	1		objs=0-2 box=28,40,8,1 bg=7
+ui/ui_noon/ui02_obj_dn	1		objs=0-2 box=29,41,6,1 bg=7
+ui/ui_noon/ui02_obj_dn	1		objs=0-2 box=30,42,4,1 bg=7
+ui/ui_noon/ui02_obj_dn	1		objs=0-2 box=23,36,1,1 bg=7
+ui/ui_noon/ui02_obj_dn	1		objs=0-2 box=23,37,2,1 bg=7
+ui/ui_noon/ui02_obj_dn	1	Items	objs=0-2 box=21,23,22,9 bg=7 fill=2 ring=0 font=narrow size=11 min=10
+ui/ui_noon/ui02_obj_dn	2		objs=0-2 box=30,16,4,1 bg=7
+ui/ui_noon/ui02_obj_dn	2		objs=0-2 box=29,17,6,1 bg=7
+ui/ui_noon/ui02_obj_dn	2		objs=0-2 box=28,18,8,1 bg=7
+ui/ui_noon/ui02_obj_dn	2		objs=0-2 box=27,19,10,1 bg=7
+ui/ui_noon/ui02_obj_dn	2		objs=0-2 box=26,20,12,1 bg=7
+ui/ui_noon/ui02_obj_dn	2		objs=0-2 box=25,21,14,1 bg=7
+ui/ui_noon/ui02_obj_dn	2		objs=0-2 box=24,22,16,1 bg=7
+ui/ui_noon/ui02_obj_dn	2		objs=0-2 box=20,26,1,1 bg=7
+ui/ui_noon/ui02_obj_dn	2		objs=0-2 box=43,26,1,1 bg=7
+ui/ui_noon/ui02_obj_dn	2		objs=0-2 box=19,27,2,1 bg=7
+ui/ui_noon/ui02_obj_dn	2		objs=0-2 box=43,27,2,1 bg=7
+ui/ui_noon/ui02_obj_dn	2		objs=0-2 box=19,28,2,1 bg=7
+ui/ui_noon/ui02_obj_dn	2		objs=0-2 box=43,28,2,1 bg=7
+ui/ui_noon/ui02_obj_dn	2		objs=0-2 box=19,29,2,1 bg=7
+ui/ui_noon/ui02_obj_dn	2		objs=0-2 box=43,29,2,1 bg=7
+ui/ui_noon/ui02_obj_dn	2		objs=0-2 box=19,30,2,1 bg=7
+ui/ui_noon/ui02_obj_dn	2		objs=0-2 box=43,30,2,1 bg=7
+ui/ui_noon/ui02_obj_dn	2		objs=0-2 box=19,31,2,1 bg=7
+ui/ui_noon/ui02_obj_dn	2		objs=0-2 box=43,31,2,1 bg=7
+ui/ui_noon/ui02_obj_dn	2		objs=0-2 box=20,32,24,1 bg=7
+ui/ui_noon/ui02_obj_dn	2		objs=0-2 box=21,33,22,1 bg=7
+ui/ui_noon/ui02_obj_dn	2		objs=0-2 box=22,34,20,1 bg=7
+ui/ui_noon/ui02_obj_dn	2		objs=0-2 box=23,35,18,1 bg=7
+ui/ui_noon/ui02_obj_dn	2		objs=0-2 box=24,36,16,1 bg=7
+ui/ui_noon/ui02_obj_dn	2		objs=0-2 box=25,37,14,1 bg=7
+ui/ui_noon/ui02_obj_dn	2		objs=0-2 box=26,38,12,1 bg=7
+ui/ui_noon/ui02_obj_dn	2		objs=0-2 box=27,39,10,1 bg=7
+ui/ui_noon/ui02_obj_dn	2		objs=0-2 box=28,40,8,1 bg=7
+ui/ui_noon/ui02_obj_dn	2		objs=0-2 box=29,41,6,1 bg=7
+ui/ui_noon/ui02_obj_dn	2		objs=0-2 box=30,42,4,1 bg=7
+ui/ui_noon/ui02_obj_dn	2	Items	objs=0-2 box=21,23,22,9 bg=7 fill=2 ring=0 font=narrow size=11 min=10
+ui/ui_noon/ui02_obj_dn	3		objs=0-2 box=27,19,10,1 bg=7
+ui/ui_noon/ui02_obj_dn	3		objs=0-2 box=26,20,12,1 bg=7
+ui/ui_noon/ui02_obj_dn	3		objs=0-2 box=25,21,14,1 bg=7
+ui/ui_noon/ui02_obj_dn	3		objs=0-2 box=24,22,16,1 bg=7
+ui/ui_noon/ui02_obj_dn	3		objs=0-2 box=19,29,2,1 bg=7
+ui/ui_noon/ui02_obj_dn	3		objs=0-2 box=43,29,2,1 bg=7
+ui/ui_noon/ui02_obj_dn	3		objs=0-2 box=19,30,2,1 bg=7
+ui/ui_noon/ui02_obj_dn	3		objs=0-2 box=43,30,2,1 bg=7
+ui/ui_noon/ui02_obj_dn	3		objs=0-2 box=19,31,2,1 bg=7
+ui/ui_noon/ui02_obj_dn	3		objs=0-2 box=43,31,2,1 bg=7
+ui/ui_noon/ui02_obj_dn	3		objs=0-2 box=20,32,24,1 bg=7
+ui/ui_noon/ui02_obj_dn	3		objs=0-2 box=21,33,22,1 bg=7
+ui/ui_noon/ui02_obj_dn	3		objs=0-2 box=22,34,20,1 bg=7
+ui/ui_noon/ui02_obj_dn	3		objs=0-2 box=23,35,18,1 bg=7
+ui/ui_noon/ui02_obj_dn	3		objs=0-2 box=24,36,16,1 bg=7
+ui/ui_noon/ui02_obj_dn	3		objs=0-2 box=25,37,14,1 bg=7
+ui/ui_noon/ui02_obj_dn	3		objs=0-2 box=26,38,12,1 bg=7
+ui/ui_noon/ui02_obj_dn	3		objs=0-2 box=27,39,10,1 bg=7
+ui/ui_noon/ui02_obj_dn	3		objs=0-2 box=28,40,8,1 bg=7
+ui/ui_noon/ui02_obj_dn	3		objs=0-2 box=29,41,6,1 bg=7
+ui/ui_noon/ui02_obj_dn	3		objs=0-2 box=30,42,4,1 bg=7
+ui/ui_noon/ui02_obj_dn	3	Home	objs=0-2 box=21,23,22,9 bg=7 fill=1 ring=0 font=narrow size=11 min=10
+ui/ui_noon/ui02_obj_dn	4		objs=0-2 box=30,16,4,1 bg=7
+ui/ui_noon/ui02_obj_dn	4		objs=0-2 box=29,17,6,1 bg=7
+ui/ui_noon/ui02_obj_dn	4		objs=0-2 box=28,18,8,1 bg=7
+ui/ui_noon/ui02_obj_dn	4		objs=0-2 box=27,19,10,1 bg=7
+ui/ui_noon/ui02_obj_dn	4		objs=0-2 box=26,20,12,1 bg=7
+ui/ui_noon/ui02_obj_dn	4		objs=0-2 box=25,21,14,1 bg=7
+ui/ui_noon/ui02_obj_dn	4		objs=0-2 box=24,22,16,1 bg=7
+ui/ui_noon/ui02_obj_dn	4		objs=0-2 box=20,26,1,1 bg=7
+ui/ui_noon/ui02_obj_dn	4		objs=0-2 box=43,26,1,1 bg=7
+ui/ui_noon/ui02_obj_dn	4		objs=0-2 box=19,27,2,1 bg=7
+ui/ui_noon/ui02_obj_dn	4		objs=0-2 box=43,27,2,1 bg=7
+ui/ui_noon/ui02_obj_dn	4		objs=0-2 box=19,28,2,1 bg=7
+ui/ui_noon/ui02_obj_dn	4		objs=0-2 box=43,28,2,1 bg=7
+ui/ui_noon/ui02_obj_dn	4		objs=0-2 box=19,31,2,1 bg=7
+ui/ui_noon/ui02_obj_dn	4		objs=0-2 box=43,31,2,1 bg=7
+ui/ui_noon/ui02_obj_dn	4		objs=0-2 box=20,32,24,1 bg=7
+ui/ui_noon/ui02_obj_dn	4		objs=0-2 box=21,33,22,1 bg=7
+ui/ui_noon/ui02_obj_dn	4		objs=0-2 box=22,34,20,1 bg=7
+ui/ui_noon/ui02_obj_dn	4		objs=0-2 box=23,35,18,1 bg=7
+ui/ui_noon/ui02_obj_dn	4		objs=0-2 box=24,36,16,1 bg=7
+ui/ui_noon/ui02_obj_dn	4		objs=0-2 box=25,37,14,1 bg=7
+ui/ui_noon/ui02_obj_dn	4		objs=0-2 box=26,38,12,1 bg=7
+ui/ui_noon/ui02_obj_dn	4		objs=0-2 box=27,39,10,1 bg=7
+ui/ui_noon/ui02_obj_dn	4		objs=0-2 box=28,40,8,1 bg=7
+ui/ui_noon/ui02_obj_dn	4		objs=0-2 box=29,41,6,1 bg=7
+ui/ui_noon/ui02_obj_dn	4		objs=0-2 box=30,42,4,1 bg=7
+ui/ui_noon/ui02_obj_dn	4		objs=0-2 box=23,36,1,1 bg=7
+ui/ui_noon/ui02_obj_dn	4	Home	objs=0-2 box=21,23,22,9 bg=7 fill=2 ring=0 font=narrow size=11 min=10
+ui/ui_night/ui01_obj_up	0	Ten	box=0,2,20,19 bg=0 font=narrow size=16 fill=1 ring=15
+ui/ui_night/ui01_obj_up02	0	Ten	box=0,2,20,19 bg=0 font=narrow size=16 fill=1 ring=15
+ui/ui_noon/ui02_obj_dn	5	Back	objs=0-1
+ui/ui_noon/ui02_obj_dn	26	Tap!	box=5,21,23,9 font=pixel bg=15 fill=11
+ui/ui_noon/ui02_obj_dn	22	Karasumori	box=0,0,56,16 bg=0 font=pixel size=11 min=11 ring=15 fill=2 ring=15
+ui/ui_noon/ui02_obj_dn	23	Sumimura	box=0,0,48,16 bg=0 font=pixel sp=0 fill=2 ring=15
+ui/ui_noon/ui02_obj_dn	24	Yukimura	box=0,0,48,16 bg=0 font=pixel sp=0 fill=2 ring=15
+ui/ui_c/ui15_bg_dn.NSCR	-	(C) Yellow Tanabe / Shogakukan,|Yomiuri TV, Sunrise 2006	box=0,74,256,22 font=pixel size=11 min=11 gap=4 ring=0

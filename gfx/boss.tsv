@@ -1,0 +1,41 @@
+ui/ui_bs01/ui22_obj_dn	4	Back	objs=0-1
+ui/ui_bs02/ui23_obj_dn	8	Back	objs=0-1
+ui/ui_bs02/ui23_obj_dn02	4	Back	objs=0-1
+ui/ui_bs01/ui22_obj_dn	15	Waiting for players	objs=6-10 box=0,0,120,16 font=pixel fill=11 ring=1
+ui/ui_bs01/ui22_obj_dn	15	to join	objs=3-5 box=48,20,96,16 align=r font=pixel fill=11 ring=1
+ui/ui_bs01/ui22_obj_dn	19	Sending data	objs=3-7 box=0,0,144,16 align=r font=pixel fill=11 ring=1
+ui/ui_bs01/ui22_obj_dn	23	Completed.	box=0,0,96,16 font=pixel fill=11 ring=1
+ui/ui_bs01/ui22_obj_dn	25	Score  Attack	objs=0-3 new=1 box=0,-1,104,19 size=14 min=10
+ui/ui_bs01/ui22_obj_dn	35	Challenge  Mode	objs=0-4 new=1 box=0,-1,120,19 size=14 min=10
+ui/ui_bs01/ui22_obj_dn	26	Start  Download!	box=13,10,134,20 bg=4 size=17 min=11
+ui/ui_bs01/ui22_obj_dn	27	Start  Download!	box=13,6,134,19 bg=5 size=17 min=11
+ui/ui_bs01/ui22_obj_dn	28	Start  Download!	box=13,6,134,19 bg=4 size=17 min=11
+ui/ui_bs01/ui22_obj_dn	29	Game  Start!	box=8,7,144,30 bg=3 size=17 min=11
+ui/ui_bs01/ui22_obj_dn	33	Game  Start!	box=8,10,144,30 bg=5 size=17 min=11
+ui/ui_bs01/ui22_obj_dn	34	Game  Start!	box=8,9,144,30 bg=4 size=17 min=11
+ui/ui_bs01/ui22_obj_up	4	Participating  Players	objs=0-1 new=1 box=30,0,116,32 size=13 min=9 fill=11 ring=1
+ui/ui_bs01/ui22_obj_up	5	Rules	objs=0-2 new=1 box=0,-1,56,19 size=14 fill=1 ring=10
+ui/ui_bs02/ui23_obj_dn	0	Fight  Alone!	objs=0-3 size=17
+ui/ui_bs02/ui23_obj_dn	2	Fight  Together!	objs=1-2 size=16 min=11
+ui/ui_bs02/ui23_obj_dn	4	Be  the  Host!	objs=0-2 size=17 as=0:0-3
+ui/ui_bs02/ui23_obj_dn	6	Join  as  Guest!	objs=0-2 size=16 min=11 as=2:1-2
+ui/ui_bs02/ui23_obj_dn	10	Ranking	box=9,9,78,14 bg=4 fill=15 ring=0 size=14 min=10
+ui/ui_bs02/ui23_obj_dn	11	Ranking	box=9,11,78,14 bg=4 fill=14 ring=0 size=14 min=10
+ui/ui_bs02/ui23_obj_dn02	0	Host	objs=6-9 box=28,20,40,24 size=14 min=9 fill=4,4,7,9,11,13,13 ring=1,15
+ui/ui_bs02/ui23_obj_dn02	0	Go  with|Yoshimori!	objs=0-5 new=1 box=28,104,92,52 size=18 min=11 gap=6 fill=4,4,7,9,11,13,13 ring=1,15
+ui/ui_bs02/ui23_obj_dn02	2	Guest	objs=6-9 box=24,18,40,24 size=14 min=9 fill=7,7,9,11,14,14 ring=1,15
+ui/ui_bs02/ui23_obj_dn02	2	Go  with|Tokine!	objs=0-5 new=1 box=24,102,92,52 size=18 min=11 gap=6 fill=7,7,9,11,14,14 ring=1,15
+ui/ui_bs05/ui27_obj_up	27	Yoshimori	objs=2-3 new=1 box=14,0,52,32 size=13 min=9 fill=1 ring=13,6
+ui/ui_bs05/ui27_obj_up	28	Tokine	objs=2-3 new=1 box=14,0,52,32 size=13 min=9 fill=1 ring=13,6
+ui/ui_bs05/ui27_bg_up02.NSCR	-		box=114,20,26,6 bg=15
+ui/ui_bs05/ui27_bg_up02.NSCR	-	min	box=113,26,28,10 bg=1 font=pixel fill=15 ring=0
+ui/ui_bs05/ui27_bg_up02.NSCR	-		box=173,20,24,6 bg=15
+ui/ui_bs05/ui27_bg_up02.NSCR	-	sec	box=172,26,26,10 bg=1 font=pixel fill=15 ring=0
+ui/ui_bs06/ui30_obj_up	27	Yoshimori	objs=2-3 new=1 box=14,0,52,32 size=13 min=9 fill=1 ring=13,6
+ui/ui_bs06/ui30_obj_up	28	Tokine	objs=2-3 new=1 box=14,0,52,32 size=13 min=9 fill=1 ring=13,6
+ui/ui_bs06/ui30_bg_up02.NSCR	-		box=114,20,26,6 bg=15
+ui/ui_bs06/ui30_bg_up02.NSCR	-	min	box=113,26,28,10 bg=1 font=pixel fill=15 ring=0
+ui/ui_bs06/ui30_bg_up02.NSCR	-		box=173,20,24,6 bg=15
+ui/ui_bs06/ui30_bg_up02.NSCR	-	sec	box=172,26,26,10 bg=1 font=pixel fill=15 ring=0
+ui/ui_bs05/ui27_obj_up	0	Ten	box=0,2,20,19 bg=0 font=narrow size=16 fill=1 ring=15
+ui/ui_bs06/ui30_obj_up	0	Ten	box=0,2,20,19 bg=0 font=narrow size=16 fill=1 ring=15

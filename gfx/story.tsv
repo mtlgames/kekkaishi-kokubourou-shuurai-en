@@ -1,0 +1,52 @@
+# Row order matters: Bank.twins() sees already replaced cells and can hit another line; do not reorder.
+bossdemo/obj_name	0	Tsu	objs=0,1,2,3 box=0,0,48,40 font=label size=26 min=9 fill=11 ring=1,1
+bossdemo/obj_name	1	chi	objs=4,5,6,7 box=0,40,48,40 font=label size=26 min=9 fill=11 ring=1,1
+bossdemo/obj_name	2	gama	objs=8,9,10,11 box=0,80,48,48 font=label size=26 min=9 fill=11 ring=1,1
+bossdemo/obj_name	4	Rai	objs=4,5,6,7 box=0,0,48,40 font=label size=26 min=9 fill=11 ring=1,1
+bossdemo/obj_name	4	zo	objs=0,1,2,3 box=0,40,48,40 font=label size=26 min=9 fill=11 ring=1,1
+bossdemo/obj_name	10	Ga	objs=4,5,6,7 box=0,0,48,40 font=label size=26 min=9 fill=11 ring=1,1
+bossdemo/obj_name	10	gin	objs=0,1,2,3 box=0,40,48,40 font=label size=26 min=9 fill=11 ring=1,1
+bossdemo/obj_name	26	The	objs=0,1,2,3 box=0,0,48,40 font=label size=26 min=9 fill=11 ring=1,1
+bossdemo/obj_name	30	Four	objs=0,1,2,3 box=0,40,48,40 font=label size=26 min=9 fill=11 ring=1,1
+bossdemo/obj_name	34		objs=8,9 box=0,80,48,40 font=label size=26 min=9 fill=11 ring=1,1
+bossdemo/obj_name	49	Oku	objs=6,7,8,9 box=0,0,48,40 font=label size=26 min=9 fill=11 ring=1,1
+bossdemo/obj_name	49	bigu	objs=2,3,4,5 box=0,40,48,40 font=label size=26 min=9 fill=11 ring=1,1
+bossdemo/obj_name	49	ruma	objs=0,1 box=0,80,48,40 font=label size=26 min=9 fill=11 ring=1,1
+bossdemo/obj_name	61	Sasori	objs=4,5,6,7 box=0,0,48,40 font=label size=26 min=9 fill=11 ring=1,1
+bossdemo/obj_name	61	gama	objs=0,1,2,3 box=0,40,48,40 font=label size=26 min=9 fill=11 ring=1,1
+bossdemo/obj_name	65	Shira	objs=0,1,2,3 box=0,0,40,40 font=label size=22 min=9 fill=11 ring=1,1
+bossdemo/obj_name	66	ha	objs=0,1,2,3 box=0,40,40,40 font=label size=22 min=9 fill=11 ring=1,1
+bossdemo/obj_name	67	go	objs=0,1,2,3 box=0,120,40,40 font=label size=22 min=9 fill=11 ring=1,1
+bossdemo/obj_name	96		objs=13 box=0,0,32,32
+bossdemo/obj_name	96	Ka|guro	font=label size=20 gap=14 fill=11 ring=1,1
+bossdemo/obj_name	97	Ka|guro	font=label size=20 gap=14 fill=11 ring=1,1
+bossdemo/obj_name	98	Ka|guro	font=label size=20 gap=14 fill=11 ring=1,1
+bossdemo/obj_name	99	Ka|guro	font=label size=20 gap=14 fill=11 ring=1,1
+bossdemo/obj_name	100	guro	font=label size=20 gap=14 fill=11 ring=1,1
+bossdemo/obj_name	132	TAP!	objs=1 box=5,21,22,8 bg=15 font=pixel fill=11 ring=0
+opening_ending/epilogue/epi_obj	8	Karasumori	box=-108,0,248,16 new=1 objs=0-0 font=label size=13 min=10 gap=1 fill=15 ring=1
+opening_ending/epilogue/epi_obj	11	The  many  ayakashi  that  seek  power	box=-60,0,248,16 new=1 objs=0-3 font=label size=13 min=10 gap=1 fill=15 ring=1
+opening_ending/epilogue/epi_obj	0	Though  winter  draws  near,	box=-60,0,248,16 new=1 objs=0-3 font=label size=13 min=10 gap=1 fill=15 ring=1
+opening_ending/epilogue/epi_obj	1	the  cherry  tree  stands  in  full  bloom...	box=-36,0,248,16 new=1 objs=0-5 font=label size=13 min=10 gap=1 fill=15 ring=1
+opening_ending/epilogue/epi_obj	2	Gazing  at  it,  the  founder,  Tokimori  Hazama,	box=-36,0,248,16 new=1 objs=0-5 font=label size=13 min=10 gap=1 fill=15 ring=1
+opening_ending/epilogue/epi_obj	3	"It  makes  all  who  see  it  giddy,	box=-60,0,248,16 new=1 objs=0-3 font=label size=13 min=10 gap=1 fill=15 ring=1
+opening_ending/epilogue/epi_obj	4	a  tree  that  robs  them  of  their  calm.	box=-16,0,248,16 new=1 objs=0-7 font=label size=13 min=10 gap=1 fill=15 ring=1
+opening_ending/epilogue/epi_obj	5	That  is  the  very  essence  of  Karasumori,"	box=-52,0,248,16 new=1 objs=0-4 font=label size=13 min=10 gap=1 fill=15 ring=1
+opening_ending/epilogue/epi_obj	6	he  said...	box=-92,0,248,16 new=1 objs=0-1 font=label size=13 min=10 gap=1 fill=15 ring=1
+opening_ending/epilogue/epi_obj	7	A  land  of  cherries  blooming  out  of  season,	box=-12,0,248,16 new=1 objs=0-6 font=label size=13 min=10 gap=1 fill=15 ring=1
+opening_ending/epilogue/epi_obj	9	Those  who  fight  to  protect  someone  dear	box=-36,0,248,16 new=1 objs=0-5 font=label size=13 min=10 gap=1 fill=15 ring=1
+opening_ending/epilogue/epi_obj	10	Those  who  fight  with  pride  in  their  mission	box=-36,4,248,16 new=1 objs=0-6 font=label size=13 min=10 gap=1 fill=15 ring=1
+opening_ending/epilogue/epi_obj	12	Karasumori  aids  the  wishes  of  all  who  come	box=4,0,248,16 new=1 objs=0-7 font=label size=13 min=10 gap=1 fill=15 ring=1
+opening_ending/epilogue/epi_obj	13	Until  the  day  peace  comes,	box=-48,4,248,16 new=1 objs=0-6 font=label size=13 min=10 gap=1 fill=15 ring=1
+opening_ending/epilogue/epi_obj	14	the  kekkaishi's  battle  will  not  end	box=-44,0,248,16 new=1 objs=0-4 font=label size=13 min=10 gap=1 fill=15 ring=1
+opening_ending/epilogue/epi_obj	15	Kekkaishi  Yoshimori  Sumimura  and  Tokine  Yukimura	box=-28,0,248,16 new=1 objs=0-5 font=label size=13 min=10 gap=1 fill=15 ring=1
+opening_ending/epilogue/epi_obj	16	to  protect  Karasumori  from  ayakashi,	box=-44,0,248,16 new=1 objs=0-4 font=label size=13 min=10 gap=1 fill=15 ring=1
+opening_ending/epilogue/epi_obj	17	will  keep  on  fighting...	box=-52,0,248,16 new=1 objs=0-4 font=label size=13 min=10 gap=1 fill=15 ring=1
+opening_ending/prologue/pro_up_obj	0	Long  ago,  Karasumori,|a  place  of  unusually  high  spiritual  energy,|was  ruled  by  the  Karasumori  clan.	box=4,0,248,72 new=1 objs=0-35 font=label size=13 min=10 gap=7 fill=15 ring=1
+opening_ending/prologue/pro_up_obj	1	There,  an  expert  at  exterminating  ayakashi|was  called  in:  Tokimori  Hazama,|the  founder  of  the  "kekkaishi".	box=-12,0,248,72 new=1 objs=0-34 font=label size=13 min=10 gap=7 fill=15 ring=1
+opening_ending/prologue/pro_up_obj	2	The  Karasumori  clan  later  died  out,|but  the  mysterious  power  remains  in  the  land|and  has  kept  drawing  ayakashi  ever  since.	box=4,0,248,72 new=1 objs=0-39 font=label size=13 min=10 gap=7 fill=15 ring=1
+opening_ending/prologue/pro_up_obj	3	The  kekkaishi  trade  has  been  handed  down|in  the  family.  Today,  two  kekkaishi,|Yoshimori  Sumimura  and  Tokine  Yukimura,|protect  this  land.	box=4,0,248,80 new=1 objs=0-23 font=label size=13 min=10 gap=7 fill=15 ring=1
+opening_ending/prologue/pro_up_obj	4	Both  are  candidates  for  22nd  head|of  the  Hazama  school,  and  the  Sumimura|and  Yukimura  families  have  fought|for  over  400  years  over  which  of  them|is  the  rightful  successor.	box=4,0,248,104 new=1 objs=0-46 font=label size=13 min=10 gap=5 fill=15 ring=1
+opening_ending/prologue/pro_up_obj	5	Yoshimori,  whose  blunder  in  the  past|left  Tokine  badly  injured,	box=0,0,248,56 new=1 objs=0-22 font=label size=13 min=10 gap=7 fill=15 ring=1
+opening_ending/prologue/pro_up_obj	6	firmly  vowed  to  grow  strong,|so  that  Tokine  would  never  be  hurt  again.	box=-12,0,248,48 new=1 objs=0-18 font=label size=13 min=10 gap=7 fill=15 ring=1
+opening_ending/prologue/pro_up_obj	7	And  now,|as  kekkaishi,  the  two  fight  again  today|to  protect  Karasumori,|a  land  overrun  by  ayakashi.	box=-36,0,248,104 new=1 objs=0-27 font=label size=13 min=10 gap=7 fill=15 ring=1

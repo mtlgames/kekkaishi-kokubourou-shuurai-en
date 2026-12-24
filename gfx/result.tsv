@@ -1,3 +1,39 @@
-ui/ui_cl01/ui03_obj_dn	22	^Kekkai Attack^ went up!	like=76,0,84,16 alt=0,0,72,16
-ui/ui_cl01/ui03_obj_dn	23	^Kekkai Durability^ went up!	like=76,0,84,16 alt=0,0,72,16
-ui/ui_cl01/ui03_obj_dn	27	You can now use^ Kekkai Rebound^!	like=44,16,150,16 alt=0,0,72,16
+ui/ui_cl01/ui03_obj_dn	22	^Kekkai Attack^ went up!	fill=1 ring=11 pal=0 fill2=1 ring2=11 pal2=4
+ui/ui_cl01/ui03_obj_dn	23	^Kekkai Durability^ went up!	fill=1 ring=11 pal=0 fill2=1 ring2=11 pal2=4 new=1 box=-6,0,172,16
+ui/ui_cl01/ui03_obj_dn	24	^Number of Kekkai^ went up!	fill=1 ring=11 pal=0 fill2=1 ring2=11 pal2=4 new=1 box=-16,0,168,16
+ui/ui_cl01/ui03_obj_dn	25	^Health^ went up!	fill=1 ring=11 pal=0 fill2=1 ring2=11 pal2=4
+ui/ui_cl01/ui03_obj_dn	26	You can now use ^Pole Kekkai^!	fill=1 ring=11 pal=0 fill2=1 ring2=11 pal2=4
+ui/ui_cl01/ui03_obj_dn	27	You can now use|^Kekkai Rebound^!	fill=1 ring=11 pal=0 fill2=1 ring2=11 pal2=4
+ui/ui_cl01/ui03_obj_dn	28	You can now use ^Layered Kekkai^!	fill=1 ring=11 pal=0 fill2=1 ring2=11 pal2=4
+ui/ui_cl01/ui03_obj_dn	29	Mini-Game ^Kekkai Training^|is now playable!	fill=1 ring=11 pal=0 fill2=1 ring2=11 pal2=4
+ui/ui_cl01/ui03_obj_dn	30	Mini-Game ^Tornado of Passion^|is now playable!	fill=1 ring=11 pal=0 fill2=1 ring2=11 pal2=4
+ui/ui_cl01/ui03_obj_dn	31	Mini-Game ^Kekkai Juggling^|is now playable!	fill=1 ring=11 pal=0 fill2=1 ring2=11 pal2=4
+ui/ui_cl01/ui03_obj_dn	32	^Tokine Mode^|is now playable!	fill=1 ring=11 pal=0 fill2=1 ring2=11 pal2=4
+ui/ui_cl01/ui03_obj_dn	33	^Boss Mode^|is now playable!	fill=1 ring=11 pal=0 fill2=1 ring2=11 pal2=4
+ui/ui_cl01/ui03_obj_dn	0	Stage Results	objs=8-10 box=56,0,112,32 font=brush size=17
+ui/ui_cl01/ui03_obj_dn	0	Defeated Ayakashi Points	objs=40-44 box=4,36,136,16 fill=1 ring=11 valign=t pal=0 align=l font=narrow size=14
+ui/ui_cl01/ui03_obj_dn	0	Clear Bonus Points	objs=34-39 box=4,68,168,16 fill=1 ring=11 valign=t pal=0 align=l font=narrow size=14
+ui/ui_cl01/ui03_obj_dn	0	Total Earned	objs=20-21 box=4,118,64,16 fill=1 ring=11 valign=t pal=0 align=l font=narrow size=14
+ui/ui_cl01/ui03_obj_dn	0	Total Tenketsu Points	objs=22-26 box=4,144,160,16 fill=1 ring=11 valign=t pal=4 align=l font=narrow size=14
+ui/ui_cl01/ui03_obj_up	0	S	new=1 box=17,8,27,48 font=brush size=35 min=35 fill=6,7,9,11,12,13,14,15 ring=1,1 pal=0
+ui/ui_cl01/ui03_obj_up	8	S	new=1 box=1,-8,27,48 font=brush size=35 min=35 fill=6,7,9,11,12,13,14,15 ring=1,1 pal=0
+ui/ui_cl01/ui03_obj_up	1	t	new=1 box=12,8,22,48 font=brush size=35 min=35 fill=6,7,9,11,12,13,14,15 ring=1,1 pal=0
+ui/ui_cl01/ui03_obj_up	9	t	new=1 box=-4,-8,22,48 font=brush size=35 min=35 fill=6,7,9,11,12,13,14,15 ring=1,1 pal=0
+ui/ui_cl01/ui03_obj_up	2	a	new=1 box=2,8,22,48 font=brush size=35 min=35 fill=6,7,9,11,12,13,14,15 ring=1,1 pal=0
+ui/ui_cl01/ui03_obj_up	10	a	new=1 box=-14,-8,22,48 font=brush size=35 min=35 fill=6,7,9,11,12,13,14,15 ring=1,1 pal=0
+ui/ui_cl01/ui03_obj_up	3	ge	new=1 box=-8,8,41,48 font=brush size=35 min=35 fill=6,7,9,11,12,13,14,15 ring=1,1 pal=0
+ui/ui_cl01/ui03_obj_up	11	ge	new=1 box=-24,-8,41,48 font=brush size=35 min=35 fill=6,7,9,11,12,13,14,15 ring=1,1 pal=0
+ui/ui_cl01/ui03_obj_up	4	Cl	new=1 box=10,8,39,48 font=brush size=35 min=35 fill=6,7,9,11,12,13,14,15 ring=1,1 pal=0
+ui/ui_cl01/ui03_obj_up	12	Cl	new=1 box=-6,-8,39,48 font=brush size=35 min=35 fill=6,7,9,11,12,13,14,15 ring=1,1 pal=0
+ui/ui_cl01/ui03_obj_up	5	ea	new=1 box=13,8,39,48 font=brush size=35 min=35 fill=6,7,9,11,12,13,14,15 ring=1,1 pal=0
+ui/ui_cl01/ui03_obj_up	13	ea	new=1 box=5,0,39,48 font=brush size=35 min=35 fill=6,7,9,11,12,13,14,15 ring=1,1 pal=0
+ui/ui_cl01/ui03_obj_up	6	r	new=1 box=18,8,19,48 font=brush size=35 min=35 fill=6,7,9,11,12,13,14,15 ring=1,1 pal=0
+ui/ui_cl01/ui03_obj_up	14	r	new=1 box=2,-8,19,48 font=brush size=35 min=35 fill=6,7,9,11,12,13,14,15 ring=1,1 pal=0
+ui/ui_cl01/ui03_obj_up	7	!	new=1 box=11,8,21,48 font=brush size=35 min=35 fill=6,7,9,11,12,13,14,15 ring=1,1 pal=0
+ui/ui_cl01/ui03_obj_up	15	!	new=1 box=-13,-8,21,48 font=brush size=35 min=35 fill=6,7,9,11,12,13,14,15 ring=1,1 pal=0
+ui/ui_cl02/ui04_obj_up	0	Metsu	objs=0-2 new=1 box=-20,0,120,64 font=brush size=32
+ui/ui_re/ui06_obj_dn	0	Keep Trying!	objs=0-1 new=1 box=40,12,144,32 font=brush size=18 sp=2 fill=4,6,8,10,12,13,14,14,15,15,15,15
+ui/ui_re/ui06_obj_dn	2	Give Up	objs=0-1 new=1 box=40,13,144,32 font=brush size=17 sp=1
+ui/ui_re/ui06_obj_up	9	Try Again?	objs=0-4 new=1 box=56,16,160,32 font=brush size=19 sp=1
+ui/ui_cl01/ui03_obj_dn	34	Tap!	box=6,21,20,9 bg=15 font=pixel fill=11 ring=0
+ui/ui_cl01/ui03_obj_dn	35	Tap!	box=6,22,20,9 bg=15 font=pixel fill=11 ring=0

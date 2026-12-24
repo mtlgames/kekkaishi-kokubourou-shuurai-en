@@ -395,7 +395,7 @@ class Screen:
         self.t = nitro.Tiles(store[self.tile_name])
         d = store[name]
         self.at = d.index(b"NRCS") + 8
-        self.w, self.h, self.fmt = struct.unpack_from("<HHH", d, self.at)
+        self.w, self.h, _, self.fmt = struct.unpack_from("<HHHH", d, self.at)  # the third is the colour mode
         if self.fmt == 1:
             raise ValueError(name + ": affine screens are not supported")
         tw, th = self.w // 8, self.h // 8
@@ -589,6 +589,15 @@ def label(bank, ci, text, o):
 
 
 def screen_label(s, text, o):
+    if "art" in o:  # a picture as big as the screen: grey = colour index, only where it is opaque
+        im = Image.open(SPECS / "art" / o["art"])
+        if im.mode != "LA" or im.size != (s.w, s.h):
+            raise ValueError("%s: %s %s, not LA %s" % (o["art"], im.mode, im.size, (s.w, s.h)))
+        grey = im.getchannel("L").tobytes()
+        for k, a in enumerate(im.getchannel("A").tobytes()):
+            if a:
+                s.set(k % s.w, k // s.w, grey[k])
+        return "art"
     x, y, w, h = rect(o["box"])
     px = {(i, j): s.get(i, j) for j in range(y, y + h) for i in range(x, x + w)}
     bg = numbers(o["bg"]) if "bg" in o else [Counter(v for _, v in px.values()).most_common(1)[0][0]]

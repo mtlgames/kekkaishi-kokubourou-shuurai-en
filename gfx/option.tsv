@@ -3,3 +3,6 @@ ui/ui_option/ui16_bg_dn.NSCR	-	Left	box=141,38,33,16 bg=14,15 fill=1
 ui/ui_option/ui16_bg_dn.NSCR	-	Right	box=186,38,33,16 bg=14,15 fill=1
 ui/ui_option/ui16_bg_dn.NSCR	-	Mic	box=41,65,66,17 bg=15,14 fill=1
 ui/ui_option/ui16_bg_dn.NSCR	-	Mic Level	box=41,98,66,17 bg=15,14 fill=1
+ui/ui_option/ui16_obj_dn	12	Back	objs=0-1
+ui/ui_option/ui16_obj_dn	14	Options	objs=0-1 font=brush size=15 fill=11,11,10,9 ring=1
+ui/ui_option/ui16_obj_up	9	Adjust the settings!	objs=0-3 new=1 box=36,16,184,32 font=brush size=17

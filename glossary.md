@@ -154,6 +154,16 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 結界コンビネーション | Kekkai Combination | | | |
 | スコアアタック | Score Attack | | | |
 | チャレンジモード | Challenge Mode | | | |
+| 修行の成果 | Training Results | | graphics | |
+| 持ち物 | Items | | graphics | |
+| 時間切れ | Time Up | | graphics | |
+| 参加プレイヤー | Participating Players | | graphics | |
+| 第N章 | Chapter N | | graphics | |
+| 黒芒楼の刺客 | Assassins of Kokuboro | | graphics | |
+| 決戦！黒芒楼 | Decisive Battle! Kokuboro | | graphics | |
+| 不穏な影 | Ominous Shadows | | graphics | |
+| がんばる！ / あきらめる | Keep Trying! / Give Up | | graphics | |
+| 天 (badge) | Ten | | graphics | |
 
 ## Decisions from earlier batches
 - Title: Kekkaishi: The Kokuboro Invasion (黒芒楼襲来). "Kokuboro" is the official spelling; D10.

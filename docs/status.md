@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate, not started. Last build (2026-12-24): Japanese text with the English letters and code patches.
+- **Phase:** 7. Insert, fit, check: not started. Last build (2026-12-24): all text and all live graphics in English, 48 scenes seen in the emulator.
 - **Done:**
   - Phase 0: hooks, guard, dump check, build and check commands, DeSmuME QA fork qa-5, xdelta3, boot route, rulings D1-D9.
   - Phase 1 (2026-12-24): notes in `docs/re/` (index in its README). The `.seq` script format is decoded with a derived table of 331
@@ -24,22 +24,28 @@ Updated at the end of every session. Keep it to what the next session needs; his
     original crashes on messages over 127 bytes (a leftover debug printf, now off): the limit is 247. All of it:
     `tools/phase5_check.py`, in the background: finished parts are skipped, two runs at once write over each other. Passed: 37 scenes,
     1,830 marker messages, 8,965 lines end inside their box.
-- **Next:** phase 6 (translate). `[n]` is the line break in `script/`, so set `NEWLINE = "[n]"` when copying `batches.py`. Widths:
-  `python tools/font.py --widths OUT.tsv`; limits per entry: its `box` field in `docs/boxes.tsv`, the smaller one if it has two;
-  `tools/phase5_check.py --gate` checks every English line in pixels.
+  - Phase 6 (2026-12-24): all 1,946 entries in English, reviewed per batch and per chapter (four story rounds, all 8 chapters `ok`;
+    Minors ticked or waived in `docs/polish.md`). Graphics: `tools/gfx.py` redraws the lettering from `gfx/*.tsv` (894 rows) at build
+    time; `gfx/*.done` has one line per live survey row, done or `kept: reason`. `gfx/art/` holds changed pixels only (title logo,
+    thank-you screens, door signs, floor plaques, credits logo; the last three groups come from `tools/gfx_signs.py`).
+    All of it: `tools/phase6_check.py`. In-game look: `tools/tour.py OUT SCENE ..` (last frame of many scenes on one sheet).
+- **Next:** phase 7. Set its `check` in `docs/status.json` (lint, control codes, `phase5_check.py --gate`, `romdiff.py` allowed ranges,
+  no `- [ ]` left in `docs/polish.md`). Then look at these, seen or reported while drawing:
+  - Object banks that grew by over 100 tiles: `ui03_obj_dn` +384, `pro_up_obj` +320, `ui29_obj_dn` +292, `epi_obj` +176, `ui21_obj_dn`
+    +160. The prologue, result, unlock and ranking scenes showed no damage; the epilogue cards after the credits were not seen.
+  - Not seen in game yet: boss names (one chunk per kanji slot, Tsu/chi/gama), BATTLE START / OVER banners, map name banners, door signs
+    and floor plaques, credits logo, thank-you screens, fight results of the mini-games.
+  - Chapter 4's card title ends close to its closing bracket; "Go with Yoshimori & Tokine!" runs over the edge of its picture.
 - **For later phases:**
-  - Phase 6: put names to the speakers `mino`, `sasori`, `kuro`, `shira`, `hitoka`, `okubi`, `sanan` (`tbl/speakers.json`, faces in
-    `file/ui/face`), then run the dump again. `unused` marks lines only in the leftover talk or in Tokine-alone stages: translate them
-    last. That is a reading of the menus, not proven for `talk_n_1_9`.
-  - Phase 6: the four mini-game rule texts share 1,184 bytes in the ARM9 (`HELP_POOL`), one takes at most 510.
-  - Phase 6: the limits of the Download Play strings and the banner title are guesses: the DS menu draws them, the emulator can't show it.
-  - Graphics: `ui21_obj_dn` holds 33 ranking titles, but the game hides 29 of them (`ranking.seq` 0x3FC, proven by flipping the flag:
-    they then show). Only the four 結界術修行・改 ones (5, 10, 20, 50 questions) are seen: draw those first, the rest is optional.
-  - Phase 6: `event.seq` from 0xCBE0 (11 lines) is a leftover no chapter reaches. The password screen and the sound test exist but
-    the game's flow never opens them. Tokine alone (player 1) is not offered either: the menus have Yoshimori with Tokine, or Masamori.
+  - The limits of the Download Play strings and the banner title are guesses: the DS menu draws them, the emulator can't show it.
+  - Kept in Japanese: 29 ranking titles the game hides (`ranking.seq` 0x3FC), the password screen (never opened), wall calligraphy, box
+    labels, the faint daruma, tiny marks in the sepia screenshots of the credits.
+  - `event.seq` from 0xCBE0 (11 lines) is a leftover no chapter reaches. The password screen and the sound test exist but the game's flow
+    never opens them. Tokine alone (player 1) is not offered either: the menus have Yoshimori with Tokine, or Masamori.
   - Phase 8: `open_all` shows the first of seven unlock messages, `epilogue` one page of the credits: run them with `--var TAP=1
     --var STAY=1` or more frames to see the rest.
-  - Settle the 19 graphics readings marked `[?]` against the script text before drawing.
+  - `qa_gate.py` dates a verdict by when it first saw its text: two rounds with the same wording read as no current verdict. Name the
+    round in the note.
 - **Open bugs:** none.
 - **Waiting on the user:** nothing blocking.
   - The four Download Play mini-game ROMs are signed. Default: leave them Japanese, because editing one makes a real DS refuse the
