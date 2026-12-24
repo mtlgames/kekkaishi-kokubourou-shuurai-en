@@ -38,7 +38,7 @@
    "group": "event",
    "box": "story",
    "jp": "先に見つけたら、[n]私がまた仕留めちゃうわね。",
-   "en": "If we find it first, I'll just[n]end up finishing it off again."
+   "en": "If we find it first, I'll just[n]end up getting the kill again."
   },
   {
    "id": "event:bc0",
@@ -374,7 +374,7 @@
    "group": "event",
    "box": "story",
    "jp": "俺は時音を二度と[n]傷つけないために戦う。[n]それで十分だ！！[n]",
-   "en": "I fight so that Tokine never gets hurt[n]again. That's all the reason I need!!"
+   "en": "I fight so I'll never let Tokine get hurt[n]again. That's all the reason I need!!"
   },
   {
    "id": "event:30a0",
@@ -1086,7 +1086,7 @@
    "group": "event",
    "box": "story",
    "jp": "ケガは大丈夫か？",
-   "en": "Are your wounds okay?"
+   "en": "How're those wounds? You okay?"
   },
   {
    "id": "event:8334",
@@ -1622,7 +1622,7 @@
    "group": "event",
    "box": "story",
    "jp": "…分かった。[n]いいだろう。",
-   "en": "...Understood. Very well."
+   "en": "...I see. Very well."
   },
   {
    "id": "event:c43c",
@@ -1654,7 +1654,7 @@
    "group": "event",
    "box": "story",
    "jp": "道をつなげるのに[n]時間を食うかもしれない。",
-   "en": "Connecting a path may[n]take up some time."
+   "en": "Connecting a path may take some time."
   },
   {
    "id": "event:c774",
@@ -1670,7 +1670,7 @@
    "group": "event",
    "box": "story",
    "jp": "この場所がベスト！[n]あとは…。",
-   "en": "this is the best place! All that remains..."
+   "en": "there is no better place[n]than this! All that remains..."
   },
   {
    "id": "event:c8cc",

@@ -582,7 +582,7 @@
    "in": "0_9 1_9 2_8",
    "box": "story",
    "jp": "行っちまった…。",
-   "en": "She's gone..."
+   "en": "She ran off..."
   },
   {
    "id": "talk_n_0_9:23ba8",
@@ -678,7 +678,7 @@
    "in": "0_9 1_9 2_8",
    "box": "story",
    "jp": "あなたたちの力って本来、[n]壊すよりもっと面白いこと[n]できるのに…。[n]",
-   "en": "That power of yours was[n]meant for things so much[n]more amusing than breaking..."
+   "en": "The power you people have[n]was meant for things so much[n]more amusing than breaking..."
   },
   {
    "id": "talk_n_0_9:24734",
@@ -798,7 +798,7 @@
    "in": "0_9 1_9 2_8",
    "box": "story",
    "jp": "あんのバカタレがぁ！！[n]自ら黒芒楼につかまりおって！",
-   "en": "That blasted NUMBSKULL!! Letting[n]Kokuboro capture him of his own accord!"
+   "en": "That blasted NUMBSKULL!! Getting himself[n]captured by Kokuboro on purpose!"
   },
   {
    "id": "talk_n_0_9:25874",
@@ -846,7 +846,7 @@
    "in": "0_9 1_9 2_8",
    "box": "story",
    "jp": "大体君さぁ、[n]つもりになってるだけで、",
-   "en": "I mean, c'mon, you only[n]thought you knew him, y'know?"
+   "en": "I mean, c'mon, you've[n]just been kidding yourself."
   },
   {
    "id": "talk_n_0_9:2602c",

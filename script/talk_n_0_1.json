@@ -1838,7 +1838,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 1_4 2_4",
    "box": "bubble story",
    "jp": "よっしゃあ！[n]落ちてきた！",
-   "en": "All riiight![n]Here it comes!"
+   "en": "All riiight! He[n]knocked it down!"
   },
   {
    "id": "talk_n_0_1:141e8",
@@ -1926,7 +1926,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "お前なんかがあ[n]いつのこと[n]分かったような[n]口を[n]聞くんじゃねぇー[n]",
-   "en": "Don't you talk[n]about him like[n]you've got him[n]all figured out!"
+   "en": "Don't you dare[n]talk like a guy[n]like you could[n]ever get him!"
   },
   {
    "id": "talk_n_0_1:14d54",
@@ -1982,7 +1982,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "もう少しで自由[n]になれたのに、[n]何一つ捨てられ[n]なかった。",
-   "en": "He was this close[n]to being free,[n]and he couldn't[n]throw away[n]a single thing."
+   "en": "He was this[n]close to being[n]free, and he[n]couldn't cut away[n]a single thing."
   },
   {
    "id": "talk_n_0_1:15390",
@@ -4206,7 +4206,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "何故だ？[n]何故俺が、[n]こんな不自由な奴らに負ける？[n]",
-   "en": "Why? Why would I lose to[n]people as unfree as these?"
+   "en": "Why? Why would I lose[n]to people this tied down?"
   },
   {
    "id": "talk_n_0_1:27fec",
@@ -4254,7 +4254,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "この体が今より無駄に熱を[n]持ってたあの頃、",
-   "en": "Back when this body held so much[n]more useless heat than it does now..."
+   "en": "From back when this body held so much[n]more useless heat than it does now..."
   },
   {
    "id": "talk_n_0_1:283f4",
@@ -4262,7 +4262,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "一番確かだと思っていた[n]ものに似ている。[n]刀で人を斬る刹那の感覚…[n]",
-   "en": "...it's like the thing I was surest[n]of. The feel of that instant when[n]my sword cut someone down..."
+   "en": "...it's like the one thing I was[n]sure of. That split second when[n]my sword cut someone down..."
   },
   {
    "id": "talk_n_0_1:284a0",
@@ -5158,7 +5158,7 @@
    "in": "0_1 1_1 2_1",
    "box": "story",
    "jp": "そうなのか。",
-   "en": "Oh, is that how it works?"
+   "en": "Huh. So that's how it works."
   },
   {
    "id": "talk_n_0_1:2fa88",
@@ -5366,7 +5366,7 @@
    "in": "0_1 1_1 2_1",
    "box": "story",
    "jp": "で、でもパワー以外じゃ、[n]ハニーも負けてないぜ。",
-   "en": "B-But when it comes to anything but[n]power, Honey's every bit as good."
+   "en": "B-But take away raw power,[n]and Honey's every bit as good."
   },
   {
    "id": "talk_n_0_1:31760",

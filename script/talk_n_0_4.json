@@ -166,7 +166,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "裏会の人間なら力を使う[n]時と場所は選びなさい。",
-   "en": "If you're with the Shadow[n]Organization, choose the time[n]and place to use your power."
+   "en": "If you're with the Shadow[n]Organization, pick a better time[n]and place to use your power."
   },
   {
    "id": "talk_n_0_4:2e0ac",
@@ -550,7 +550,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "あたしが先に[n]妖を見つけ出してやるから[n]奴の目の前で倒してやりな。[n]",
-   "en": "I'll sniff out the ayakashi first, so you[n]go and beat it right before his eyes."
+   "en": "I'll sniff out the ayakashi first, so you go[n]and take it down right before his eyes."
   },
   {
    "id": "talk_n_0_4:313a0",

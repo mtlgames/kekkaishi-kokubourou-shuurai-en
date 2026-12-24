@@ -206,7 +206,7 @@
    "in": "0_5 1_5 2_5",
    "box": "story",
    "jp": "じゃ、俺は見学させて[n]もらうんで。",
-   "en": "Well, I'll just sit back and watch, y'know?"
+   "en": "Well, I'll just sit back and watch, thanks."
   },
   {
    "id": "talk_n_0_5:2e91c",
@@ -326,7 +326,7 @@
    "in": "0_5 1_5 2_5",
    "box": "story",
    "jp": "仕方ないわ。[n]まずは高等部に戻って[n]グラウンドに向かいましょ。[n]",
-   "en": "It can't be helped. Let's go[n]back to the high school first,[n]then head for the sports field."
+   "en": "We've got no choice. Let's go[n]back to the high school first,[n]then head for the sports field."
   }
  ]
 }
