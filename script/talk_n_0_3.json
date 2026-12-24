@@ -6,7 +6,7 @@
    "in": "0_3 1_3 2_3",
    "box": "story",
    "jp": "！！",
-   "en": ""
+   "en": "!!"
   },
   {
    "id": "talk_n_0_3:2d15c",
@@ -170,7 +170,7 @@
   },
   {
    "id": "talk_n_0_3:2e730",
-   "speaker": "shira",
+   "speaker": "Shirahago",
    "in": "0_3 1_3 2_3",
    "box": "story",
    "jp": "おい、まだか！[n]まだなのか！？[n]もういいだろう！！[n]",
@@ -186,7 +186,7 @@
   },
   {
    "id": "talk_n_0_3:2e888",
-   "speaker": "shira",
+   "speaker": "Shirahago",
    "in": "0_3 1_3 2_3",
    "box": "story",
    "jp": "早く…しろ…[n]俺は気が長くない。",

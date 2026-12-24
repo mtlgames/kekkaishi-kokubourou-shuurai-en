@@ -590,7 +590,7 @@
    "group": "event",
    "box": "story",
    "jp": "…",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "event:4574",
@@ -638,7 +638,7 @@
    "group": "event",
    "box": "story",
    "jp": "…",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "event:497c",
@@ -686,7 +686,7 @@
    "group": "event",
    "box": "story",
    "jp": "！！",
-   "en": ""
+   "en": "!!"
   },
   {
    "id": "event:5708",
@@ -982,7 +982,7 @@
    "group": "event",
    "box": "story",
    "jp": "…",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "event:7948",
@@ -1070,7 +1070,7 @@
    "group": "event",
    "box": "story",
    "jp": "？",
-   "en": ""
+   "en": "?"
   },
   {
    "id": "event:80ac",
@@ -1222,7 +1222,7 @@
    "group": "event",
    "box": "story",
    "jp": "…",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "event:9108",
@@ -1366,7 +1366,7 @@
    "group": "event",
    "box": "story",
    "jp": "！",
-   "en": ""
+   "en": "!"
   },
   {
    "id": "event:a0b8",
@@ -1374,7 +1374,7 @@
    "group": "event",
    "box": "story",
    "jp": "…",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "event:a164",
@@ -1398,7 +1398,7 @@
    "group": "event",
    "box": "story",
    "jp": "………",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "event:a3a0",
@@ -1482,7 +1482,7 @@
   },
   {
    "id": "event:b520",
-   "speaker": "Hime",
+   "speaker": "Princess",
    "group": "event",
    "box": "story",
    "jp": "白！",
@@ -1490,7 +1490,7 @@
   },
   {
    "id": "event:b5cc",
-   "speaker": "Hime",
+   "speaker": "Princess",
    "group": "event",
    "box": "story",
    "jp": "本当に、本当に烏森へ行ける[n]のね！？",
@@ -1506,7 +1506,7 @@
   },
   {
    "id": "event:b724",
-   "speaker": "Hime",
+   "speaker": "Princess",
    "group": "event",
    "box": "story",
    "jp": "言われなくたって[n]大して動けないわよ！",
@@ -1614,7 +1614,7 @@
    "group": "event",
    "box": "story",
    "jp": "…",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "event:c390",
@@ -1700,7 +1700,7 @@
   },
   {
    "id": "event:ce50",
-   "speaker": "mino",
+   "speaker": "Mino",
    "group": "event",
    "unused": true,
    "box": "story",
@@ -1718,7 +1718,7 @@
   },
   {
    "id": "event:cfe0",
-   "speaker": "mino",
+   "speaker": "Mino",
    "group": "event",
    "unused": true,
    "box": "story",
@@ -1745,7 +1745,7 @@
   },
   {
    "id": "event:d254",
-   "speaker": "mino",
+   "speaker": "Mino",
    "group": "event",
    "unused": true,
    "box": "story",
@@ -1772,7 +1772,7 @@
   },
   {
    "id": "event:d490",
-   "speaker": "mino",
+   "speaker": "Mino",
    "group": "event",
    "unused": true,
    "box": "story",

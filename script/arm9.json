@@ -5,98 +5,98 @@
    "group": "help1",
    "box": "help",
    "jp": "結界に向かって飛ぶ限を地上に落と[n]さないように上手く結界を作って飛[n]ばし続けるゲームです。３回失敗す[n]ると終了です。一度に作れる結界数[n]には限界があり、開始時のキャラク[n]タによって異なります。ゲーム中ア[n]イテムが出現しタッチすることで獲[n]得できます。限は、一定反射毎にス[n]ピードが速くなります。[n]",
-   "en": ""
+   "en": "Put up kekkai so that Gen, who flies at[n]them, bounces and never falls to the[n]ground. Three misses end the game.[n]How many kekkai you can have at[n]once is limited and depends on your[n]character. Touch items to collect them.[n]Gen speeds up after every few bounces."
   },
   {
    "id": "arm9:20378e4",
    "group": "help2",
    "box": "help",
    "jp": "空に舞い上げた岩を結界の力で弾き[n]飛ばし、地面に落とさないようにし[n]ます。一度に作れる結界は二つまで[n]なので慎重に落下地点に結界を作り[n]ましょう。作る場所を間違えた時は[n]もう一度結界をタッチすることで消[n]せます。地面すれすれに結界を作っ[n]た方が飛び方も大きく高得点です。[n]３回地面に落とすと終了です。",
-   "en": ""
+   "en": "Bounce the rock off kekkai to keep it in[n]the air. You can only have two at a time,[n]so place them with care. Touch a kekkai[n]again to remove it. One just above the[n]ground sends the rock higher and scores[n]more. Drop it three times and it's over."
   },
   {
    "id": "arm9:20378dc",
    "group": "help3",
    "box": "help",
    "jp": "上画面にお手本の結界の絵が出るの[n]で下画面にタッチペンでタッチして[n]結界を作り、同じ形の絵にします。[n]結界を作る場所を間違えたらもう一[n]度結界をタッチすることで消すこと[n]ができます。お手本と同じ形ができ[n]たら右下の完成アイコンをタッチし[n]ます。５～５０問出題され、最後に[n]全問完成までの時間が表示されます",
-   "en": ""
+   "en": "The upper screen shows a pattern[n]of kekkai. Copy it on the lower screen[n]with the stylus. Touch a kekkai again to[n]remove it. When the two match, touch[n]Done at the lower right. After 5 to[n]50 questions you see your total time."
   },
   {
    "id": "arm9:20378e0",
    "group": "help4",
    "box": "help",
    "jp": "おそいくるＧ（彼奴）をラテン系式[n]神の情熱のトルネードで退治します[n]十字ボタン（右利き設定の場合）で[n]移動、下画面をタッチペンでこする[n]と情熱のトルネードがでます。トル[n]ネードは精神力を消耗しますので精[n]神力が無くならないように注意して[n]ください。勢い余ってテーブルから[n]落ちないようにも注意してください",
-   "en": ""
+   "en": "Exorcise G (you know, THAT bug) with the[n]Latin shikigami's Tornado of Passion! Move[n]with the +Control Pad (if right-handed),[n]rub the lower screen with the stylus[n]for a tornado. It uses up spirit, so don't[n]run out, and don't rush off the table!"
   },
   {
    "id": "arm9:20c32a4",
    "group": "lobby",
    "box": "lobby_title",
    "jp": "けっかいし こくぼうろうしゅうらい",
-   "en": ""
+   "en": "Kekkaishi: The Kokuboro Invasion"
   },
   {
    "id": "arm9:20c32a8",
    "group": "lobby",
    "box": "lobby_text",
    "jp": "けっかいじゅつしゅぎょう・かい[n]てほんのとおりにすばやくけっかいをつくれ！",
-   "en": ""
+   "en": "Kekkai Training Plus[n]Copy the pattern, fast!"
   },
   {
    "id": "arm9:20c32e0",
    "group": "lobby",
    "box": "lobby_title",
    "jp": "けっかいし こくぼうろうしゅうらい",
-   "en": ""
+   "en": "Kekkaishi: The Kokuboro Invasion"
   },
   {
    "id": "arm9:20c32e4",
    "group": "lobby",
    "box": "lobby_text",
    "jp": "じょうねつのトルネード[n]G（きゃつ）をしきがみでやっつけろ！",
-   "en": ""
+   "en": "Tornado of Passion[n]Fight G with a shikigami!"
   },
   {
    "id": "arm9:20c331c",
    "group": "lobby",
    "box": "lobby_title",
    "jp": "けっかいし こくぼうろうしゅうらい",
-   "en": ""
+   "en": "Kekkaishi: The Kokuboro Invasion"
   },
   {
    "id": "arm9:20c3320",
    "group": "lobby",
    "box": "lobby_text",
    "jp": "けっかいリフティング[n]いわをけっかいでたかくとばしつづけろ！",
-   "en": ""
+   "en": "Kekkai Juggling[n]Keep the rock in the air!"
   },
   {
    "id": "arm9:20c3358",
    "group": "lobby",
    "box": "lobby_title",
    "jp": "けっかいし こくぼうろうしゅうらい",
-   "en": ""
+   "en": "Kekkaishi: The Kokuboro Invasion"
   },
   {
    "id": "arm9:20c335c",
    "group": "lobby",
    "box": "lobby_text",
    "jp": "けっかいコンビネーション[n]けっかいでししおげんをはねかえせ！",
-   "en": ""
+   "en": "Kekkai Combination[n]Bounce Gen Shishio back!"
   },
   {
    "id": "arm9:20c3394",
    "group": "lobby",
    "box": "lobby_title",
    "jp": "けっかいし こくぼうろうしゅうらい",
-   "en": ""
+   "en": "Kekkaishi: The Kokuboro Invasion"
   },
   {
    "id": "arm9:20c3398",
    "group": "lobby",
    "box": "lobby_text",
    "jp": "ふたりですべてのボスをたおすまでのじかんをきそえ！",
-   "en": ""
+   "en": "Race to beat all bosses together!"
   }
  ]
 }

@@ -173,7 +173,7 @@
   },
   {
    "id": "talk_n_1_9:6da4",
-   "speaker": "kuro",
+   "speaker": "Kurohime",
    "in": "1_9",
    "unused": true,
    "box": "bubble",
@@ -182,7 +182,7 @@
   },
   {
    "id": "talk_n_1_9:6e8c",
-   "speaker": "kuro",
+   "speaker": "Kurohime",
    "in": "1_9",
    "unused": true,
    "box": "bubble",
@@ -191,7 +191,7 @@
   },
   {
    "id": "talk_n_1_9:6fbc",
-   "speaker": "kuro",
+   "speaker": "Kurohime",
    "in": "1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "もうちょっと[n]じゃないかぁ。",
@@ -199,7 +199,7 @@
   },
   {
    "id": "talk_n_1_9:70a4",
-   "speaker": "kuro",
+   "speaker": "Kurohime",
    "in": "1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "しっかりしな！",
@@ -207,7 +207,7 @@
   },
   {
    "id": "talk_n_1_9:731c",
-   "speaker": "kuro",
+   "speaker": "Kurohime",
    "in": "1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "くさ～い！[n]くさい！",
@@ -242,7 +242,7 @@
   },
   {
    "id": "talk_n_1_9:7774",
-   "speaker": "kuro",
+   "speaker": "Kurohime",
    "in": "1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "くさ～い！",
@@ -259,7 +259,7 @@
   },
   {
    "id": "talk_n_1_9:79c4",
-   "speaker": "kuro",
+   "speaker": "Kurohime",
    "in": "1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "早くやっつけて[n]おくれ！[n]くさ～い！",
@@ -276,7 +276,7 @@
   },
   {
    "id": "talk_n_1_9:7e2c",
-   "speaker": "kuro",
+   "speaker": "Kurohime",
    "in": "1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "落ちないように[n]注意しなよ！[n]ヤツらの体当り[n]にもねぇ。",
@@ -293,7 +293,7 @@
   },
   {
    "id": "talk_n_1_9:807c",
-   "speaker": "kuro",
+   "speaker": "Kurohime",
    "in": "1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "しっかりおし！[n]飛行パターンを[n]読むんだよ！",
@@ -310,7 +310,7 @@
   },
   {
    "id": "talk_n_1_9:82cc",
-   "speaker": "kuro",
+   "speaker": "Kurohime",
    "in": "1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "いや、逃げたん[n]じゃない。離れ[n]た位置から攻撃[n]してくるよ！[n]気をつけな！[n]",
@@ -327,7 +327,7 @@
   },
   {
    "id": "talk_n_1_9:851c",
-   "speaker": "kuro",
+   "speaker": "Kurohime",
    "in": "1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "ヤツに近づかな[n]いと、正確に[n]攻撃できない[n]よ！さぁ！上空[n]へ追いかけな！[n]",
@@ -344,7 +344,7 @@
   },
   {
    "id": "talk_n_1_9:876c",
-   "speaker": "kuro",
+   "speaker": "Kurohime",
    "in": "1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "いっしゅんの[n]スキをつくんだ[n]よ！",
@@ -361,7 +361,7 @@
   },
   {
    "id": "talk_n_1_9:8c0c",
-   "speaker": "kuro",
+   "speaker": "Kurohime",
    "in": "1_9",
    "unused": true,
    "box": "bubble",
@@ -370,7 +370,7 @@
   },
   {
    "id": "talk_n_1_9:8cf4",
-   "speaker": "kuro",
+   "speaker": "Kurohime",
    "in": "1_9",
    "unused": true,
    "box": "bubble",
@@ -379,7 +379,7 @@
   },
   {
    "id": "talk_n_1_9:8e5c",
-   "speaker": "kuro",
+   "speaker": "Kurohime",
    "in": "1_9",
    "unused": true,
    "box": "bubble",
@@ -388,7 +388,7 @@
   },
   {
    "id": "talk_n_1_9:8fc4",
-   "speaker": "kuro",
+   "speaker": "Kurohime",
    "in": "1_9",
    "unused": true,
    "box": "bubble",
@@ -397,7 +397,7 @@
   },
   {
    "id": "talk_n_1_9:90ac",
-   "speaker": "kuro",
+   "speaker": "Kurohime",
    "in": "1_9",
    "unused": true,
    "box": "bubble",
@@ -406,7 +406,7 @@
   },
   {
    "id": "talk_n_1_9:9194",
-   "speaker": "kuro",
+   "speaker": "Kurohime",
    "in": "1_9",
    "unused": true,
    "box": "bubble",
@@ -415,7 +415,7 @@
   },
   {
    "id": "talk_n_1_9:92fc",
-   "speaker": "kuro",
+   "speaker": "Kurohime",
    "in": "1_9",
    "unused": true,
    "box": "bubble",
@@ -424,7 +424,7 @@
   },
   {
    "id": "talk_n_1_9:9464",
-   "speaker": "kuro",
+   "speaker": "Kurohime",
    "in": "1_9",
    "unused": true,
    "box": "bubble",
@@ -433,7 +433,7 @@
   },
   {
    "id": "talk_n_1_9:954c",
-   "speaker": "kuro",
+   "speaker": "Kurohime",
    "in": "1_9",
    "unused": true,
    "box": "bubble",
@@ -442,7 +442,7 @@
   },
   {
    "id": "talk_n_1_9:9634",
-   "speaker": "kuro",
+   "speaker": "Kurohime",
    "in": "1_9",
    "unused": true,
    "box": "bubble",
@@ -451,7 +451,7 @@
   },
   {
    "id": "talk_n_1_9:979c",
-   "speaker": "kuro",
+   "speaker": "Kurohime",
    "in": "1_9",
    "unused": true,
    "box": "bubble",
@@ -460,7 +460,7 @@
   },
   {
    "id": "talk_n_1_9:9884",
-   "speaker": "kuro",
+   "speaker": "Kurohime",
    "in": "1_9",
    "unused": true,
    "box": "bubble",
@@ -469,7 +469,7 @@
   },
   {
    "id": "talk_n_1_9:99ec",
-   "speaker": "kuro",
+   "speaker": "Kurohime",
    "in": "1_9",
    "unused": true,
    "box": "bubble",
@@ -478,7 +478,7 @@
   },
   {
    "id": "talk_n_1_9:9ad4",
-   "speaker": "kuro",
+   "speaker": "Kurohime",
    "in": "1_9",
    "unused": true,
    "box": "bubble",
@@ -487,15 +487,15 @@
   },
   {
    "id": "talk_n_1_9:9bbc",
-   "speaker": "kuro",
+   "speaker": "Kurohime",
    "in": "1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "…。",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "talk_n_1_9:9ca4",
-   "speaker": "kuro",
+   "speaker": "Kurohime",
    "in": "1_9",
    "unused": true,
    "box": "bubble",
@@ -504,7 +504,7 @@
   },
   {
    "id": "talk_n_1_9:9d8c",
-   "speaker": "kuro",
+   "speaker": "Kurohime",
    "in": "1_9",
    "unused": true,
    "box": "bubble",
@@ -513,7 +513,7 @@
   },
   {
    "id": "talk_n_1_9:9e74",
-   "speaker": "kuro",
+   "speaker": "Kurohime",
    "in": "1_9",
    "unused": true,
    "box": "bubble",
@@ -531,11 +531,11 @@
   },
   {
    "id": "talk_n_1_9:a0c4",
-   "speaker": "kuro",
+   "speaker": "Kurohime",
    "in": "1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "……。",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "talk_n_1_9:a1ac",
@@ -737,7 +737,7 @@
   },
   {
    "id": "talk_n_1_9:bbcc",
-   "speaker": "kuro",
+   "speaker": "Kurohime",
    "in": "1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "良守がよく飲ん[n]でるって？[n]へぇ。",
@@ -844,11 +844,11 @@
   },
   {
    "id": "talk_n_1_9:d3ec",
-   "speaker": "kuro",
+   "speaker": "Kurohime",
    "in": "1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "………。",
-   "en": ""
+   "en": "..."
   },
   {
    "id": "talk_n_1_9:d4d4",
