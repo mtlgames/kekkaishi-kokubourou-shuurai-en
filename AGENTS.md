@@ -5,7 +5,7 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 ## Commands (run from repo root)
 - Hooks:    `git config core.hooksPath tools/hooks` (once per clone)
 - Build:    `python -X utf8 build.py`        -> build/kekkaishi_en.nds (checks the dump against `rom.sha1` first)
-- Check:    `python -X utf8 tools/check.py`  (tests; add `batches.py check` in phase 6; the pre-commit hook runs this)
+- Check:    `python -X utf8 tools/check.py`  (tests and text lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/kekkaishi_en.nds --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - Setup:    `python -X utf8 tools/phase0_check.py` (doctor.py + smoke, no shell substitution)
 - Warp:     `emu.py ROM --out DIR --script tools/debug/warp.lua --var "SCENE='event_s3'" --frames 9000 --shot-every 60 --sheet` (scenes: `tools/debug/scenes.tsv`; all of them, saves and viewer: `tools/phase2_check.py`); never ask the user to play to a scene

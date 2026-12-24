@@ -35,3 +35,6 @@ One line each: the reference file it belongs in, then the fact.
   build that repoints strings breaks it.
 - `pipeline.md` §Width gate: `boxes.py` has no way to say "drawn by the console's own menu" (DS banner title, Download Play list): these need
   a row without a shot; here `tools/phase5_check.py` leaves them out and prints their names.
+- `pipeline.md` §Checks: a NDS build moves every file, so `romdiff.py` over the whole image says little and is slow: give it the bytes before
+  the first file, and compare files one by one. For redrawn graphics, compare every cell and screen of a touched tile file with the
+  original and fail on any that no redraw row names (`tests/test_redraw.py`).

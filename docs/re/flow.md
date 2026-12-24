@@ -42,3 +42,9 @@ stage when flag 3DF is set; what sets it is not worked out. The game offers two 
 End any running screen with an answer: write `G+0x74`, then `SYS+0x2C` = 0x80. For modes the menus don't offer, patch the four
 constants of the options branch (`0x2027668`, `74`, `80`, `88`): it runs one mode with r0-r2 and returns to the main menu.
 Win or lose a stage: set status bit 0x1000000 or 0x2000000 and `G+0x1FC` = 0x1E.
+Boss talk and name card in any stage: flag 110 clear, `G+0x200` = boss, `G+0xC` = 5, `G+8` = 0 (what `0x2022BF4` does; the states are at
+`0x2020D84`, the card is the task `0x2090710`). Bosses: 2 Tsuchigama, 3 Sasorigama, 4 Shirahago, 5 Okubiguruma, 6 the Four, 7 Raizo,
+8 Gagin, 10 Kaguro; 1 and 9 have no card.
+
+The epilogue's narration cards (`epi_obj`) are a leftover: `epilogue.seq` creates them hidden (`6.3 vN 32 1`) and never shows them
+(`6.3 vN 32 2`, as the prologue does). The credits run about 13,500 frames, any tap skips them, and the main menu follows.

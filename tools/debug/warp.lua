@@ -126,6 +126,14 @@ for p = 0, 2 do
   menu("retry_p" .. p, RETRY, start, { player = p, story = 1, during = { [STAGE] = finish(0x2000000) } })
 end
 
+-- boss name card: what the stage itself does when it reaches a boss (0x2022BF4); flag 110 would skip the card (0x2020FC8)
+for _, b in ipairs({ 2, 3, 4, 5, 6, 7, 8, 10 }) do  -- 1 and 9 have no card (0x20908D4)
+  menu("boss_" .. b, STAGE, function() file(0, 1); flag(0x80, true); return 0 end, { player = 0, story = 1, done = 400, ready = function(n)
+    if n == 300 then flag(0x110, false); wr(G(0x200), b); wr(G(0xC), 5); wr(G(8), 0) end
+    return n > 300
+  end })
+end
+
 local sc = SCENE and S[SCENE]
 if SCENE and SCENE ~= "" and not sc then error("warp.lua: no scene " .. tostring(SCENE)) end
 local prev, ran, there, last = nil, 0, 0, nil

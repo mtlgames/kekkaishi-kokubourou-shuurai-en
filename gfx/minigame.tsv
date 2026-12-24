@@ -11,12 +11,12 @@ mini_game/mini_g_1/mini_g_dn_0	2		objs=0-3 box=22,9,6,2 bg=7
 mini_game/mini_g_1/mini_g_dn_0	2		objs=0-3 box=17,11,16,2 bg=7
 mini_game/mini_g_1/mini_g_dn_0	2		objs=0-3 box=17,24,17,2 bg=7
 mini_game/mini_g_1/mini_g_dn_0	4	Complete	objs=0-1 size=32 font=brush fill=4,4,6,7,8,9,10,12,13 ring=2,15
-mini_game/mini_g_1/mini_g_dn_0	10	50 Questions	new=1 box=-14,0,104,34 size=17 fill=15 ring=1
-mini_game/mini_g_1/mini_g_dn_0	5	5 Questions	new=1 box=-18,0,104,34 size=17 fill=15 ring=1
-mini_game/mini_g_1/mini_g_dn_0	6	10 Questions	new=1 box=-14,0,104,34 size=17 fill=15 ring=1
-mini_game/mini_g_1/mini_g_dn_0	7	20 Questions	new=1 box=-14,0,104,34 size=17 fill=15 ring=1
-mini_game/mini_g_1/mini_g_dn_0	8	30 Questions	new=1 box=-14,0,104,34 size=17 fill=15 ring=1
-mini_game/mini_g_1/mini_g_dn_0	9	40 Questions	new=1 box=-14,0,104,34 size=17 fill=15 ring=1
+mini_game/mini_g_1/mini_g_dn_0	10	50 Questions	new=1 box=-3,0,84,34 font=narrow size=18 fill=15 ring=1
+mini_game/mini_g_1/mini_g_dn_0	5	5 Questions	new=1 box=-12,0,84,34 font=narrow size=18 fill=15 ring=1
+mini_game/mini_g_1/mini_g_dn_0	6	10 Questions	new=1 box=-4,0,84,34 font=narrow size=18 fill=15 ring=1
+mini_game/mini_g_1/mini_g_dn_0	7	20 Questions	new=1 box=-3,0,84,34 font=narrow size=18 fill=15 ring=1
+mini_game/mini_g_1/mini_g_dn_0	8	30 Questions	new=1 box=-3,0,84,34 font=narrow size=18 fill=15 ring=1
+mini_game/mini_g_1/mini_g_dn_0	9	40 Questions	new=1 box=-3,0,84,34 font=narrow size=18 fill=15 ring=1
 mini_game/mini_g_1/mini_g_up_0	5	Questions: 50	new=1 box=0,0,121,36 size=17 fill=1 ring=15
 mini_game/mini_g_1/mini_g_up_0	0	Questions: 5	new=1 box=0,0,121,36 size=17 fill=1 ring=15
 mini_game/mini_g_1/mini_g_up_0	1	Questions: 10	new=1 box=0,0,121,36 size=17 fill=1 ring=15

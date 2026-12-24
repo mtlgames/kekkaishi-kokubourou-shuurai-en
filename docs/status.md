@@ -2,14 +2,14 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check: not started. Last build (2026-12-24): all text and all live graphics in English, 48 scenes seen in the emulator.
+- **Phase:** 8. QA in the emulator: not started. Last build (2026-12-24): all text and all live graphics in English, phase 7 checks pass.
 - **Done:**
   - Phase 0: hooks, guard, dump check, build and check commands, DeSmuME QA fork qa-5, xdelta3, boot route, rulings D1-D9.
   - Phase 1 (2026-12-24): notes in `docs/re/` (index in its README). The `.seq` script format is decoded with a derived table of 331
     commands (`tbl/seq_ops.json`), all 56 non-empty scripts walk without an error and every Japanese string in them is accounted for
     (`tests/test_seq.py`). Text encoding, control codes, fonts, drawing path, pointers and free space are recorded. The survey of text
     drawn as graphics has 531 rows in 106 files (`docs/re/graphics-text.tsv`).
-  - Phase 2 (2026-12-24): `tools/debug/`. `warp.lua` reaches 101 scenes from a cold boot in a few hundred frames (every menu, chapter
+  - Phase 2 (2026-12-24): `tools/debug/`. `warp.lua` reaches 109 scenes from a cold boot in a few hundred frames (every menu, chapter
     card, story talk, stage per player, result, retry, mini-game, ranking, error, ending; `scenes.tsv`), states and proof shots in
     `work/states/`. `view.py` shows any of the 1,676 distinct messages in the game's box. `save.py` edits saves (format in
     `docs/re/files.md`). How it works: `docs/re/flow.md`. All of it: `tools/phase2_check.py`. It skips finished parts, but any edit to `warp.lua` or `view.lua` makes the viewer
@@ -30,12 +30,16 @@ Updated at the end of every session. Keep it to what the next session needs; his
     thank-you screens, door signs, floor plaques, credits logo; the last three groups come from `tools/gfx_signs.py`).
     All of it: `tools/phase6_check.py`; re-run it after any `glossary.md` edit (every row is enforced on dialogue; a graphics-only
     term that is also a common word gets a suffix, `持ち物 (menu label)`). In-game look: `tools/tour.py OUT SCENE ..` (last frame of many scenes on one sheet).
-- **Next:** phase 7. Set its `check` in `docs/status.json` (lint, control codes, `phase5_check.py --gate`, `romdiff.py` allowed ranges,
-  no `- [ ]` left in `docs/polish.md`). Then look at these, seen or reported while drawing:
-  - Object banks that grew by over 100 tiles: `ui03_obj_dn` +384, `pro_up_obj` +320, `ui29_obj_dn` +292, `epi_obj` +176, `ui21_obj_dn`
-    +160. The prologue, result, unlock and ranking scenes showed no damage; the epilogue cards after the credits were not seen.
-  - Not seen in game yet: boss names (one chunk per kanji slot, Tsu/chi/gama), BATTLE START / OVER banners, map name banners, door signs
-    and floor plaques, credits logo, thank-you screens, fight results of the mini-games.
+  - Phase 7 (2026-12-24): `tools/phase7_check.py` (40 s). `tests/test_redraw.py`: `romdiff.py` finds no write outside the allowed ranges,
+    and no sprite, screen or file changes that `gfx/*.tsv` doesn't name. `tests/test_insert.py`: every pointer of the English build shows
+    its English. Seen in game: whole credits with logo, map banners, BATTLE START, all eight boss cards (new scenes `boss_2` ..
+    `boss_10`), first question of Kekkai Training Plus. Fixed: the "10 Questions" labels ran over their markers, "Produced by" sat too
+    far left.
+- **Next:** phase 8. `warp.lua` and the build changed, so `tools/phase2_check.py` shows every scene and message again (background).
+  Look at these:
+  - Not seen in game yet: BATTLE OVER banner, door signs and floor plaques, thank-you screens, results of the mini-games.
+  - Lettering that may be hard to read: the brush face on menu buttons (`e` and `a` look alike in "Kekkai", `t` like `f` in "Metsu"), and
+    the label face at size 17 or less, where the dot of `i` runs into its stem. `font=narrow` fixed it for "10 Questions".
   - Chapter 4's card title ends close to its closing bracket; "Go with Yoshimori & Tokine!" runs over the edge of its picture.
 - **For later phases:**
   - The limits of the Download Play strings and the banner title are guesses: the DS menu draws them, the emulator can't show it.
@@ -43,8 +47,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
     labels, the faint daruma, tiny marks in the sepia screenshots of the credits.
   - `event.seq` from 0xCBE0 (11 lines) is a leftover no chapter reaches. The password screen and the sound test exist but the game's flow
     never opens them. Tokine alone (player 1) is not offered either: the menus have Yoshimori with Tokine, or Masamori.
-  - Phase 8: `open_all` shows the first of seven unlock messages, `epilogue` one page of the credits: run them with `--var TAP=1
-    --var STAY=1` or more frames to see the rest.
+  - Phase 8: `open_all` shows the first of seven unlock messages (`--var TAP=1 --var STAY=1` for the rest), `epilogue` one page of the
+    credits: `--var STAY=1 --frames 14000`, without TAP, which skips them.
   - `qa_gate.py` dates a verdict by when it first saw its text: two rounds with the same wording read as no current verdict. Name the
     round in the note.
 - **Open bugs:** none.
