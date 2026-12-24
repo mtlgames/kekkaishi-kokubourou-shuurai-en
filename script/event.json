@@ -14,7 +14,7 @@
    "group": "event",
    "box": "story",
    "jp": "もうすぐ見つけてくるわよ。[n]うちの白尾（はくび）が。",
-   "en": "We'll find it any minute[n]now. My Hakubi will, that is."
+   "en": "It won't be long now. My[n]Hakubi will sniff it out."
   },
   {
    "id": "event:984",
@@ -142,7 +142,7 @@
    "group": "event",
    "box": "story",
    "jp": "！[n]とらえた！",
-   "en": "! Picked up the scent!"
+   "en": "Ah! Picked up the scent!"
   },
   {
    "id": "event:15cc",
@@ -350,7 +350,7 @@
    "group": "event",
    "box": "story",
    "jp": "人間の命を、[n]お前は背負っている。",
-   "en": "You carry people's[n]lives on your shoulders."
+   "en": "All those people's lives. You[n]carry them on your shoulders."
   },
   {
    "id": "event:2e64",
@@ -478,7 +478,7 @@
    "group": "event",
    "box": "story",
    "jp": "なんだよその顔。[n]俺はそれほど…[n]頭が固い訳じゃないさ。[n]",
-   "en": "What's with that face? I'm not... as[n]hard-headed as all that, you know."
+   "en": "What's with that face? I'm not as[n]hard-headed as all that, you know."
   },
   {
    "id": "event:3a74",

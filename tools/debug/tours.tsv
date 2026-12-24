@@ -6,7 +6,7 @@ mainmenu_options	mainmenu_all	-	80 -;6 t210,178;12 -;12 -;40 -
 tmenu_new	tmenu	-	80 -;6 t128,60;12 -;12 -;40 -
 datasel_full	datasel	sav=case_threeslots	100 -;6 t128,30;20 -;200 -
 datasel_ch1	datasel	sav=case_chapter1	100 -;60 -
-datasel_erase	tmenu_all	sav=case_threeslots	60 -;6 t128,60;200 -;6 t60,100;200 -;100 -;6 t128,96;60 -;60 -;6 t128,30;60 -;60 -;6 t180,140;100 -;6 t128,70;60 -;60 -;6 t80,140;40 -;400 -
+datasel_erase	tmenu_all	sav=case_threeslots	60 -;6 t128,60;200 -;6 t60,100;200 -;100 -;6 t128,96;60 -;60 -;6 t128,30;60 -;60 -;6 t166,126;100 -;6 t128,70;60 -;60 -;6 t92,126;40 -;400 -
 stagesel_walk	stagesel	-	60 -;6 t232,80;60 -;6 t232,80;60 -;6 t232,80;60 -;6 t232,80;60 -;6 t232,80;60 -;6 t232,80;60 -;6 t232,80;60 -;6 t232,80;60 -
 stagesel_rank	stagesel	-	60 -;6 t130,116;90 -;120 -
 bossmenu_rank	bossmenu	-	60 -;6 t210,176;90 -;120 -

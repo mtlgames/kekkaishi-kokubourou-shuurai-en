@@ -2,12 +2,8 @@ bg/map_n05a/map_n05a_kousya1.NSCR	-	445	club banner cloth, one flat colour now
 bg/map_n05a/map_n05a_kousya2.NSCR	-	540	club banner cloth, one flat colour now
 bg/map_n05a/map_n05a_kousya3.NSCR	-	540	club banner cloth, one flat colour now
 bg/map_n05a/map_n05a_kousya4.NSCR	-	532	club banner cloth, one flat colour now
-bossdemo/obj_name	132	12	speech bubble, letters reach its rim
 bossdemo/obj_name	34	319	outline shared with the next letters, all replaced
 bossdemo/obj_name	96	107	outline shared with the next letters, all replaced
-efect_etc/efc_etc01/efc_etc01	148	12	speech bubble, letters reach its rim
-efect_etc/efc_etc02/efc_etc02	148	12	speech bubble, letters reach its rim
-efect_etc/efc_etc03/efc_etc03	128	12	speech bubble, letters reach its rim
 mini_game/mini_g_1/mini_g_dn_0	0	99	old kanji touches the diamond's edge
 mini_game/mini_g_1/mini_g_dn_0	1	82	old kanji touches the diamond's edge
 mini_game/mini_g_1/mini_g_dn_0	2	103	old kanji touches the diamond's edge
@@ -29,7 +25,6 @@ ui/ui_bs06/ui30_obj_up	0	26	old kanji runs into the brush stroke
 ui/ui_cl01/ui03_obj_dn	34	3	speech bubble, letters reach its rim
 ui/ui_cl01/ui03_obj_dn	35	3	speech bubble, letters reach its rim
 ui/ui_load/ui07_obj_dn	44	1	one old ink pixel on the lower edge
-ui/ui_load/ui07_obj_dn	58	12	speech bubble, letters reach its rim
 ui/ui_mess/ui29_obj_dn	16	3	speech bubble, letters reach its rim
 ui/ui_mess/ui29_obj_dn	17	3	speech bubble, letters reach its rim
 ui/ui_mi03/ui21_obj_dn	49	32	old kanji in the frame's colours
@@ -46,7 +41,6 @@ ui/ui_night/ui01_obj_up02	0	26	old kanji runs into the brush stroke
 ui/ui_noon/ui02_obj_dn	0	76	old kanji touches the diamond's edge
 ui/ui_noon/ui02_obj_dn	1	1	old kanji touches the diamond's edge
 ui/ui_noon/ui02_obj_dn	2	3	old kanji touches the diamond's edge
-ui/ui_noon/ui02_obj_dn	26	12	speech bubble, letters reach its rim
 ui/ui_noon/ui02_obj_dn	3	68	old kanji touches the diamond's edge
 ui/ui_noon/ui02_obj_dn	4	1	old kanji touches the diamond's edge
 ui/ui_option/ui16_bg_dn.NSCR	-	245	two whites that look the same

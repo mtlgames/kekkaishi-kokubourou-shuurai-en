@@ -1,7 +1,7 @@
 ui/ui_cl01/ui03_obj_dn	22	^Kekkai Attack^ went up!	fill=1 ring=11 pal=0 fill2=1 ring2=11 pal2=4
 ui/ui_cl01/ui03_obj_dn	23	^Kekkai Durability^ went up!	fill=1 ring=11 pal=0 fill2=1 ring2=11 pal2=4 new=1 box=-6,0,172,16
-ui/ui_cl01/ui03_obj_dn	24	^Number of Kekkai^ went up!	fill=1 ring=11 pal=0 fill2=1 ring2=11 pal2=4 new=1 box=-16,0,168,16
-ui/ui_cl01/ui03_obj_dn	25	^Health^ went up!	fill=1 ring=11 pal=0 fill2=1 ring2=11 pal2=4
+ui/ui_cl01/ui03_obj_dn	24	^Max Kekkai^ went up!	fill=1 ring=11 pal=0 fill2=1 ring2=11 pal2=4 new=1 box=-16,0,168,16
+ui/ui_cl01/ui03_obj_dn	25	^Life^ went up!	fill=1 ring=11 pal=0 fill2=1 ring2=11 pal2=4
 ui/ui_cl01/ui03_obj_dn	26	You can now use ^Pole Kekkai^!	fill=1 ring=11 pal=0 fill2=1 ring2=11 pal2=4
 ui/ui_cl01/ui03_obj_dn	27	You can now use|^Kekkai Rebound^!	fill=1 ring=11 pal=0 fill2=1 ring2=11 pal2=4
 ui/ui_cl01/ui03_obj_dn	28	You can now use ^Layered Kekkai^!	fill=1 ring=11 pal=0 fill2=1 ring2=11 pal2=4
@@ -35,5 +35,5 @@ ui/ui_cl02/ui04_obj_up	0	Metsu	objs=0-2 new=1 box=-20,0,120,64 font=brush size=3
 ui/ui_re/ui06_obj_dn	0	Keep Trying!	objs=0-1 new=1 box=46,12,144,32 font=brush size=17 sp=1 fill=4,6,8,10,12,13,14,14,15,15,15,15
 ui/ui_re/ui06_obj_dn	2	Give Up	objs=0-1 new=1 box=40,13,144,32 font=brush size=18 sp=1 fill=9,9,10,10,12,12,13,14,15,15,15 ring=1
 ui/ui_re/ui06_obj_up	9	Try Again?	objs=0-4 new=1 box=49,16,160,32 font=brush size=19 sp=1
-ui/ui_cl01/ui03_obj_dn	34	Tap	box=6,21,20,9 bg=15 font=pixel fill=11 ring=0
-ui/ui_cl01/ui03_obj_dn	35	Tap	box=6,22,20,9 bg=15 font=pixel fill=11 ring=0
+ui/ui_cl01/ui03_obj_dn	34	TAP	box=6,21,20,9 bg=15 font=pixel fill=11 ring=0
+ui/ui_cl01/ui03_obj_dn	35	TAP	box=6,22,20,9 bg=15 font=pixel fill=11 ring=0

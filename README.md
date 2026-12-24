@@ -13,13 +13,26 @@ helps most.
 
 | Part | Status |
 |---|---|
-| <Dialogue / story> | <Translated> |
-| <Menus, items, skills, system messages> | <Translated> |
-| <Title screen, logos, graphics with text> | <Translated / Left in Japanese> |
-| <Name entry> | <Translated / Japanese kana only> |
-| <Songs, voiced lines, credits roll> | <Left in Japanese> |
+| Story, stage talk, speech bubbles, tutorials (both sides: Yoshimori with Tokine, Masamori) | Translated |
+| Menus, mini-games, challenge and ranking screens, save and error messages | Translated |
+| Graphics with text: title logo, chapter cards, name cards, banners, signs, buttons | Translated |
+| Credits | Translated |
+| Calligraphy and unreadable small print in the backgrounds | Japanese: decoration |
+| Download Play, second DS: the list entry | Translated |
+| Download Play, second DS: the mini-game it receives | Japanese: these programs are signed, a changed one would not start |
+| Shouts and voice clips | Japanese audio, no subtitles |
 
-Known issues: <none known / see [Issues](../../issues)>.
+Every scene was checked in the emulator (DeSmuME); nothing was tested on a real console. Known issues: none, see
+[Issues](../../issues).
+
+## Apply the patch
+
+Base ROM: `Kekkaishi - Kokubourou Shuurai (Japan).nds`, 67,108,864 bytes, CRC32 `94CFCAF3`,
+MD5 `967f8f4e3eee6fd0019fab83da7c8ea0`, SHA-1 `021f33288b1a0478c65123310ceea4b662a1393d`.
+
+Apply the `.xdelta` file with [Delta Patcher](https://www.romhacking.net/utilities/704/) or `xdelta3 -d -s original.nds
+patch.xdelta patched.nds`, then start the game from power-on (old savestates show wrong text). The zip's README has the
+numbers of the patched ROM.
 
 ## What's here
 
@@ -42,7 +55,7 @@ Needs Python 3.12+ and your own dump of the Japanese game.
 ```sh
 git clone https://github.com/mtlgames/kekkaishi-kokubourou-shuurai-en
 cd kekkaishi-kokubourou-shuurai-en
-pip install ndspy pytest
+pip install ndspy numpy pillow pytest
 # copy your dump to: rom/Kekkaishi - Kokubourou Shuurai (Japan).nds
 #   (67,108,864 bytes, SHA-1 021f33288b1a0478c65123310ceea4b662a1393d; the build refuses any other dump, see rom.sha1)
 python -X utf8 build.py                                # -> build/kekkaishi_en.nds

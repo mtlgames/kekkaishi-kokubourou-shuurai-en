@@ -574,7 +574,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "！！[n]ハサミね！",
-   "en": "!! The pincers!"
+   "en": "Ah! The pincers!"
   },
   {
    "id": "talk_n_1_1:852c",
@@ -1933,7 +1933,7 @@
    "unused": true,
    "box": "bubble",
    "jp": "どこから林に[n]行くんだ？",
-   "en": "Which way do we[n]get to the woods?"
+   "en": "How do we get[n]to the woods?"
   },
   {
    "id": "talk_n_1_1:2bd44",

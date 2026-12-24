@@ -402,11 +402,7 @@ class Bank:
         for i, cell in enumerate(self.cells):
             head = bytearray(b[off + i * step:off + (i + 1) * step])
             struct.pack_into("<H", head, 0, len(cell))
-            struct.pack_into("<I", head, 4, len(oams))
-            if step == 16 and cell:
-                x, y, w, h = self.box(cell)
-                box = struct.unpack_from("<4h", head, 8)
-                struct.pack_into("<4h", head, 8, max(box[0], x + w), max(box[1], y + h), min(box[2], x), min(box[3], y))
+            struct.pack_into("<I", head, 4, len(oams))  # the bounding rect after it stays: it is the button's touch area
             heads += head
             oams += b"".join(struct.pack("<HHH", o.a0, o.a1, o.a2) for o in cell)
         new = b[:off] + heads + oams

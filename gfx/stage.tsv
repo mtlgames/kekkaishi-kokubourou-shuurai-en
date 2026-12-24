@@ -14,8 +14,8 @@ ui/ui_mess/ui29_obj_dn	12	Mini-Game ^Kekkai Combination^|is now playable!	fill=1
 ui/ui_mess/ui29_obj_dn	13	You can now use ^Masamori^|from "New Game"!	fill=1 ring=11 pal=0 fill2=1 ring2=11 pal2=4
 ui/ui_mess/ui29_obj_dn	14	^Challenge Mode^|is now playable!	fill=1 ring=11 pal=0 fill2=1 ring2=11 pal2=4
 ui/ui_mess/ui29_obj_dn	15	^Score Attack^|is now playable!	fill=1 ring=11 pal=0 fill2=1 ring2=11 pal2=4
-ui/ui_mess/ui29_obj_dn	16	Tap	box=6,21,20,9 bg=15 font=pixel fill=11 ring=0
-ui/ui_mess/ui29_obj_dn	17	Tap	box=6,22,20,9 bg=15 font=pixel fill=11 ring=0
+ui/ui_mess/ui29_obj_dn	16	TAP	box=6,21,20,9 bg=15 font=pixel fill=11 ring=0
+ui/ui_mess/ui29_obj_dn	17	TAP	box=6,22,20,9 bg=15 font=pixel fill=11 ring=0
 ui/ui_stage01/ui18_obj_dn	0	Start!	box=9,7,74,15 bg=5 fill=12 ring=0 frame=1
 ui/ui_stage01/ui18_obj_dn	1	Start!	box=9,9,74,16 bg=6 fill=11 ring=0 frame=1
 ui/ui_stage01/ui18_obj_dn	2	L	box=13,9,11,13 bg=5 fill=12 ring=0 size=12 frame=1
@@ -60,9 +60,9 @@ ui/ui_stage01/ui18_obj_dn	17	Assassins of Kokuboro	new=1 box=-32,8,176,16 fill=1
 ui/ui_stage01/ui18_obj_dn	18	Special Training	new=1 box=-68,8,176,16 fill=12 ring=11 font=label size=14
 ui/ui_stage01/ui18_obj_dn	19	Forever...	new=1 box=-48,8,176,16 fill=12 ring=11 font=label size=14 sp=1
 ui/ui_stage01/ui18_obj_dn	20	Decisive Battle! Kokuboro	new=1 box=-32,8,176,16 fill=12 ring=11 font=label size=14
-ui/ui_stage01/ui18_obj_dn	29	Tap	box=6,21,20,9 bg=15 font=pixel fill=11 ring=0
-ui/ui_stage01/ui18_obj_dn	30	Tap	box=6,22,20,9 bg=15 font=pixel fill=11 ring=0
-ui/ui_sub/ui26_obj_dn	7	Continue this game?	objs=0-5 new=1 box=-36,10,168,16 fill=1 ring=11 font=narrow size=13 min=11
+ui/ui_stage01/ui18_obj_dn	29	TAP	box=6,21,20,9 bg=15 font=pixel fill=11 ring=0
+ui/ui_stage01/ui18_obj_dn	30	TAP	box=6,22,20,9 bg=15 font=pixel fill=11 ring=0
+ui/ui_sub/ui26_obj_dn	7	Keep playing?	objs=0-5 new=1 box=-36,10,168,16 fill=1 ring=11 font=narrow size=13 min=11
 ui/ui_sub/ui26_obj_dn	8	Communication error!	objs=8-11 box=22,32,104,16 align=c fill=1 ring=11 font=narrow size=13 min=11
 ui/ui_sub/ui26_obj_dn	8	Returning to the menu.	objs=0-6 new=1 box=-10,52,168,16 align=c fill=1 ring=11 font=narrow size=12 min=12
 ui/ui_sub/ui26_obj_dn	18	Communication error!	objs=8-11 box=22,32,104,16 align=c fill=1 ring=11 font=narrow size=13 min=11
@@ -86,7 +86,7 @@ ui/ui_sub/ui26_obj_dn	11	Yes	box=10,10,52,15 bg=4 fill=10 ring=0 frame=1
 ui/ui_sub/ui26_obj_dn	12	No	box=10,6,52,16 bg=5 fill=12 ring=0 frame=1
 ui/ui_sub/ui26_obj_dn	12		box=51,19,1,1 bg=5
 ui/ui_sub/ui26_obj_dn	13	No	box=10,10,52,15 bg=5 fill=9 ring=0 frame=1
-ui/ui_sub/ui26_obj_dn02	7	Continue this game?	objs=0-5 new=1 box=-36,10,168,16 fill=1 ring=11 font=narrow size=13 min=11
+ui/ui_sub/ui26_obj_dn02	7	Keep playing?	objs=0-5 new=1 box=-36,10,168,16 fill=1 ring=11 font=narrow size=13 min=11
 ui/ui_sub/ui26_obj_dn02	8	Communication error!	objs=8-11 box=22,32,104,16 align=c fill=1 ring=11 font=narrow size=13 min=11
 ui/ui_sub/ui26_obj_dn02	8	Returning to the menu.	objs=0-6 new=1 box=-10,52,168,16 align=c fill=1 ring=11 font=narrow size=12 min=12
 ui/ui_sub/ui26_obj_dn02	18	Communication error!	objs=8-11 box=22,32,104,16 align=c fill=1 ring=11 font=narrow size=13 min=11

@@ -942,7 +942,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "！！[n]素早い…！",
-   "en": "!! He's fast...!"
+   "en": "Whoa! He's fast...!"
   },
   {
    "id": "talk_n_0_1:bf84",
@@ -1062,7 +1062,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8",
    "box": "bubble",
    "jp": "！！[n]結界が効いた！",
-   "en": "!! My kekkai[n]worked!"
+   "en": "Hey! My kekkai[n]worked!"
   },
   {
    "id": "talk_n_0_1:d034",
@@ -1926,7 +1926,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "お前なんかがあ[n]いつのこと[n]分かったような[n]口を[n]聞くんじゃねぇー[n]",
-   "en": "What the hell[n]would you know!?[n]Don't talk like you[n]ever got him!"
+   "en": "What the hell[n]would you[n]know!? Don't talk[n]like you ever[n]understood him!"
   },
   {
    "id": "talk_n_0_1:14d54",
@@ -1934,7 +1934,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "分かるさ。[n]俺も元はちょっ[n]と[n]ハズれた人間だ[n]ったから。[n]",
-   "en": "Oh, I get him. I[n]used to be a bit[n]of a misfit human[n]myself, y'know."
+   "en": "Oh, I understand.[n]I used to be a bit[n]of a misfit human[n]myself, y'know."
   },
   {
    "id": "talk_n_0_1:14e3c",
@@ -2198,7 +2198,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "進化の仕方っていうかさ…",
-   "en": "Like, the way they evolve here..."
+   "en": "Like, the way ayakashi evolve here..."
   },
   {
    "id": "talk_n_0_1:18d2c",
@@ -2302,7 +2302,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "ナマイキ言いやがって…[n]やってみりゃわかるさ！",
-   "en": "Talkin' big, huh... We'll see[n]about that once I try!"
+   "en": "Talkin' big, huh... Let's find out, then!"
   },
   {
    "id": "talk_n_0_1:19c3c",
@@ -3382,7 +3382,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "あら、じゃあ私のためには[n]働けないって言うのかしら？",
-   "en": "Oh? Then are you saying you[n]cannot work for my sake?"
+   "en": "Oh? So you won't lift a[n]finger for me, is that it?"
   },
   {
    "id": "talk_n_0_1:21684",
@@ -4302,7 +4302,7 @@
    "in": "0_1 0_2 0_3 0_4 0_5 0_6 0_7 0_8 0_9 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 1_9 2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "story",
    "jp": "この感じだ。",
-   "en": "This is the feeling."
+   "en": "Yeah... this feeling, right here."
   },
   {
    "id": "talk_n_0_1:288b4",
@@ -4934,7 +4934,7 @@
    "in": "0_1 1_1 2_1",
    "box": "story",
    "jp": "能力強化アイテムを取ると、[n]上画面で名前を教えるからね。",
-   "en": "Pick up a power-up item, and I'll[n]tell you its name on the top screen."
+   "en": "Pick up a power-up item, and its[n]name will show on the top screen."
   },
   {
    "id": "talk_n_0_1:2db48",

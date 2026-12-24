@@ -23,7 +23,7 @@ bossdemo/obj_name	97	Ka-|guro	new=1 box=0,0,48,80 font=label size=22 gap=24 fill
 bossdemo/obj_name	98	Ka-|guro	new=1 box=0,8,48,80 font=label size=22 gap=24 fill=11 ring=1,1
 bossdemo/obj_name	99	Ka-|guro	new=1 box=0,0,48,80 font=label size=22 gap=24 fill=11 ring=1,1
 bossdemo/obj_name	100	guro	new=1 box=0,0,48,40 font=label size=22 gap=24 fill=11 ring=1,1
-bossdemo/obj_name	132	TAP	objs=1 box=5,21,22,8 bg=15 font=pixel fill=11 ring=0
+bossdemo/obj_name	132	TAP	objs=1 box=7,21,18,8 bg=15 font=pixel fill=11 ring=0
 opening_ending/epilogue/epi_obj	8	Karasumori	box=-108,0,248,16 new=1 objs=0-0 font=label size=13 min=10 gap=1 fill=15 ring=1
 opening_ending/epilogue/epi_obj	11	The  many  ayakashi  that  seek  power	box=-60,0,248,16 new=1 objs=0-3 font=label size=13 min=10 gap=1 fill=15 ring=1
 opening_ending/epilogue/epi_obj	0	Though  winter  draws  near,	box=-60,0,248,16 new=1 objs=0-3 font=label size=13 min=10 gap=1 fill=15 ring=1

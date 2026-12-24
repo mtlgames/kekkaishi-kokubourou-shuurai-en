@@ -2,8 +2,8 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release: not started (`tools/release.py` from the skill's `assets/release.py`, agent playtest of every chapter, README hashes).
-  Last build (2026-12-25, sha1 `a2dee25e`): phase 8 passes, all 638 tour sheets have an `ok`.
+- **Phase:** 9. Release: done. `release/Kekkaishi_Kokuboro_Invasion_EN_v1.0.zip` is built and verified (not published: the user's step).
+  Last build (2026-12-25, sha1 `d00de306`): all 637 tour sheets and all 8 story chapters have an `ok`.
 - **Done:**
   - Phase 0: hooks, guard, dump check, build and check commands, DeSmuME QA fork qa-5, xdelta3, boot route, rulings D1-D9.
   - Phase 1 (2026-12-24): notes in `docs/re/` (index in its README). The `.seq` script format is decoded with a derived table of 331
@@ -48,6 +48,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
     sheets in `work/qa/tour`; `tools/seen.py work/qa/raw/en` proves every redrawn label was on screen, `tools/textcov.py` every string;
     waivers with reasons in `docs/gfx_unseen.tsv` and `docs/text_unshown.tsv`. Review: `qa_gate.py init --glob "*.png"`, `todo`,
     `vqa.py`, `check`; what the reviewer may pass is in `docs/visual-qa-brief.md`.
+  - Phase 9 (2026-12-25): `tools/release.py` runs everything (build, tests, smoke, Japanese left, QA verdicts, phase 8 check, box limits,
+    patch, re-apply, audit, zip) and leaves `release/*.zip`. Agent playtesters went through all eight chapters on both sides, every
+    boss room, menus, mini-games and saves; each report line is ruled in `docs/bugs.md`. Playtest tools: `tools/debug/cheat.lua` (hero
+    can't die, `select` weakens enemies, `select+up` wins), `docs/playtester-brief.md`. Honest limits: only the bosses of chapters 1,
+    3, 4 and 6 were beaten in a fight (1, 3 and 6 with weakened life); 2, 5, 7 and 8 were won with the cheat, so the talk after those
+    fights was read in the string viewer only. The way from Kaguro to the ending was
+    played with the "story finished" bit (0x20000000 of `G+0`) poked in, which the cheat skips: results, credits, unlock message, title.
+    A text change needs `tools/review.py story` again for its chapter; Minors of rounds 5 and 6 are ticked in `docs/polish.md`.
 - **Next:** see the Phase line.
 - **For later phases:**
   - The limits of the Download Play strings and the banner title are guesses: the DS menu draws them, the emulator can't show it.
@@ -61,6 +69,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
     round in the note.
 - **Open bugs:** none.
 - **Waiting on the user:** nothing blocking.
+  - Publishing v1.0 (D9): `gh release create` and the repo's visibility are yours. Good to do first: a short play on real hardware or
+    in your own emulator, and one real win over Kaguro.
   - The four Download Play mini-game ROMs are signed. Default: leave them Japanese, because editing one makes a real DS refuse the
     download. Only the guest in a wireless game sees them.
   - Keyboard input in the DeSmuME window (`tools/desmume/`) was not tried by hand (unattended run).

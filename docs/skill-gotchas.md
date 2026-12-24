@@ -53,3 +53,9 @@ One line each: the reference file it belongs in, then the fact.
   halfword-aligned, so search it by halfwords.
 - `emulator-qa.md` §inkbox: before calling a button off centre, run the same rect on the original's shot: the DS menus here have two
   copies of the "Back" button, one drawn 1 px to the left by the game itself.
+- `platform-nds.md`: the bounding rect in a cell's header (NCER, attribute bit 0) can be the button's touch area: a redraw that
+  recomputes it from the new objects makes buttons overlap (Score Attack took the taps of Options). Leave it alone and test that it
+  is byte-equal. Screenshots never show this bug, only a tap near a button's edge does.
+- `emulator-qa.md` §Agent playtest: several playtesters at once wrote the same helper script in the shared scratchpad: tell each one to
+  keep its helpers in its own session folder. In an action game give them a start state per boss room (warp plus a poked start room):
+  60 calls did not get anyone from a stage's start to its boss.

@@ -350,7 +350,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "だから奴らは[n]その肉体にこそ力を持つ。",
-   "en": "So that body of theirs is[n]right where their power lies."
+   "en": "So all that power of theirs[n]sits right there in their bodies."
   },
   {
    "id": "talk_n_0_4:2fb08",
@@ -438,7 +438,7 @@
    "in": "0_4 1_4 2_4",
    "box": "story",
    "jp": "力に飲み込まれて人間の感覚を[n]完全に失ったり",
-   "en": "either get swallowed up by the power[n]and lose their human senses completely,"
+   "en": "either get swallowed up by the power[n]and forget how it feels to be human,"
   },
   {
    "id": "talk_n_0_4:302dc",
@@ -654,7 +654,7 @@
    "in": "0_4 1_1 1_2 1_3 1_4 1_5 1_6 1_7 1_8 2_4",
    "box": "bubble story",
    "jp": "やったわ！[n]さすが！",
-   "en": "We did it![n]Nice work!"
+   "en": "You did it![n]Nice work!"
   },
   {
    "id": "talk_n_0_4:32410",

@@ -19,7 +19,7 @@ ui/ui_load/ui07_obj_dn	41	This data will be erased|and the game will start.|Is t
 ui/ui_load/ui07_obj_dn	42	Yes	box=14,7,44,13 bg=5 fill=12 frame=1
 ui/ui_load/ui07_obj_dn	44	Cancel	box=10,7,52,14 frame=1
 ui/ui_load/ui07_obj_dn	44		box=23,19,1,1 bg=5
-ui/ui_load/ui07_obj_dn	58	Tap	box=5,21,23,9 font=pixel bg=15 fill=11
+ui/ui_load/ui07_obj_dn	58	TAP	box=7,22,18,8 font=pixel bg=15 fill=11
 ui/ui_load/ui07_obj_dn	19	Yoshimori|& Tokine	objs=0-1 new=1 box=0,3,72,32 font=pixel gap=1 fill=7,7,9,11,12,13 ring=1
 ui/ui_load/ui07_obj_dn	21	Masamori	objs=0-1 new=1 box=-10,7,58,22 font=pixel fill=7,7,9,11,12,13 ring=1
 ui/ui_load/ui07_obj_dn	43	Yes	box=14,9,44,15 bg=4 fill=10 frame=1
@@ -565,7 +565,7 @@ ui/ui_noon/ui02_obj_dn	4		objs=0-2 box=28,38,2,1 bg=7
 ui/ui_night/ui01_obj_up	0	Ten	box=0,4,23,18 bg=0 font=narrow size=18 fill=1 ring=15
 ui/ui_night/ui01_obj_up02	0	Ten	box=0,4,23,18 bg=0 font=narrow size=18 fill=1 ring=15
 ui/ui_noon/ui02_obj_dn	5	Back	objs=0-1
-ui/ui_noon/ui02_obj_dn	26	Tap	box=5,21,23,9 font=pixel bg=15 fill=11
+ui/ui_noon/ui02_obj_dn	26	TAP	box=7,22,18,8 font=pixel bg=15 fill=11
 ui/ui_noon/ui02_obj_dn	22	Karasumori	box=0,0,56,16 bg=0 font=pixel size=11 min=11 ring=15 fill=2 ring=15
 ui/ui_noon/ui02_obj_dn	23	Sumimura	box=0,0,48,16 bg=0 font=pixel sp=0 fill=2 ring=15
 ui/ui_noon/ui02_obj_dn	24	Yukimura	box=0,0,48,16 bg=0 font=pixel sp=0 fill=2 ring=15

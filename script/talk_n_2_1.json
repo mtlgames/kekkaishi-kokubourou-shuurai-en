@@ -190,7 +190,7 @@
    "in": "2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "来るか！？",
-   "en": "Here it[n]comes, hm!?"
+   "en": "So, here[n]it comes!?"
   },
   {
    "id": "talk_n_2_1:54dc",
@@ -270,7 +270,7 @@
    "in": "2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "！！[n]そうか！",
-   "en": "!! I see!"
+   "en": "Ah! I see!"
   },
   {
    "id": "talk_n_2_1:67c4",
@@ -470,7 +470,7 @@
    "in": "2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "大きくなったら[n]大きな結界で[n]倒すだけだ。",
-   "en": "If it gets bigger,[n]I just beat it with[n]a bigger kekkai."
+   "en": "It got bigger?[n]Then I'll just[n]beat it with a[n]bigger kekkai."
   },
   {
    "id": "talk_n_2_1:90c4",
@@ -934,7 +934,7 @@
    "in": "2_1 2_2 2_3 2_4 2_5 2_6 2_7 2_8",
    "box": "bubble",
    "jp": "あぶなくなった[n]らＬボタン[n]（左利き設定[n]ならＲボタン）[n]だな。[n]",
-   "en": "If in danger, it's[n]the L Button[n](R Button if set[n]to left-handed)."
+   "en": "If I'm in danger,[n]it's the L Button[n](R Button if set[n]to left-handed)."
   },
   {
    "id": "talk_n_2_1:ea60",

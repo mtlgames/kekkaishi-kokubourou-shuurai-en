@@ -30,7 +30,7 @@
    "in": "0_2 1_2 2_2",
    "box": "story",
    "jp": "！[n]来るわよ。",
-   "en": "! Here they come."
+   "en": "Ah! Here they come."
   },
   {
    "id": "talk_n_0_2:2d478",
@@ -326,7 +326,7 @@
    "in": "0_2 1_2 2_2",
    "box": "story",
    "jp": "そうね。[n]覚えておいて損はないわ。",
-   "en": "That's right. It won't hurt[n]to remember this one."
+   "en": "Good idea. It won't hurt[n]to remember this one."
   },
   {
    "id": "talk_n_0_2:2fa8c",
@@ -334,7 +334,7 @@
    "in": "0_2 1_2 2_2",
    "box": "story",
    "jp": "お、おう！",
-   "en": "Y-yeah!"
+   "en": "Y-Yeah!"
   },
   {
    "id": "talk_n_0_2:2fe60",

@@ -126,6 +126,19 @@ def test_plates_stay_whole(stores):
     assert hurt == seen, "cut frames (or old lines in touching.tsv): %s" % sorted(hurt.items() ^ seen.items())
 
 
+def cell_heads(d):
+    """Attributes and bounding rect of every cell: the game uses the rect as the touch area of a button."""
+    count, attr, off = struct.unpack_from("<HHI", d, 0x18)
+    step = 16 if attr & 1 else 8
+    return [(d[at + 2:at + 4], d[at + 8:at + step]) for at in range(0x18 + off, 0x18 + off + count * step, step)]
+
+
+def test_touch_areas_stay(stores):
+    old, new, changed, _ = stores
+    banks = [n for n in changed if n.endswith(".NCER")]
+    assert banks and [n for n in banks if cell_heads(old[n]) != cell_heads(new[n])] == []
+
+
 def test_only_named_graphics_change(stores):
     old, new, changed, names = stores
     cells, screens = {}, {}
