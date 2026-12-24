@@ -28,7 +28,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
     Minors ticked or waived in `docs/polish.md`). Graphics: `tools/gfx.py` redraws the lettering from `gfx/*.tsv` (894 rows) at build
     time; `gfx/*.done` has one line per live survey row, done or `kept: reason`. `gfx/art/` holds changed pixels only (title logo,
     thank-you screens, door signs, floor plaques, credits logo; the last three groups come from `tools/gfx_signs.py`).
-    All of it: `tools/phase6_check.py`. In-game look: `tools/tour.py OUT SCENE ..` (last frame of many scenes on one sheet).
+    All of it: `tools/phase6_check.py`; re-run it after any `glossary.md` edit (every row is enforced on dialogue; a graphics-only
+    term that is also a common word gets a suffix, `持ち物 (menu label)`). In-game look: `tools/tour.py OUT SCENE ..` (last frame of many scenes on one sheet).
 - **Next:** phase 7. Set its `check` in `docs/status.json` (lint, control codes, `phase5_check.py --gate`, `romdiff.py` allowed ranges,
   no `- [ ]` left in `docs/polish.md`). Then look at these, seen or reported while drawing:
   - Object banks that grew by over 100 tiles: `ui03_obj_dn` +384, `pro_up_obj` +320, `ui29_obj_dn` +292, `epi_obj` +176, `ui21_obj_dn`

@@ -155,7 +155,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | スコアアタック | Score Attack | | | |
 | チャレンジモード | Challenge Mode | | | |
 | 修行の成果 | Training Results | | graphics | |
-| 持ち物 | Items | | graphics | |
+| 持ち物 (menu label) | Items | | graphics; in dialogue translate by sense | |
 | 時間切れ | Time Up | | graphics | |
 | 参加プレイヤー | Participating Players | | graphics | |
 | 第N章 | Chapter N | | graphics | |
