@@ -1,4 +1,4 @@
-ui/ui_cha/ui09_obj_dn_new	0	Go with|Yoshimori &|^Tokine!^	objs=0-3 new=1 box=0,92,122,72 font=brush size=17 sp=1 min=14 fill=4,4,6,11,13,13,13 ring=1,15 pal=12 pal2=13 fill2=4,4,6,11,13,13,13 ring2=1,15 gap=5
+ui/ui_cha/ui09_obj_dn_new	0	Go with|Yoshimori &|^Tokine!^	objs=0-3 new=1 box=0,92,122,72 font=brush size=17 sp=1 min=14 fill=4,4,6,11,13,13,13 ring=1,15 pal=12 pal2=13 fill2=7,7,9,9,11,14,14 ring2=1,15 gap=5
 ui/ui_cha/ui09_obj_dn_new	2	Go with|Masamori!	objs=0-2 new=1 box=0,110,120,56 font=brush size=18 sp=1 fill=4,4,6,11,13,13,13 ring=1,15 pal=12 gap=5
 ui/ui_cha/ui09_obj_dn_new	4	Back	objs=0-1
 ui/ui_cha/ui09_obj_up	9	Who will you play as?	objs=0-3 new=1 box=36,16,184,32 font=brush size=17

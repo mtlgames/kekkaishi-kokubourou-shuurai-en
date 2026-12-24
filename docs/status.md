@@ -25,7 +25,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
     `tools/phase5_check.py`, in the background: finished parts are skipped, two runs at once write over each other. Passed: 37 scenes,
     1,830 marker messages, 8,965 lines end inside their box.
   - Phase 6 (2026-12-24): all 1,946 entries in English, reviewed per batch and per chapter (four story rounds, all 8 chapters `ok`;
-    Minors ticked or waived in `docs/polish.md`). Graphics: `tools/gfx.py` redraws the lettering from `gfx/*.tsv` (894 rows) at build
+    Minors ticked or waived in `docs/polish.md`). Graphics: `tools/gfx.py` redraws the lettering from `gfx/*.tsv` at build
     time; `gfx/*.done` has one line per live survey row, done or `kept: reason`. `gfx/art/` holds changed pixels only (title logo,
     thank-you screens, door signs, floor plaques, credits logo; the last three groups come from `tools/gfx_signs.py`).
     All of it: `tools/phase6_check.py`; re-run it after any `glossary.md` edit (every row is enforced on dialogue; a graphics-only
@@ -36,7 +36,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
     `boss_10`), first question of Kekkai Training Plus. Fixed: the "10 Questions" labels ran over their markers, "Produced by" sat too
     far left. After the independent review: plate frames cut by redraws are whole again (buttons, arrows, battle diamonds; rows with
     `frame=1`) and `test_plates_stay_whole` guards them, with every accepted touch and its reason in `tests/touching.tsv`; ranks are a
-    bare digit (D12), units "min." / "sec." (D13); the orange box says "Oranges".
+    bare digit (D12), units "min." / "sec." (D13); the orange box says "Oranges". After the second review: "Tokine!" on `chrsel` has the original's green to
+    yellow, two mini-game titles are clear of the screen edge, the disabled "Distribute the Game!" is grey (all seen in game).
+    Judge lettering colours in game: `gfx.py show` can use another palette than the game.
 - **Next:** phase 8. `warp.lua` and the build changed, so `tools/phase2_check.py` shows every scene and message again (background).
   Look at these:
   - Not seen in game yet: BATTLE OVER banner, door signs and floor plaques, thank-you screens, the mini-games' result
